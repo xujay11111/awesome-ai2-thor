@@ -9,43 +9,61 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Awesome AI2-THOR">
 <meta property="og:description" content="Papers, benchmarks, and tools for the AI2-THOR family, arranged as a floor plan you can explore by room, year, or environment.">
-<meta property="og:url" content="https://xujay111.github.io/awesome-ai2-thor/">
-<meta property="og:image" content="https://xujay111.github.io/awesome-ai2-thor/social-preview.png">
+<meta property="og:url" content="__SITE_URL__">
+<meta property="og:image" content="__SITE_URL__social-preview.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
 <meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('thor-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}</script>
 <style>
 @font-face{font-family:Archivo;src:url(data:font/woff2;base64,__FONT__) format('woff2');font-style:normal;font-weight:100 900;font-stretch:62% 125%;font-display:swap}
-:root{--paper:#F6F7F5;--ink:#1F2A30;--hall:#E4E3DD;--muted:#536068;--accent:#2D5BE3;--line:#C5C8C4;--wrap:1280px;font-family:Archivo,Arial,sans-serif;color:var(--ink);background:var(--paper);font-size:16px;line-height:1.55;font-variant-numeric:tabular-nums;color-scheme:light dark}
+:root{--paper:#F6F7F5;--ink:#1F2A30;--hall:#E4E3DD;--muted:#536068;--accent:#2D5BE3;--line:#C5C8C4;--surface:#ECECE7;--hl:rgba(45,91,227,.14);--wrap:1280px;font-family:Archivo,"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",Arial,sans-serif;color:var(--ink);background:var(--paper);font-size:16px;line-height:1.55;font-variant-numeric:tabular-nums;color-scheme:light dark}
 *{box-sizing:border-box}
 body{margin:0}
-button,input{font:inherit;color:inherit}
+button,input,select{font:inherit;color:inherit}
 a{color:inherit;text-underline-offset:4px}
 a:hover{color:var(--accent)}
 button{cursor:pointer;border-radius:3px}
-button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
 h1,h2,h3,p,ol{margin:0}
 h1{font-size:44px;line-height:1.08;letter-spacing:-1.6px;font-weight:700}
 h2{font-size:28px;line-height:1.2;letter-spacing:-.5px}
 h3{font-size:19px;line-height:1.35;font-weight:600}
-.skip{position:absolute;left:20px;top:-80px;z-index:10;background:var(--paper);padding:12px}
+html[lang="zh-CN"] h1{letter-spacing:-.5px;line-height:1.18}
+html[lang="zh-CN"] h2{letter-spacing:0}
+.skip{position:absolute;left:20px;top:-80px;z-index:30;background:var(--paper);padding:12px}
 .skip:focus{top:8px}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
 /* header */
 .header{border-bottom:1px solid var(--line)}
-.header-inner{max-width:var(--wrap);margin:auto;padding:20px 40px;display:flex;align-items:center;gap:28px}
+.header-inner{max-width:var(--wrap);margin:auto;padding:18px 40px;display:flex;align-items:center;gap:20px}
 .brand{font-size:19px;font-weight:700;letter-spacing:-.4px;text-decoration:none;white-space:nowrap}
 .search-wrap{position:relative;flex:1;margin-left:auto;max-width:440px}
-.search-wrap svg{position:absolute;left:14px;top:13px;width:20px;height:20px;pointer-events:none}
-#search{width:100%;height:46px;border:1px solid var(--line);border-radius:3px;background:transparent;padding:10px 16px 10px 44px}
+.search-wrap .search-icon{position:absolute;left:14px;top:12px;width:20px;height:20px;pointer-events:none;color:var(--muted)}
+#search{width:100%;height:44px;border:1px solid var(--line);border-radius:3px;background:transparent;padding:9px 40px 9px 42px;transition:border-color .15s}
+#search:focus{border-color:var(--ink)}
 #search::placeholder{color:var(--muted);opacity:1}
-.repo{font-size:14px;white-space:nowrap}
+#search::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
+.search-kbd{position:absolute;right:11px;top:50%;transform:translateY(-50%);font-family:inherit;font-size:12px;line-height:1;padding:3px 6px;border:1px solid var(--line);border-radius:2px;color:var(--muted);pointer-events:none}
+.search-wrap.has-query .search-kbd,.search-wrap:focus-within .search-kbd{display:none}
+.search-clear{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:26px;height:26px;border:0;background:transparent;color:var(--muted);font-size:18px;line-height:1;display:inline-flex;align-items:center;justify-content:center;padding:0}
+.search-clear:hover{color:var(--ink)}
+.search-clear[hidden]{display:none}
+.header-actions{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.hdr-btn{height:34px;border:1px solid var(--line);background:transparent;padding:0 10px;font-size:13px;line-height:1;display:inline-flex;align-items:center;justify-content:center;gap:5px;color:var(--muted);transition:border-color .15s,color .15s}
+.hdr-btn:hover{border-color:var(--ink);color:var(--ink)}
+.lang-btn{padding:0 9px;gap:4px;font-weight:500}
+.lang-btn .lang-sep{opacity:.45}
+html:not([lang="zh-CN"]) .lang-btn .lang-en,html[lang="zh-CN"] .lang-btn .lang-zh{color:var(--ink);font-weight:700}
+.theme-btn{width:34px;padding:0}
+.theme-btn svg{width:16px;height:16px;display:block}
+.repo{font-size:14px;white-space:nowrap;margin-left:6px}
 
 /* hero: the plan is the page's one bold element */
-.hero{max-width:var(--wrap);margin:auto;padding:44px 40px 12px}
-.hero-top{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;margin-bottom:28px}
-.intro{margin-top:14px;max-width:58ch;color:var(--muted);font-size:17px}
+.hero{max-width:var(--wrap);margin:auto;padding:40px 40px 12px}
+.hero-top{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;margin-bottom:26px}
+.intro{margin-top:14px;max-width:60ch;color:var(--muted);font-size:17px}
 .facts{text-align:right;font-size:14px;color:var(--muted);white-space:nowrap}
 .facts b{display:block;font-size:30px;line-height:1.1;color:var(--ink);font-weight:600;font-stretch:80%}
 .plan{position:relative;container-type:inline-size;aspect-ratio:1176/372;margin:0 -6px}
@@ -54,26 +72,35 @@ h3{font-size:19px;line-height:1.35;font-weight:600}
 .plan-art .floor{transition:opacity .2s,filter .15s}
 .plan-art .furniture{transition:opacity .2s}
 .plan-art .floor.is-hover{filter:brightness(.95)}
+.plan-art .floor.is-route-hit{filter:brightness(.93)}
 .plan.has-selection .plan-art .floor:not(.is-selected),.plan.has-selection .plan-art .furniture:not(.is-selected){opacity:.32}
+.plan.has-route-hover .plan-art .floor:not(.is-route-hit),.plan.has-route-hover .plan-art .furniture:not(.is-route-hit){opacity:.44}
+.plan-art .floor.is-empty:not(.is-selected),.plan-art .furniture.is-empty:not(.is-selected){opacity:.24}
 .plan-art .swing{stroke-dasharray:60;stroke-dashoffset:60;animation:swing .7s ease .25s forwards}
 @keyframes swing{to{stroke-dashoffset:0}}
 .room{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);border:0;border-radius:0;background:transparent;padding:0;text-align:left;line-height:1.1}
-.room-head{position:absolute;left:1.75cqw;top:1.75cqw;display:flex;flex-direction:column;gap:.3cqw}
+.room-head{position:absolute;left:1.75cqw;top:1.75cqw;display:flex;flex-direction:column;gap:.3cqw;transition:opacity .2s}
 .room.top .room-head{top:2.05cqw}
 .room-label{font-weight:600;font-stretch:75%;font-size:max(12px,1.9cqw);white-space:nowrap}
 .room-name{font-size:max(11px,1.1cqw);color:var(--muted);white-space:nowrap}
-.room-count{position:absolute;left:1.75cqw;bottom:1.6cqw;font-weight:500;font-stretch:75%;font-size:max(15px,3.6cqw);line-height:1}
+.room-count{position:absolute;left:1.75cqw;bottom:1.6cqw;font-weight:500;font-stretch:75%;font-size:max(15px,3.6cqw);line-height:1;transition:opacity .2s;white-space:nowrap}
+.room-count .rc-of{font-size:.44em;font-weight:400;color:var(--muted);margin-left:1px}
 .room.bottom .room-label{font-size:max(12px,1.45cqw)}
 .room.bottom .room-name{font-size:max(10px,.98cqw)}
 .room.bottom .room-count{font-size:max(14px,2.4cqw);bottom:1.9cqw}
 .room.top .room-count{bottom:2cqw}
-.room:hover .room-label,.room[aria-pressed="true"] .room-label{text-decoration:underline;text-underline-offset:.35em;text-decoration-thickness:2px}
+.room:hover .room-label,.room[aria-pressed="true"] .room-label,.plan.has-route-hover .room.is-route-hit .room-label{text-decoration:underline;text-underline-offset:.35em;text-decoration-thickness:2px}
 .plan.has-selection .room:not([aria-pressed="true"]) .room-head,.plan.has-selection .room:not([aria-pressed="true"]) .room-count{opacity:.45}
+.plan.has-route-hover .room:not(.is-route-hit) .room-head,.plan.has-route-hover .room:not(.is-route-hit) .room-count{opacity:.42}
+.room.is-empty:not([aria-pressed="true"]) .room-head,.room.is-empty:not([aria-pressed="true"]) .room-count{opacity:.36}
 .room:focus-visible{z-index:3;outline:2px solid var(--accent);outline-offset:-7px}
 .start-tag{position:absolute;transform:translate(-50%,0);display:flex;flex-direction:column;align-items:center;gap:2px;font-size:max(11px,1cqw);font-weight:500;color:var(--muted);text-decoration:none;white-space:nowrap}
 .start-tag svg{width:9px;height:11px;fill:none;stroke:currentColor;stroke-width:1.3}
-.plan-note{display:flex;justify-content:space-between;gap:16px;margin-top:6px;font-size:14px;color:var(--muted)}
-.text-button{border:0;border-bottom:1px solid currentColor;background:transparent;padding:0;border-radius:0;font-size:14px;white-space:nowrap}
+.plan-note{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-top:8px;min-height:24px;font-size:14px;color:var(--muted)}
+#plan-status{min-width:0}
+#plan-status.is-live{color:var(--ink)}
+.text-button{border:0;border-bottom:1px solid currentColor;background:transparent;padding:0;border-radius:0;font-size:14px;white-space:nowrap;color:var(--muted)}
+.text-button:hover{color:var(--accent)}
 @container (max-width:860px){.room.narrow .room-name,.room.bottom .room-name{display:none}}
 @container (max-width:640px){.room-name,.start-tag{display:none}.room.narrow .room-label{font-size:11px}}
 @container (max-width:480px){.room-label{display:none}.room-count,.room.bottom .room-count{font-size:15px;left:8px;bottom:6px}}
@@ -83,17 +110,34 @@ h3{font-size:19px;line-height:1.35;font-weight:600}
 .sidebar{position:sticky;top:24px;align-self:start}
 .filters-panel>summary{display:none}
 .filter-group+.filter-group{margin-top:26px}
-.filter-title{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;font-weight:600}
-#year{accent-color:var(--accent);width:100%;margin:12px 0 0}
+.filter-title{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;font-weight:600;gap:8px}
+.filter-title output{font-weight:500;color:var(--muted);font-size:13px}
+.filter-title output.is-exact{color:var(--accent);font-weight:600}
+
+/* year sparkline */
+.sparkline{display:grid;gap:3px;align-items:end;height:56px;margin-top:10px;padding-top:6px;border-bottom:1px solid var(--line)}
+.spark-bar{height:100%;border:0;border-radius:0;background:transparent;padding:0;display:flex;align-items:flex-end;justify-content:center;position:relative}
+.spark-bar:focus-visible{outline-offset:1px}
+.spark-fill{width:100%;border-radius:1px 1px 0 0;background:var(--ink);opacity:.7;transition:height .18s,background-color .15s,opacity .15s}
+.spark-bar.is-muted .spark-fill{background:var(--line);opacity:.55}
+.spark-bar:hover .spark-fill,.spark-bar:focus-visible .spark-fill{opacity:1;background:var(--accent)}
+.spark-bar.is-exact .spark-fill{background:var(--accent);opacity:1}
+.spark-axis{display:flex;justify-content:space-between;align-items:baseline;margin-top:4px;font-size:11px;color:var(--muted)}
+#spark-hover{color:var(--ink);font-weight:500}
+#year{accent-color:var(--accent);width:100%;margin:8px 0 0}
+
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.chip{background:transparent;border:1px solid var(--line);padding:4px 9px;font-size:14px;line-height:1.4}
+.chip{background:transparent;border:1px solid var(--line);padding:4px 9px;font-size:14px;line-height:1.4;transition:border-color .15s,background-color .15s,color .15s}
+.chip:hover{border-color:var(--ink)}
 .chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .room-chip{display:inline-flex;align-items:center;gap:6px}
 .room-chip i{width:10px;height:10px;background:var(--fill);outline:1px solid currentColor;outline-offset:-1px}
+.room-chip.is-empty:not([aria-pressed="true"]){opacity:.48}
 .room-chips{display:none}
 .more-env{margin-top:10px;font-size:14px}
-.more-env summary{cursor:pointer;text-decoration:underline;text-underline-offset:4px}
-.include{display:flex;align-items:flex-start;gap:8px;font-size:14px;color:var(--muted)}
+.more-env summary{cursor:pointer;text-decoration:underline;text-underline-offset:4px;color:var(--muted)}
+.more-env summary:hover{color:var(--ink)}
+.include{display:flex;align-items:flex-start;gap:8px;font-size:14px;color:var(--muted);cursor:pointer}
 .include input{margin:5px 0 0;accent-color:var(--accent)}
 .include small{font-size:13px}
 
@@ -101,7 +145,9 @@ h3{font-size:19px;line-height:1.35;font-weight:600}
 .block-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;padding-bottom:16px;border-bottom:2px solid var(--ink)}
 .block-note{color:var(--muted);font-size:14px}
 
-.routes{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:32px 36px;margin-top:24px}
+.routes{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:28px 36px;margin-top:24px}
+.route{padding:12px 14px;margin:-12px -14px;border-radius:3px;border:1px solid transparent;transition:border-color .15s,background-color .15s}
+.route:hover,.route:focus-within{border-color:var(--line);background:color-mix(in srgb,var(--surface) 55%,transparent)}
 .route h3{font-size:16px;margin-bottom:10px}
 .route ol{padding-left:22px;font-size:15px}
 .route li{padding-left:4px}
@@ -109,8 +155,6 @@ h3{font-size:19px;line-height:1.35;font-weight:600}
 .route li::marker{color:var(--muted);font-weight:600}
 .route a{font-weight:600;text-decoration-color:var(--line)}
 .route span{color:var(--muted)}
-.more-routes{margin-top:20px;font-size:14px}
-.more-routes summary{cursor:pointer;color:var(--muted)}
 
 .pick-room{margin-top:30px}
 .pick-room-head{display:flex;align-items:center;gap:10px;margin-bottom:6px}
@@ -124,27 +168,63 @@ h3{font-size:19px;line-height:1.35;font-weight:600}
 .pick h4 a:hover{text-decoration:underline}
 .pick p{color:var(--muted);font-size:15px;margin-top:6px}
 
+/* results header, faceted controls, active pills, quick-jump */
 .results-head{padding-bottom:18px;border-bottom:2px solid var(--ink)}
 .results-heading{display:flex;align-items:baseline;justify-content:space-between;gap:20px}
-.result-count{color:var(--muted);font-size:18px}
+.result-count{color:var(--muted);font-size:18px;white-space:nowrap}
 .result-note{margin-top:10px;color:var(--muted);font-size:14px}
-.recent-toggle{margin-top:14px;display:flex;align-items:baseline;gap:10px;font-size:14px}
-.recent-toggle button{border:1px solid var(--line);background:transparent;padding:4px 10px;font-size:14px}
-.recent-toggle button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
-.recent-toggle span{color:var(--muted)}
-.year-group{margin-top:28px}
+.results-bar{margin-top:14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px}
+.quick-toggles{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.toggle-btn{border:1px solid var(--line);background:transparent;padding:4px 10px;font-size:13px;line-height:1.4;color:var(--ink);transition:border-color .15s,background-color .15s,color .15s}
+.toggle-btn:hover{border-color:var(--ink)}
+.toggle-btn[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+#recent[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.recent-inline{display:inline-flex;align-items:baseline;gap:8px}
+.recent-inline[hidden]{display:none}
+.recent-note{color:var(--muted);font-size:13px}
+.sort-wrap{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+.sort-select{height:30px;border:1px solid var(--line);border-radius:3px;background:var(--paper);color:var(--ink);padding:0 8px;font-size:13px;cursor:pointer}
+.sort-select:hover{border-color:var(--ink)}
+
+.active-filters{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:12px 0;border-bottom:1px solid var(--hall)}
+.active-filters[hidden]{display:none}
+.filter-pill{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--surface);padding:3px 9px;font-size:13px;line-height:1.35;color:var(--ink)}
+.filter-pill:hover{border-color:var(--ink)}
+.filter-pill .pill-x{color:var(--muted);font-size:15px;line-height:1}
+.filter-pill:hover .pill-x{color:var(--ink)}
+.active-filters .text-button{margin-left:4px;font-size:13px}
+
+.year-jump{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;padding:12px 0 4px;font-size:13px;color:var(--muted)}
+.year-jump[hidden]{display:none}
+.year-jump-label{font-weight:600;margin-right:2px}
+.year-jump a{text-decoration:none;padding:1px 0;border-bottom:1px solid transparent}
+.year-jump a:hover{color:var(--ink);border-bottom-color:var(--ink)}
+
+.year-group{margin-top:26px}
 .year-title{font-size:14px;font-weight:600;display:flex;align-items:center;gap:14px;margin-bottom:2px}
 .year-title:after{content:'';height:1px;flex:1;background:var(--line)}
 .entries{list-style:none;padding:0;margin:0}
 .entry{padding:20px 0;border-bottom:1px solid var(--hall);position:relative;scroll-margin-top:20px}
 .entry:target{background:linear-gradient(90deg,color-mix(in srgb,var(--accent) 9%,transparent),transparent)}
 .entry.must-read{border-left:4px solid var(--fill);padding-left:16px}
+.entry-head{display:flex;align-items:baseline;gap:6px}
+.entry-title{flex:1;min-width:0}
+.anchor-copy{border:0;background:transparent;padding:0 5px;font-size:15px;font-weight:500;color:var(--muted);opacity:.38;flex-shrink:0;transition:opacity .15s,color .15s}
+.entry:hover .anchor-copy,.anchor-copy:focus-visible,.anchor-copy.is-copied{opacity:1}
+.anchor-copy:hover,.anchor-copy.is-copied{color:var(--accent)}
 .entry-short{font-size:16px;color:var(--muted);margin-top:6px;max-width:72ch}
+mark.hl{background:var(--hl);color:inherit;padding:0 2px;border-radius:2px}
+.entry-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
+.tag-chip{border:1px solid var(--hall);background:transparent;padding:1px 7px;font-size:12px;line-height:1.45;color:var(--muted);transition:border-color .15s,color .15s}
+.tag-chip:hover{border-color:var(--ink);color:var(--ink)}
 .entry-meta,.pick-meta{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;font-size:14px;margin-top:10px}
 .entry-facts{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;color:var(--muted)}
-.entry-links{display:flex;flex-wrap:wrap;gap:4px 16px;font-weight:600}
+.entry-links{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;font-weight:600}
 .entry-links a{text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
 .entry-links a:hover{border-bottom-color:currentColor}
+.bib-btn{border:1px solid var(--line);background:transparent;padding:1px 7px;font-size:12px;font-weight:600;line-height:1.45;color:var(--muted);transition:border-color .15s,color .15s}
+.bib-btn:hover{border-color:var(--ink);color:var(--ink)}
+.bib-btn.is-copied{border-color:var(--accent);color:var(--accent)}
 .entry-room{display:inline-flex;align-items:center;gap:6px;color:var(--ink)}
 .entry-room i{width:10px;height:10px;background:var(--fill);outline:1px solid var(--ink);outline-offset:-1px}
 .must-label{font-weight:600;color:var(--ink)}
@@ -152,28 +232,52 @@ h3{font-size:19px;line-height:1.35;font-weight:600}
 .adjacent-label{color:var(--muted)}
 .empty{padding:40px 0;color:var(--muted)}
 .empty button{display:block;margin-top:16px}
+
+.top-btn{position:fixed;right:24px;bottom:24px;z-index:20;border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:7px 12px;font-size:13px;font-weight:600;box-shadow:0 2px 10px rgba(0,0,0,.08);transition:border-color .15s,color .15s}
+.top-btn:hover{border-color:var(--ink);color:var(--accent)}
+.top-btn[hidden]{display:none}
+
 .footer{border-top:1px solid var(--line);padding:24px 40px;font-size:14px;color:var(--muted)}
 .footer-inner{max-width:var(--wrap);margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .footer a{margin-left:16px}
 
+/* dark mode: system preference unless overridden to light, plus explicit dark */
 @media(prefers-color-scheme:dark){
-  :root{--paper:#172025;--ink:#E6E9E7;--hall:#2C373D;--muted:#B0BBBF;--accent:#7A9BFF;--line:#526068}
-  .plan-art.theme-light{display:none}.plan-art.theme-dark{display:block}
-  .entry.must-read{border-left-color:var(--fill-dark)}
-  .entry-room i,.room-chip i,.pick-room-head i{background:var(--fill-dark)}
-  .recent-toggle button[aria-pressed="true"]{color:#172025}
+  :root:not([data-theme="light"]){--paper:#172025;--ink:#E6E9E7;--hall:#2C373D;--muted:#B0BBBF;--accent:#7A9BFF;--line:#526068;--surface:#202B31;--hl:rgba(122,155,255,.22)}
+  :root:not([data-theme="light"]) .plan-art.theme-light{display:none}
+  :root:not([data-theme="light"]) .plan-art.theme-dark{display:block}
+  :root:not([data-theme="light"]) .plan-art .floor.is-hover,:root:not([data-theme="light"]) .plan-art .floor.is-route-hit{filter:brightness(1.16)}
+  :root:not([data-theme="light"]) .entry.must-read{border-left-color:var(--fill-dark)}
+  :root:not([data-theme="light"]) .entry-room i,:root:not([data-theme="light"]) .room-chip i,:root:not([data-theme="light"]) .pick-room-head i{background:var(--fill-dark)}
+  :root:not([data-theme="light"]) #recent[aria-pressed="true"]{color:#172025}
 }
-@media(prefers-reduced-motion:reduce){.plan-art .swing{animation:none;stroke-dashoffset:0}.plan-art .floor,.plan-art .furniture{transition:none}}
+:root[data-theme="dark"]{--paper:#172025;--ink:#E6E9E7;--hall:#2C373D;--muted:#B0BBBF;--accent:#7A9BFF;--line:#526068;--surface:#202B31;--hl:rgba(122,155,255,.22);color-scheme:dark}
+:root[data-theme="dark"] .plan-art.theme-light{display:none}
+:root[data-theme="dark"] .plan-art.theme-dark{display:block}
+:root[data-theme="dark"] .plan-art .floor.is-hover,:root[data-theme="dark"] .plan-art .floor.is-route-hit{filter:brightness(1.16)}
+:root[data-theme="dark"] .entry.must-read{border-left-color:var(--fill-dark)}
+:root[data-theme="dark"] .entry-room i,:root[data-theme="dark"] .room-chip i,:root[data-theme="dark"] .pick-room-head i{background:var(--fill-dark)}
+:root[data-theme="dark"] #recent[aria-pressed="true"]{color:#172025}
+:root[data-theme="light"]{color-scheme:light}
+:root[data-theme="light"] .plan-art.theme-light{display:block}
+:root[data-theme="light"] .plan-art.theme-dark{display:none}
+
+@media(prefers-reduced-motion:reduce){.plan-art .swing{animation:none;stroke-dashoffset:0}.plan-art .floor,.plan-art .furniture,.room-head,.room-count,.spark-fill{transition:none}}
 @media(max-width:1000px){
   .header-inner,.hero,.layout{padding-left:24px;padding-right:24px}
   .layout{grid-template-columns:220px minmax(0,1fr);gap:36px}
   h1{font-size:36px}
 }
 @media(max-width:760px){
-  .header-inner{flex-wrap:wrap;gap:14px;padding-top:16px;padding-bottom:16px}
-  .repo{margin-left:auto}
-  .search-wrap{order:3;flex-basis:100%;max-width:none}
-  .hero{padding:28px 20px 4px}
+  .header-inner{flex-wrap:wrap;gap:10px 8px;padding:14px 16px}
+  .brand{font-size:17px}
+  .header-actions{margin-left:auto;gap:6px}
+  .hdr-btn{height:30px;font-size:12px;padding:0 7px}
+  .theme-btn{width:30px;padding:0}
+  .repo{margin-left:2px;font-size:13px}
+  .search-wrap{order:3;flex-basis:100%;max-width:none;margin-left:0}
+  .search-kbd{display:none}
+  .hero{padding:26px 20px 4px}
   .hero-top{display:block;margin-bottom:18px}
   h1{font-size:30px;letter-spacing:-.8px}
   .intro{font-size:16px}
@@ -182,79 +286,102 @@ h3{font-size:19px;line-height:1.35;font-weight:600}
   .plan{margin:0 -4px}
   .plan-note{display:none}
   .layout{display:block;padding:20px 20px 56px}
-  .sidebar{position:static;margin-bottom:36px}
+  .sidebar{position:static;margin-bottom:32px}
   .filters-panel{border:1px solid var(--line);border-radius:3px;padding:0 14px}
-  .filters-panel>summary{display:flex;justify-content:space-between;padding:12px 0;font-weight:600;cursor:pointer;list-style:none}
+  .filters-panel>summary{display:flex;justify-content:space-between;align-items:center;padding:12px 0;font-weight:600;cursor:pointer;list-style:none}
+  .filters-panel>summary::-webkit-details-marker{display:none}
   .filters-panel>summary::after{content:'+';color:var(--muted)}
   .filters-panel[open]>summary::after{content:'–'}
   .filters-panel[open]{padding-bottom:16px}
+  .filter-badge{color:var(--accent);font-weight:600;margin-left:6px}
+  .filter-badge[hidden]{display:none}
   .room-chips{display:block}
   h2{font-size:24px}
   .block+.block{margin-top:48px}
+  .block-head{flex-direction:column;gap:4px}
   .picks{grid-template-columns:1fr}
+  .results-bar{align-items:flex-start}
+  .top-btn{right:14px;bottom:14px}
   .footer{padding:24px 20px}
   .footer a:first-child{margin-left:0}
 }
 </style>
 </head>
 <body>
-<a class="skip" href="#content">Skip to papers</a>
+<a class="skip" id="skip-link" href="#content">Skip to papers</a>
 <header class="header"><div class="header-inner">
 <a class="brand" href="./">Awesome AI2-THOR</a>
-<div class="search-wrap"><label class="sr-only" for="search">Search titles and highlights</label><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="search" type="search" placeholder="Search papers and tools…" autocomplete="off"></div>
-<a class="repo" href="https://github.com/XUJay111/awesome-ai2-thor">GitHub</a>
+<div class="search-wrap" id="search-wrap"><label class="sr-only" id="search-label" for="search">Search titles, tags, venues, and arXiv IDs</label><svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="search" type="search" placeholder="Search papers, tags, arXiv…" autocomplete="off"><kbd class="search-kbd" aria-hidden="true">/</kbd><button type="button" class="search-clear" id="search-clear" aria-label="Clear search" hidden>×</button></div>
+<div class="header-actions">
+<button type="button" class="hdr-btn lang-btn" id="lang-toggle" aria-label="Switch language to Chinese"><span class="lang-en">EN</span><span class="lang-sep">/</span><span class="lang-zh">中文</span></button>
+<button type="button" class="hdr-btn theme-btn" id="theme-toggle" aria-label="Theme: Auto" title="Theme: Auto"></button>
+<a class="repo" id="repo-link" href="__REPO_URL__">GitHub</a>
+</div>
 </div></header>
 
 <section class="hero" aria-labelledby="hero-title">
 <div class="hero-top">
 <div><h1 id="hero-title">A map of the THOR family</h1>
-<p class="intro">Papers, benchmarks, datasets, and tools built on AI2-THOR, iTHOR, RoboTHOR, ProcTHOR, ALFRED, and TEACh. Each room is a research direction; open one to see what lives there.</p></div>
-<p class="facts"><b>__NATIVE_COUNT__</b> entries, papers through __UPDATED__</p>
+<p class="intro" id="hero-intro">Papers, benchmarks, datasets, and tools built on AI2-THOR, iTHOR, RoboTHOR, ProcTHOR, ALFRED, and TEACh. Each room is a research direction; open one to see what lives there.</p></div>
+<p class="facts"><b>__NATIVE_COUNT__</b> <span id="hero-facts-tail">entries, papers through __UPDATED__</span></p>
 </div>
 <div class="plan" id="plan" role="group" aria-label="Research rooms">
 __PLAN_SVGS__
 __ROOM_BUTTONS__
 __START_TAG__
 </div>
-<div class="plan-note"><span>Larger rooms hold more papers.</span><button class="text-button" id="all-rooms" type="button">Show all rooms</button></div>
+<div class="plan-note"><span id="plan-status">Larger rooms hold more papers.</span><button class="text-button" id="all-rooms" type="button">Show all rooms</button></div>
 </section>
 
 <main class="layout" id="content">
-<aside class="sidebar" aria-label="Filters">
+<aside class="sidebar" id="sidebar" aria-label="Filters">
 <details class="filters-panel" id="filters-panel" open>
-<summary>Filters</summary>
-<div class="filter-group room-chips"><p class="filter-title">Room</p><div class="chips" id="room-chips" role="group" aria-label="Room filters"></div></div>
-<div class="filter-group"><div class="filter-title"><label for="year">Published from</label><output id="year-value" for="year"></output></div>
+<summary><span class="summary-label"><span id="filters-summary-text">Filters</span><span class="filter-badge" id="filters-badge" hidden></span></span></summary>
+<div class="filter-group room-chips"><p class="filter-title" id="room-filter-title">Room</p><div class="chips" id="room-chips" role="group" aria-label="Room filters"></div></div>
+<div class="filter-group"><div class="filter-title"><label for="year" id="year-label">Published from</label><output id="year-value" for="year"></output></div>
+<div class="sparkline" id="year-sparkline" role="group" aria-label="Entries by publication year"></div>
+<div class="spark-axis"><span id="spark-min"></span><span id="spark-hover"></span><span id="spark-max"></span></div>
 <input type="range" id="year" aria-label="Earliest publication year" step="1"></div>
 <div class="filter-group"><p class="filter-title" id="env-label">Environment</p>
 <div class="chips" id="environments" role="group" aria-labelledby="env-label"></div>
-<details class="more-env"><summary>More environments</summary><div class="chips" id="more-environments" role="group" aria-label="More environment filters"></div></details></div>
-<div class="filter-group"><label class="include"><input id="include-adjacent" type="checkbox"><span>Include ALFWorld text-only papers<br><small>Kept out of room counts.</small></span></label></div>
+<details class="more-env"><summary id="more-env-summary">More environments</summary><div class="chips" id="more-environments" role="group" aria-label="More environment filters"></div></details></div>
+<div class="filter-group"><label class="include"><input id="include-adjacent" type="checkbox"><span><span id="adjacent-text">Include ALFWorld text-only papers</span><br><small id="adjacent-note">Kept out of room counts.</small></span></label></div>
 </details>
 </aside>
 
 <div class="content">
 <section class="block" id="start" aria-labelledby="start-title">
-<div class="block-head"><h2 id="start-title">Start here</h2><span class="block-note">Three steps each, in reading order</span></div>
+<div class="block-head"><h2 id="start-title">Start here</h2><span class="block-note" id="start-note">Three steps each, in reading order</span></div>
 <div class="routes" id="routes"></div>
 </section>
 
 <section class="block" id="picks" aria-labelledby="picks-title">
-<div class="block-head"><h2 id="picks-title">Must-read</h2><span class="block-note">Two to four per room, chosen for lasting influence</span></div>
+<div class="block-head"><h2 id="picks-title">Must-read</h2><span class="block-note" id="picks-note">Two to four per room, chosen for lasting influence</span></div>
 <div id="pick-list"></div>
 </section>
 
 <section class="block results" id="results" tabindex="-1" aria-labelledby="results-title">
 <div class="results-head"><div class="results-heading"><h2 id="results-title">Everything</h2><span class="result-count" id="result-count" role="status" aria-live="polite"></span></div>
 <p class="result-note" id="result-note"></p>
-<div class="recent-toggle" id="recent-wrap" hidden><button type="button" id="recent" aria-pressed="false"></button><span id="recent-note"></span></div></div>
+<div class="results-bar">
+<div class="quick-toggles" role="group" aria-label="Quick filters">
+<button type="button" class="toggle-btn" id="filter-must" aria-pressed="false">Must-read</button>
+<button type="button" class="toggle-btn" id="filter-code" aria-pressed="false">Has code</button>
+<span class="recent-inline" id="recent-wrap" hidden><button type="button" class="toggle-btn" id="recent" aria-pressed="false"></button><span class="recent-note" id="recent-note"></span></span>
+</div>
+<div class="sort-wrap"><label for="sort" id="sort-label">Sort</label><select id="sort" class="sort-select"><option value="year">Year ↓</option><option value="added">Recently added</option><option value="title">Title A–Z</option></select></div>
+</div></div>
+<div class="active-filters" id="active-filters" hidden></div>
+<nav class="year-jump" id="year-jump" aria-label="Jump to year" hidden></nav>
 <div id="entry-list"></div>
-<noscript><p class="empty">Enable JavaScript to filter this catalog, or <a href="https://github.com/XUJay111/awesome-ai2-thor#contents">read the full index on GitHub</a>.</p></noscript>
+<noscript><p class="empty">Enable JavaScript to filter this catalog, or <a href="__REPO_URL__#contents">read the full index on GitHub</a>.</p></noscript>
 </section>
 </div>
 </main>
 
-<footer class="footer"><div class="footer-inner"><span>Papers through __UPDATED__ / __NATIVE_COUNT__ simulator-family entries</span><span><a href="https://github.com/XUJay111/awesome-ai2-thor/blob/main/CONTRIBUTING.md">Contribute</a><a href="https://github.com/XUJay111/awesome-ai2-thor/blob/main/README.zh-CN.md">中文</a><a href="https://github.com/XUJay111/awesome-ai2-thor/blob/main/LICENSE">CC0</a></span></div></footer>
+<button type="button" class="top-btn" id="back-to-top" hidden>Top ↑</button>
+
+<footer class="footer"><div class="footer-inner"><span id="footer-stats">Papers through __UPDATED__ / __NATIVE_COUNT__ simulator-family entries</span><span><a id="footer-contribute" href="__REPO_URL__/blob/main/CONTRIBUTING.md">Contribute</a><a id="footer-readme" href="__REPO_URL__/blob/main/README.zh-CN.md">中文</a><a href="__REPO_URL__/blob/main/LICENSE">CC0</a></span></div></footer>
 <script type="application/json" id="catalog-data">__DATA__</script>
 <script type="application/json" id="route-data">__ROUTES__</script>
 <script>
@@ -262,167 +389,1064 @@ __START_TAG__
 const entries = JSON.parse(document.getElementById('catalog-data').textContent);
 const routes = JSON.parse(document.getElementById('route-data').textContent);
 const rooms = __ROOMS__;
+const META_UPDATED = '__UPDATED__';
+const META_NATIVE = '__NATIVE_COUNT__';
+const REPO_URL = '__REPO_URL__';
 const native = entries.filter(e => e.scope === 'thor-native');
 const knownYears = native.map(e => Number(e.year)).filter(Boolean);
 const firstYear = Math.min(...knownYears), lastYear = Math.max(...knownYears);
+const allYears = Array.from({length: lastYear - firstYear + 1}, (_, i) => firstYear + i);
 const envs = [...new Set(entries.flatMap(e => e.env))].filter(e => e !== 'Unconfirmed').sort();
 const $ = id => document.getElementById(id);
-const search = $('search'), year = $('year'), include = $('include-adjacent'), plan = $('plan');
+const search = $('search'), searchWrap = $('search-wrap'), searchClear = $('search-clear');
+const year = $('year'), include = $('include-adjacent'), plan = $('plan'), sortSelect = $('sort');
 const recentCount = entries.filter(e => e.new).length;
-let state = {room:'', env:'', q:'', year:firstYear, adjacent:false, recent:false};
 const coreEnvs = ['AI2-THOR','iTHOR','RoboTHOR','ProcTHOR','ALFRED','TEACh','EmbodiedBench'];
-const labels = {paper:'Paper',arxiv:'arXiv',project:'Project',code:'Code',dataset:'Dataset',tutorial:'Tutorial',note:'Note',official_code:'Official code',dataset_tools:'Dataset tools',sgclip_code:'SGCLIP code',acl_anthology:'Paper',challenge:'Challenge',workshop:'Workshop'};
+const nativeRoomTotals = Object.fromEntries(rooms.map(r => [r.key, native.filter(e => e.section === r.key).length]));
+
+const I18N = {
+  en: {
+    pageTitle: 'Awesome AI2-THOR — A map of the THOR family',
+    skip: 'Skip to papers',
+    searchLabel: 'Search titles, tags, venues, and arXiv IDs',
+    searchPlaceholder: 'Search papers, tags, arXiv…',
+    clearSearch: 'Clear search',
+    switchLang: 'Switch language to Chinese',
+    heroTitle: 'A map of the THOR family',
+    heroIntro: 'Papers, benchmarks, datasets, and tools built on AI2-THOR, iTHOR, RoboTHOR, ProcTHOR, ALFRED, and TEACh. Each room is a research direction; open one to see what lives there.',
+    heroFactsTail: `entries, papers through ${META_UPDATED}`,
+    startHere: 'Start here',
+    planNoteDefault: 'Larger rooms hold more papers.',
+    showAllRooms: 'Show all rooms',
+    filters: 'Filters',
+    room: 'Room',
+    publishedFrom: 'Published from',
+    publishedIn: 'Published in',
+    anyYear: 'Any year',
+    yearOnly: y => `${y} only`,
+    environment: 'Environment',
+    all: 'All',
+    moreEnvs: 'More environments',
+    adjacentText: 'Include ALFWorld text-only papers',
+    adjacentNote: 'Kept out of room counts.',
+    startNote: 'Three steps each, in reading order',
+    mustRead: 'Must-read',
+    picksNote: 'Two to four per room, chosen for lasting influence',
+    everything: 'Everything',
+    results: 'Results',
+    hasCode: 'Has code',
+    recentBtn: n => `Recently added (${n})`,
+    recentNote: 'in the last 30 days',
+    sortLabel: 'Sort',
+    sortYear: 'Year ↓',
+    sortAdded: 'Recently added',
+    sortTitle: 'Title A–Z',
+    count: n => n + (n === 1 ? ' entry' : ' entries'),
+    filteredCount: (m, t) => `${m} / ${t} entries`,
+    resultActive: 'Matching papers, benchmarks, datasets, and tools.',
+    resultAll: 'Every simulator-family entry, newest first.',
+    undatedHidden: ' Undated resources are hidden.',
+    includesAdjacent: ' Includes separately labeled text-only work.',
+    undated: 'Undated resources',
+    addedGroup: d => `Added ${d}`,
+    jumpLabel: 'Jump to year:',
+    empty: 'No entries match these filters.',
+    resetFilters: 'Reset filters',
+    resetAll: 'Reset all',
+    pillRoom: v => `Room: ${v}`,
+    pillEnv: v => `Env: ${v}`,
+    pillYearFrom: y => `From ${y}`,
+    pillYearExact: y => `Year: ${y}`,
+    pillQuery: q => `“${q}”`,
+    pillAdjacent: 'ALFWorld text-only',
+    pillSort: v => `Sort: ${v}`,
+    newBadge: 'New',
+    adjacentBadge: 'Text-only ALFWorld',
+    resource: 'Resource',
+    bibtex: 'BibTeX',
+    copied: 'Copied',
+    copyAnchor: t => `Copy direct link to ${t}`,
+    copyBibtex: t => `Copy BibTeX for ${t}`,
+    top: 'Top ↑',
+    footerStats: `Papers through ${META_UPDATED} / ${META_NATIVE} simulator-family entries`,
+    contribute: 'Contribute',
+    readmeLabel: '中文 README',
+    readmeHref: `${REPO_URL}/blob/main/README.zh-CN.md`,
+    themeNames: {auto: 'Theme: System auto', light: 'Theme: Light', dark: 'Theme: Dark'},
+    links: {paper:'Paper',arxiv:'arXiv',project:'Project',code:'Code',dataset:'Dataset',tutorial:'Tutorial',note:'Note',official_code:'Official code',dataset_tools:'Dataset tools',sgclip_code:'SGCLIP code',acl_anthology:'Paper',challenge:'Challenge',workshop:'Workshop'}
+  },
+  zh: {
+    pageTitle: 'Awesome AI2-THOR — THOR 家族图谱',
+    skip: '跳到论文列表',
+    searchLabel: '搜索标题、标签、会议与 arXiv 编号',
+    searchPlaceholder: '搜索论文、标签、arXiv 编号…',
+    clearSearch: '清除搜索',
+    switchLang: 'Switch language to English',
+    heroTitle: 'THOR 家族图谱',
+    heroIntro: '收录基于 AI2-THOR、iTHOR、RoboTHOR、ProcTHOR、ALFRED 与 TEACh 的论文、基准、数据集和工具。每个房间对应一个研究方向，点击房间查看收录条目。',
+    heroFactsTail: `条收录，论文截至 ${META_UPDATED}`,
+    startHere: '开始阅读',
+    planNoteDefault: '房间面积越大，收录论文越多。',
+    showAllRooms: '显示全部房间',
+    filters: '筛选',
+    room: '房间',
+    publishedFrom: '发表年份',
+    publishedIn: '限定年份',
+    anyYear: '全部年份',
+    yearOnly: y => `仅 ${y} 年`,
+    environment: '环境',
+    all: '全部',
+    moreEnvs: '更多环境',
+    adjacentText: '包含 ALFWorld 纯文本论文',
+    adjacentNote: '不计入房间条目数。',
+    startNote: '每条路线三步，按推荐顺序阅读',
+    mustRead: '必读论文',
+    picksNote: '每个房间精选 2–4 篇具长期影响力的工作',
+    everything: '全部条目',
+    results: '筛选结果',
+    hasCode: '含代码',
+    recentBtn: n => `最近新增 (${n})`,
+    recentNote: '近 30 天内收录',
+    sortLabel: '排序',
+    sortYear: '按年份 ↓',
+    sortAdded: '最近新增',
+    sortTitle: '按标题 A–Z',
+    count: n => `${n} 条`,
+    filteredCount: (m, t) => `${m} / ${t} 条`,
+    resultActive: '符合当前筛选条件的论文、基准、数据集与工具。',
+    resultAll: '全部模拟器家族条目，按最新优先排列。',
+    undatedHidden: '未注明年份的资源已隐藏。',
+    includesAdjacent: '已包含单独标注的纯文本相关工作。',
+    undated: '未注明年份资源',
+    addedGroup: d => `收录于 ${d}`,
+    jumpLabel: '年份直达：',
+    empty: '没有符合当前筛选条件的条目。',
+    resetFilters: '重置筛选',
+    resetAll: '重置全部',
+    pillRoom: v => `房间：${v}`,
+    pillEnv: v => `环境：${v}`,
+    pillYearFrom: y => `${y} 年起`,
+    pillYearExact: y => `年份：${y}`,
+    pillQuery: q => `“${q}”`,
+    pillAdjacent: 'ALFWorld 纯文本',
+    pillSort: v => `排序：${v}`,
+    newBadge: '新收录',
+    adjacentBadge: '纯文本 ALFWorld',
+    resource: '资源',
+    bibtex: 'BibTeX',
+    copied: '已复制',
+    copyAnchor: t => `复制《${t}》的直达链接`,
+    copyBibtex: t => `复制《${t}》的 BibTeX 引用`,
+    top: '顶部 ↑',
+    footerStats: `论文截至 ${META_UPDATED} / 共 ${META_NATIVE} 条模拟器家族条目`,
+    contribute: '参与贡献',
+    readmeLabel: 'English README',
+    readmeHref: `${REPO_URL}/blob/main/README.md`,
+    themeNames: {auto: '主题：跟随系统', light: '主题：浅色', dark: '主题：深色'},
+    links: {paper:'论文',arxiv:'arXiv',project:'主页',code:'代码',dataset:'数据集',tutorial:'教程',note:'笔记',official_code:'官方代码',dataset_tools:'数据工具',sgclip_code:'SGCLIP 代码',acl_anthology:'论文',challenge:'挑战赛',workshop:'研讨会'}
+  }
+};
+
+function extractArxivId(e){
+  for(const url of Object.values(e.links || {})){
+    const m = String(url).match(/arxiv\.org\/(?:abs|pdf)\/(\d{4}\.\d{4,5})/i);
+    if(m) return m[1];
+  }
+  return '';
+}
+function hasCodeLink(e){
+  const l = e.links || {};
+  return Boolean(l.code || l.official_code || l.sgclip_code);
+}
+function dedupTopicTags(e){
+  const skip = new Set([
+    ...(e.env || []).map(v => String(v).toLowerCase()),
+    (e.venue || '').toLowerCase(),
+    'arxiv',
+  ]);
+  const seen = new Set();
+  const out = [];
+  for(const raw of (e.tags || [])){
+    const tag = String(raw || '').trim();
+    if(!tag || /^\d{4}$/.test(tag)) continue;
+    const low = tag.toLowerCase();
+    if(skip.has(low) || seen.has(low)) continue;
+    seen.add(low);
+    out.push(tag);
+    if(out.length >= 3) break;
+  }
+  return out;
+}
+
+for(const e of entries){
+  e._arxiv = extractArxivId(e);
+  e._hasCode = hasCodeLink(e);
+  e._topicTags = dedupTopicTags(e);
+  e._searchText = [
+    e.title, e.short, e.highlight, e.short_zh || '', e.highlight_zh || '',
+    e.venue || '', (e.env || []).join(' '), (e.tags || []).join(' '),
+    e.connection || '', e._arxiv
+  ].join(' ').toLocaleLowerCase();
+}
+
+let state = {room:'', env:'', q:'', year:firstYear, yearMode:'from', adjacent:false, recent:false, must:false, code:false, sort:'year', lang:'en'};
+let hoveredRoom = '';
+let themeMode = 'auto';
+
+function safeStorageGet(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
+function safeStorageSet(k,v){ try{ if(v===null) localStorage.removeItem(k); else localStorage.setItem(k,v); }catch(e){} }
+const media = q => window.matchMedia ? window.matchMedia(q) : {matches:false};
+function t(){ return I18N[state.lang] || I18N.en; }
+function roomText(r, field){ return state.lang === 'zh' ? r[field + '_zh'] : r[field]; }
+
+function initTheme(){
+  const saved = safeStorageGet('thor-theme');
+  themeMode = (saved === 'light' || saved === 'dark') ? saved : 'auto';
+  applyTheme();
+}
+function applyTheme(){
+  if(themeMode === 'light' || themeMode === 'dark') document.documentElement.dataset.theme = themeMode;
+  else delete document.documentElement.dataset.theme;
+  const btn = $('theme-toggle');
+  const label = t().themeNames[themeMode];
+  btn.setAttribute('aria-label', label);
+  btn.title = label;
+  btn.dataset.mode = themeMode;
+  const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
+  svg.setAttribute('viewBox','0 0 20 20');
+  svg.setAttribute('aria-hidden','true');
+  svg.setAttribute('fill','none');
+  svg.setAttribute('stroke','currentColor');
+  svg.setAttribute('stroke-width','1.6');
+  if(themeMode === 'light'){
+    const c = document.createElementNS('http://www.w3.org/2000/svg','circle');
+    c.setAttribute('cx','10');c.setAttribute('cy','10');c.setAttribute('r','3.6');
+    const p = document.createElementNS('http://www.w3.org/2000/svg','path');
+    p.setAttribute('d','M10 2v2.2M10 15.8V18M2 10h2.2M15.8 10H18M4.3 4.3l1.6 1.6M14.1 14.1l1.6 1.6M15.7 4.3l-1.6 1.6M5.9 14.1l-1.6 1.6');
+    svg.append(c, p);
+  }else if(themeMode === 'dark'){
+    const p = document.createElementNS('http://www.w3.org/2000/svg','path');
+    p.setAttribute('d','M15.6 12.6A6.4 6.4 0 0 1 7.4 4.4a6.5 6.5 0 1 0 8.2 8.2Z');
+    svg.append(p);
+  }else{
+    const c = document.createElementNS('http://www.w3.org/2000/svg','circle');
+    c.setAttribute('cx','10');c.setAttribute('cy','10');c.setAttribute('r','6.5');
+    const p = document.createElementNS('http://www.w3.org/2000/svg','path');
+    p.setAttribute('d','M10 3.5a6.5 6.5 0 0 1 0 13Z');
+    p.setAttribute('fill','currentColor');
+    p.setAttribute('stroke','none');
+    svg.append(c, p);
+  }
+  btn.replaceChildren(svg);
+}
+function cycleTheme(){
+  const sysDark = media('(prefers-color-scheme: dark)').matches;
+  if(themeMode === 'auto') themeMode = sysDark ? 'light' : 'dark';
+  else if(themeMode === (sysDark ? 'light' : 'dark')) themeMode = sysDark ? 'dark' : 'light';
+  else themeMode = 'auto';
+  safeStorageSet('thor-theme', themeMode === 'auto' ? null : themeMode);
+  applyTheme();
+}
 
 function loadState(){
   const p = new URLSearchParams(location.search);
   const number = Number(p.get('year') || firstYear);
-  const env = envs.find(value=>value.toLowerCase()===(p.get('env')||'').toLowerCase())||'';
-  state = {room:rooms.some(r=>r.key===p.get('room'))?p.get('room'):'', env, q:(p.get('q')||'').slice(0,500), year:Math.max(firstYear,Math.min(lastYear,Number.isFinite(number)?Math.trunc(number):firstYear)), adjacent:p.get('text')==='1', recent:p.get('new')==='1'&&recentCount>0};
-  search.value=state.q; year.min=firstYear; year.max=lastYear; year.value=state.year; include.checked=state.adjacent;
+  const env = envs.find(value => value.toLowerCase() === (p.get('env') || '').toLowerCase()) || '';
+  const urlLang = p.get('lang');
+  const savedLang = safeStorageGet('thor-lang');
+  const lang = (urlLang === 'zh' || urlLang === 'en') ? urlLang : (savedLang === 'zh' ? 'zh' : 'en');
+  const sortParam = p.get('sort');
+  const sort = (sortParam === 'added' || sortParam === 'title') ? sortParam : 'year';
+  const clampedYear = Math.max(firstYear, Math.min(lastYear, Number.isFinite(number) ? Math.trunc(number) : firstYear));
+  const yearMode = p.get('year_mode') === 'exact' && p.has('year') ? 'exact' : 'from';
+  state = {
+    room: rooms.some(r => r.key === p.get('room')) ? p.get('room') : '',
+    env,
+    q: (p.get('q') || '').slice(0, 500),
+    year: clampedYear,
+    yearMode,
+    adjacent: p.get('text') === '1',
+    recent: p.get('new') === '1' && recentCount > 0,
+    must: p.get('must') === '1',
+    code: p.get('code') === '1',
+    sort,
+    lang
+  };
+  search.value = state.q;
+  year.min = firstYear;
+  year.max = lastYear;
+  year.value = state.year;
+  include.checked = state.adjacent;
+  sortSelect.value = state.sort;
 }
 function saveState(){
   const p = new URLSearchParams();
-  if(state.room)p.set('room',state.room);
-  if(state.env)p.set('env',state.env.toLowerCase());
-  if(state.q)p.set('q',state.q);
-  if(state.year!==firstYear)p.set('year',state.year);
-  if(state.adjacent)p.set('text','1');
-  if(state.recent)p.set('new','1');
-  history.replaceState(null,'',location.pathname+(p.size?'?'+p.toString():'')+location.hash);
+  if(state.lang === 'zh') p.set('lang', 'zh');
+  if(state.room) p.set('room', state.room);
+  if(state.env) p.set('env', state.env.toLowerCase());
+  if(state.q) p.set('q', state.q);
+  if(state.yearMode === 'exact'){ p.set('year', state.year); p.set('year_mode', 'exact'); }
+  else if(state.year !== firstYear){ p.set('year', state.year); }
+  if(state.adjacent) p.set('text', '1');
+  if(state.recent) p.set('new', '1');
+  if(state.must) p.set('must', '1');
+  if(state.code) p.set('code', '1');
+  if(state.sort !== 'year') p.set('sort', state.sort);
+  history.replaceState(null, '', location.pathname + (p.size ? '?' + p.toString() : '') + location.hash);
 }
+
 function element(tag, className, text){
-  const el=document.createElement(tag);
-  if(className)el.className=className;
-  if(text!==undefined)el.textContent=text;
+  const el = document.createElement(tag);
+  if(className) el.className = className;
+  if(text !== undefined) el.textContent = text;
   return el;
 }
-function filtering(){return Boolean(state.room||state.env||state.q.trim()||state.year!==firstYear||state.adjacent||state.recent);}
-function reset(){state={room:'',env:'',q:'',year:firstYear,adjacent:false,recent:false};search.value='';year.value=firstYear;include.checked=false;render(true);}
-function roomOf(e){return rooms.find(r=>r.key===e.section);}
-function paint(el, room){el.style.setProperty('--fill',room.color);el.style.setProperty('--fill-dark',room.dark);}
-function linkRow(e){
-  const links=element('div','entry-links');
-  for(const [type,url] of Object.entries(e.links)){
-    const a=element('a','',labels[type]||'Resource');a.href=url;a.setAttribute('aria-label',(labels[type]||'Resource')+' for '+e.title);links.append(a);
+function queryTokens(){
+  return state.q.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
+}
+function matchesQuery(e, tokens){
+  if(!tokens.length) return true;
+  return tokens.every(tok => e._searchText.includes(tok));
+}
+function matchesYear(e){
+  if(state.yearMode === 'exact') return Number(e.year) === state.year;
+  return !e.year ? state.year === firstYear : Number(e.year) >= state.year;
+}
+function hasNonRoomFilter(){
+  return Boolean(state.env || state.q.trim() || state.year !== firstYear || state.yearMode === 'exact' || state.recent || state.must || state.code);
+}
+function filtering(){
+  return Boolean(state.room || hasNonRoomFilter() || state.adjacent || state.sort !== 'year');
+}
+function sidebarFilterCount(){
+  let n = 0;
+  if(state.room) n++;
+  if(state.env) n++;
+  if(state.year !== firstYear || state.yearMode === 'exact') n++;
+  if(state.adjacent) n++;
+  if(state.must) n++;
+  if(state.code) n++;
+  if(state.recent) n++;
+  if(state.q.trim()) n++;
+  return n;
+}
+function reset(){
+  const lang = state.lang;
+  state = {room:'', env:'', q:'', year:firstYear, yearMode:'from', adjacent:false, recent:false, must:false, code:false, sort:'year', lang};
+  search.value = '';
+  year.value = firstYear;
+  include.checked = false;
+  sortSelect.value = 'year';
+  render(true);
+}
+function roomOf(e){ return rooms.find(r => r.key === e.section); }
+function paint(el, room){ el.style.setProperty('--fill', room.color); el.style.setProperty('--fill-dark', room.dark); }
+
+function highlightNodes(text, tokens){
+  const str = String(text || '');
+  if(!tokens.length) return document.createTextNode(str);
+  const unique = [...new Set(tokens)].sort((a, b) => b.length - a.length);
+  const pattern = new RegExp('(' + unique.map(s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')', 'gi');
+  const frag = document.createDocumentFragment();
+  let last = 0, match;
+  while((match = pattern.exec(str)) !== null){
+    if(match.index > last) frag.append(document.createTextNode(str.slice(last, match.index)));
+    frag.append(element('mark', 'hl', match[0]));
+    last = pattern.lastIndex;
+    if(match[0].length === 0) pattern.lastIndex++;
+  }
+  if(last < str.length) frag.append(document.createTextNode(str.slice(last)));
+  return frag;
+}
+
+function copyText(text){
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    return navigator.clipboard.writeText(text).catch(() => fallbackCopy(text));
+  }
+  return Promise.resolve(fallbackCopy(text));
+}
+function fallbackCopy(text){
+  try{
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.append(ta);
+    ta.select();
+    if(document.execCommand) document.execCommand('copy');
+    ta.remove();
+  }catch(e){}
+}
+function buildBibtex(e){
+  const words = e.title.toLowerCase().replace(/[^a-z0-9\s]/g, ' ').trim().split(/\s+/).filter(w => !['a','an','the','on','for','in','of','to','with','and'].includes(w));
+  const keyBase = (words.slice(0, 2).join('') || 'thor').slice(0, 20);
+  const key = keyBase + (e.year || 'nd');
+  const venue = (e.venue || '').trim();
+  const primaryUrl = e.links.paper || e.links.arxiv || e.links.acl_anthology || e.links.project || Object.values(e.links)[0] || '';
+  const isConf = /\b(CVPR|ICCV|ECCV|NeurIPS|ICLR|ICML|ACL|EMNLP|NAACL|CoRL|ICRA|IROS|AAAI|RSS|CHI|WACV|BMVC|IJCAI|AAMAS|KDD|SIGGRAPH|MM|UAI|AISTATS|COLM|Findings|Workshop)\b/i.test(venue);
+  const isJournal = /\b(TMLR|IJCV|TPAMI|PAMI|RA-L|RAL|T-RO|TRO|JMLR|IJRR|Science|Nature|Transactions|Journal)\b/i.test(venue);
+  let type = 'misc';
+  const fields = [`  title = {{${e.title}}}`];
+  if(e.year) fields.push(`  year = {${e.year}}`);
+  if(isConf){
+    type = 'inproceedings';
+    fields.push(`  booktitle = {${venue}}`);
+  }else if(isJournal){
+    type = 'article';
+    fields.push(`  journal = {${venue}}`);
+  }else if(e._arxiv){
+    type = 'article';
+    fields.push(`  journal = {arXiv preprint arXiv:${e._arxiv}}`);
+  }else if(venue){
+    fields.push(`  howpublished = {${venue}}`);
+  }
+  if(e._arxiv){
+    fields.push(`  eprint = {${e._arxiv}}`);
+    fields.push(`  archivePrefix = {arXiv}`);
+  }
+  if(primaryUrl) fields.push(`  url = {${primaryUrl}}`);
+  return `@${type}{${key},\n${fields.join(',\n')}\n}`;
+}
+function flashCopied(btn, idleText, copiedText){
+  btn.textContent = copiedText;
+  btn.classList.add('is-copied');
+  clearTimeout(btn._timer);
+  btn._timer = setTimeout(() => {
+    btn.textContent = idleText;
+    btn.classList.remove('is-copied');
+  }, 1500);
+}
+
+function linkRow(e, withBibtex = false){
+  const links = element('div', 'entry-links');
+  const dict = t();
+  for(const [type, url] of Object.entries(e.links)){
+    const label = dict.links[type] || dict.resource;
+    const a = element('a', '', label);
+    a.href = url;
+    a.setAttribute('aria-label', `${label} — ${e.title}`);
+    links.append(a);
+  }
+  if(withBibtex){
+    const bib = element('button', 'bib-btn', dict.bibtex);
+    bib.type = 'button';
+    bib.setAttribute('aria-label', dict.copyBibtex(e.title));
+    bib.dataset.bibtex = e.anchor;
+    bib.addEventListener('click', () => {
+      copyText(buildBibtex(e));
+      flashCopied(bib, t().bibtex, t().copied);
+    });
+    links.append(bib);
   }
   return links;
 }
-function makeEntry(e){
-  const room=roomOf(e);
-  const li=element('li','entry'+(e.must_read?' must-read':''));li.id=e.anchor;paint(li,room);
-  li.append(element('h3','',e.title),element('p','entry-short',e.must_read?e.highlight:e.short));
-  const meta=element('div','entry-meta'), facts=element('div','entry-facts');
-  if(e.new)facts.append(element('span','new-label','New'));
-  if(e.must_read)facts.append(element('span','must-label','Must-read'));
-  if(!state.room){const tag=element('span','entry-room');paint(tag,room);tag.append(element('i'),document.createTextNode(room.short));facts.append(tag);}
-  if(e.scope==='alfworld-adjacent')facts.append(element('span','adjacent-label','Text-only ALFWorld'));
-  facts.append(element('span','entry-env',e.env.join(' / ')));
-  if(e.venue)facts.append(element('span','entry-env',e.venue));
-  meta.append(facts,linkRow(e));li.append(meta);return li;
-}
-function renderRoutes(){
-  const box=$('routes');
-  routes.forEach((route,i)=>{
-    const div=element('div','route');div.append(element('h3','',route.name));
-    const ol=element('ol');
-    for(const step of route.steps){const li=element('li');const a=element('a','',step.label);a.href='#'+step.anchor;li.append(a,document.createTextNode(' '),element('span','','— '+step.note));ol.append(li);}
-    div.append(ol);box.append(div);
+
+function makeEntry(e, tokens, showYearInFacts){
+  const room = roomOf(e);
+  const dict = t();
+  const li = element('li', 'entry' + (e.must_read ? ' must-read' : ''));
+  li.id = e.anchor;
+  paint(li, room);
+
+  const head = element('div', 'entry-head');
+  const h3 = element('h3', 'entry-title');
+  h3.append(highlightNodes(e.title, tokens));
+  const anchorBtn = element('button', 'anchor-copy', '#');
+  anchorBtn.type = 'button';
+  anchorBtn.setAttribute('aria-label', dict.copyAnchor(e.title));
+  anchorBtn.title = dict.copyAnchor(e.title);
+  anchorBtn.addEventListener('click', () => {
+    const url = location.origin + location.pathname + location.search + '#' + e.anchor;
+    history.replaceState(null, '', location.pathname + location.search + '#' + e.anchor);
+    copyText(url);
+    flashCopied(anchorBtn, '#', '✓');
   });
+  head.append(h3, anchorBtn);
+
+  const descText = state.lang === 'zh'
+    ? (e.must_read ? (e.highlight_zh || e.highlight) : (e.short_zh || e.short))
+    : (e.must_read ? e.highlight : e.short);
+  const p = element('p', 'entry-short');
+  p.append(highlightNodes(descText, tokens));
+  li.append(head, p);
+
+  if(e._topicTags.length){
+    const tagRow = element('div', 'entry-tags');
+    for(const tag of e._topicTags){
+      const tb = element('button', 'tag-chip', tag);
+      tb.type = 'button';
+      tb.addEventListener('click', () => {
+        state.q = tag;
+        search.value = tag;
+        render(true);
+      });
+      tagRow.append(tb);
+    }
+    li.append(tagRow);
+  }
+
+  const meta = element('div', 'entry-meta'), facts = element('div', 'entry-facts');
+  if(e.new) facts.append(element('span', 'new-label', dict.newBadge));
+  if(e.must_read) facts.append(element('span', 'must-label', dict.mustRead));
+  if(!state.room){
+    const tag = element('span', 'entry-room');
+    paint(tag, room);
+    tag.append(element('i'), document.createTextNode(roomText(room, 'short')));
+    facts.append(tag);
+  }
+  if(showYearInFacts && e.year) facts.append(element('span', 'entry-year', String(e.year)));
+  if(e.scope === 'alfworld-adjacent') facts.append(element('span', 'adjacent-label', dict.adjacentBadge));
+  facts.append(element('span', 'entry-env', e.env.join(' / ')));
+  if(e.venue) facts.append(element('span', 'entry-env', e.venue));
+  meta.append(facts, linkRow(e, true));
+  li.append(meta);
+  return li;
 }
+
+function setRouteHighlight(roomKeys){
+  const set = new Set(roomKeys);
+  plan.classList.toggle('has-route-hover', set.size > 0);
+  for(const el of plan.querySelectorAll('[data-floor],[data-for]')){
+    el.classList.toggle('is-route-hit', set.has(el.dataset.floor || el.dataset.for));
+  }
+  for(const b of plan.querySelectorAll('.room')){
+    b.classList.toggle('is-route-hit', set.has(b.dataset.room));
+  }
+}
+
+function renderRoutes(){
+  const box = $('routes');
+  const frag = document.createDocumentFragment();
+  routes.forEach(route => {
+    const div = element('div', 'route');
+    const visited = [...new Set(route.steps.map(s => s.room).filter(Boolean))];
+    div.dataset.rooms = visited.join(',');
+    div.append(element('h3', '', state.lang === 'zh' ? route.name_zh : route.name));
+    const ol = element('ol');
+    for(const step of route.steps){
+      const li = element('li');
+      const a = element('a', '', state.lang === 'zh' ? step.label_zh : step.label);
+      a.href = '#' + step.anchor;
+      li.append(a, document.createTextNode(' '), element('span', '', '— ' + (state.lang === 'zh' ? step.note_zh : step.note)));
+      ol.append(li);
+    }
+    div.append(ol);
+    div.addEventListener('pointerenter', () => setRouteHighlight(visited));
+    div.addEventListener('pointerleave', () => setRouteHighlight([]));
+    div.addEventListener('focusin', () => setRouteHighlight(visited));
+    div.addEventListener('focusout', ev => { if(!div.contains(ev.relatedTarget)) setRouteHighlight([]); });
+    frag.append(div);
+  });
+  box.replaceChildren(frag);
+}
+
 function renderPicks(){
-  const box=$('pick-list');
+  const box = $('pick-list');
+  const frag = document.createDocumentFragment();
+  const dict = t();
   for(const room of rooms){
-    const picks=native.filter(e=>e.must_read&&e.section===room.key);
-    if(!picks.length)continue;
-    const group=element('section','pick-room');paint(group,room);
-    const head=element('div','pick-room-head');head.append(element('i'),element('h3','',room.short),element('span','',room.room));
-    const ul=element('ul','picks');
+    const picks = native.filter(e => e.must_read && e.section === room.key);
+    if(!picks.length) continue;
+    const group = element('section', 'pick-room');
+    paint(group, room);
+    const head = element('div', 'pick-room-head');
+    head.append(element('i'), element('h3', '', roomText(room, 'short')), element('span', '', roomText(room, 'room')));
+    const ul = element('ul', 'picks');
     for(const e of picks){
-      const li=element('li','pick');
-      const h=element('h4');const a=element('a','',e.title);a.href='#'+e.anchor;h.append(a);
-      const meta=element('div','pick-meta');const facts=element('div','entry-facts');
-      facts.append(element('span','',[e.venue,e.year].filter(Boolean).join(' ')||'Resource'),element('span','',e.env.join(' / ')));
-      meta.append(facts,linkRow(e));
-      li.append(h,element('p','',e.highlight),meta);ul.append(li);
+      const li = element('li', 'pick');
+      const h = element('h4');
+      const a = element('a', '', e.title);
+      a.href = '#' + e.anchor;
+      h.append(a);
+      const meta = element('div', 'pick-meta');
+      const facts = element('div', 'entry-facts');
+      facts.append(element('span', '', [e.venue, e.year].filter(Boolean).join(' ') || dict.resource), element('span', '', e.env.join(' / ')));
+      meta.append(facts, linkRow(e, false));
+      li.append(h, element('p', '', state.lang === 'zh' ? (e.highlight_zh || e.highlight) : e.highlight), meta);
+      ul.append(li);
     }
-    group.append(head,ul);box.append(group);
+    group.append(head, ul);
+    frag.append(group);
   }
+  box.replaceChildren(frag);
 }
-function syncPlan(){
-  plan.classList.toggle('has-selection',Boolean(state.room));
-  for(const el of plan.querySelectorAll('[data-floor],[data-for]'))el.classList.toggle('is-selected',(el.dataset.floor||el.dataset.for)===state.room);
-  for(const b of document.querySelectorAll('.room'))b.setAttribute('aria-pressed',String(b.dataset.room===state.room));
-  for(const b of document.querySelectorAll('[data-room-chip]'))b.setAttribute('aria-pressed',String(b.dataset.roomChip===state.room));
-}
-function render(writeURL=false){
-  const query=state.q.trim().toLocaleLowerCase();
-  const filtered=entries.filter(e => (state.adjacent||e.scope==='thor-native') && (!state.room||e.section===state.room) && (!state.env||e.env.includes(state.env)) && (!e.year?state.year===firstYear:Number(e.year)>=state.year) && (!query||(e.title+' '+e.short+' '+e.highlight).toLocaleLowerCase().includes(query)) && (!state.recent||e.new));
-  filtered.sort((a,b)=>(Number(b.year)||0)-(Number(a.year)||0)||Number(b.must_read)-Number(a.must_read)||b.order-a.order||a.title.localeCompare(b.title));
-  const active=filtering();
-  $('start').hidden=active;$('picks').hidden=active;
-  syncPlan();
-  for(const button of document.querySelectorAll('.chip[data-env]'))button.setAttribute('aria-pressed',String(button.dataset.env===state.env));
-  $('recent').setAttribute('aria-pressed',String(state.recent));
-  $('year-value').textContent=state.year===firstYear?'Any year':state.year+'–'+lastYear;
-  const room=rooms.find(r=>r.key===state.room);
-  $('results-title').textContent=room?room.label:(active?'Results':'Everything');
-  $('result-count').textContent=filtered.length+(filtered.length===1?' entry':' entries');
-  $('result-note').textContent=(room?room.note:(active?'Matching papers, benchmarks, datasets, and tools.':'Every simulator-family entry, newest first.'))+(state.year>firstYear?' Undated resources are hidden.':'')+(state.adjacent?' Includes separately labeled text-only work.':'');
-  const content=document.createDocumentFragment();let currentYear=null,list;
-  for(const e of filtered){
-    const group=e.year||'Undated resources';
-    if(group!==currentYear){
-      currentYear=group;const section=element('section','year-group');const heading=element('h3','year-title',String(group));
-      heading.id='year-'+String(group).replaceAll(' ','-');section.setAttribute('aria-labelledby',heading.id);
-      list=element('ul','entries');section.append(heading,list);content.append(section);
+
+function computeRoomMatchCounts(tokens){
+  if(!hasNonRoomFilter()) return null;
+  const counts = Object.fromEntries(rooms.map(r => [r.key, 0]));
+  for(const e of native){
+    if((!state.env || e.env.includes(state.env))
+      && matchesYear(e)
+      && matchesQuery(e, tokens)
+      && (!state.recent || e.new)
+      && (!state.must || e.must_read)
+      && (!state.code || e._hasCode)){
+      counts[e.section] = (counts[e.section] || 0) + 1;
     }
-    list.append(makeEntry(e));
   }
-  if(!filtered.length){const empty=element('p','empty','No entries match these filters.');const button=element('button','text-button','Reset filters');button.type='button';button.addEventListener('click',reset);empty.append(button);content.append(empty);}
+  return counts;
+}
+
+function updatePlanStatus(roomCountsMap){
+  const status = $('plan-status');
+  const dict = t();
+  if(!hoveredRoom){
+    status.textContent = dict.planNoteDefault;
+    status.classList.remove('is-live');
+    return;
+  }
+  const r = rooms.find(x => x.key === hoveredRoom);
+  if(!r) return;
+  const total = nativeRoomTotals[r.key];
+  const matched = roomCountsMap ? roomCountsMap[r.key] : total;
+  const countStr = roomCountsMap ? dict.filteredCount(matched, total) : dict.count(total);
+  status.textContent = `${roomText(r, 'label')} (${roomText(r, 'room')}) — ${roomText(r, 'note')} · ${countStr}`;
+  status.classList.add('is-live');
+}
+
+function syncPlan(roomCountsMap){
+  plan.classList.toggle('has-selection', Boolean(state.room));
+  for(const el of plan.querySelectorAll('[data-floor],[data-for]')){
+    const key = el.dataset.floor || el.dataset.for;
+    el.classList.toggle('is-selected', key === state.room);
+    el.classList.toggle('is-empty', Boolean(roomCountsMap && roomCountsMap[key] === 0));
+  }
+  const dict = t();
+  for(const b of document.querySelectorAll('.room')){
+    const key = b.dataset.room;
+    const r = rooms.find(x => x.key === key);
+    const total = nativeRoomTotals[key];
+    const matched = roomCountsMap ? roomCountsMap[key] : total;
+    b.setAttribute('aria-pressed', String(key === state.room));
+    b.classList.toggle('is-empty', Boolean(roomCountsMap && matched === 0));
+    b.querySelector('.room-label').textContent = roomText(r, 'short');
+    b.querySelector('.room-name').textContent = roomText(r, 'room');
+    const countEl = b.querySelector('.room-count');
+    if(roomCountsMap){
+      countEl.replaceChildren(element('span', 'rc-now', String(matched)), element('span', 'rc-of', '/' + total));
+      b.setAttribute('aria-label', `${roomText(r, 'label')}, ${dict.filteredCount(matched, total)}`);
+    }else{
+      countEl.textContent = String(total);
+      b.setAttribute('aria-label', `${roomText(r, 'label')}, ${dict.count(total)}`);
+    }
+  }
+  for(const b of document.querySelectorAll('[data-room-chip]')){
+    const key = b.dataset.roomChip;
+    const r = rooms.find(x => x.key === key);
+    const total = nativeRoomTotals[key];
+    const matched = roomCountsMap ? roomCountsMap[key] : total;
+    b.setAttribute('aria-pressed', String(key === state.room));
+    b.classList.toggle('is-empty', Boolean(roomCountsMap && matched === 0));
+    const labelText = roomCountsMap ? `${roomText(r, 'short')} ${matched}/${total}` : `${roomText(r, 'short')} ${total}`;
+    b.replaceChildren(element('i'), document.createTextNode(labelText));
+  }
+  updatePlanStatus(roomCountsMap);
+}
+
+function renderSparkline(tokens){
+  const box = $('year-sparkline');
+  const dict = t();
+  const counts = Object.fromEntries(allYears.map(y => [y, 0]));
+  for(const e of entries){
+    const y = Number(e.year);
+    if(!y || counts[y] === undefined) continue;
+    if((state.adjacent || e.scope === 'thor-native')
+      && (!state.room || e.section === state.room)
+      && (!state.env || e.env.includes(state.env))
+      && matchesQuery(e, tokens)
+      && (!state.recent || e.new)
+      && (!state.must || e.must_read)
+      && (!state.code || e._hasCode)){
+      counts[y]++;
+    }
+  }
+  const maxN = Math.max(1, ...Object.values(counts));
+  box.style.gridTemplateColumns = `repeat(${allYears.length}, minmax(0, 1fr))`;
+  const frag = document.createDocumentFragment();
+  for(const y of allYears){
+    const n = counts[y];
+    const exact = state.yearMode === 'exact' && state.year === y;
+    const inRange = state.yearMode === 'exact' ? exact : y >= state.year;
+    const btn = element('button', 'spark-bar' + (exact ? ' is-exact' : '') + (!inRange ? ' is-muted' : ''));
+    btn.type = 'button';
+    btn.dataset.year = String(y);
+    btn.setAttribute('aria-pressed', String(exact));
+    const label = `${y}: ${dict.count(n)}`;
+    btn.setAttribute('aria-label', label);
+    btn.title = label;
+    const fill = element('span', 'spark-fill');
+    fill.style.height = n > 0 ? Math.max(4, Math.round(n / maxN * 46)) + 'px' : '2px';
+    if(n === 0) fill.style.opacity = '.2';
+    btn.append(fill);
+    btn.addEventListener('click', () => {
+      if(state.yearMode === 'exact' && state.year === y){
+        state.year = firstYear;
+        state.yearMode = 'from';
+        year.value = firstYear;
+      }else{
+        state.year = y;
+        state.yearMode = 'exact';
+        year.value = y;
+      }
+      render(true);
+    });
+    btn.addEventListener('pointerenter', () => { $('spark-hover').textContent = `${y} · ${n}`; });
+    btn.addEventListener('pointerleave', () => { $('spark-hover').textContent = ''; });
+    btn.addEventListener('focus', () => { $('spark-hover').textContent = `${y} · ${n}`; });
+    btn.addEventListener('blur', () => { $('spark-hover').textContent = ''; });
+    frag.append(btn);
+  }
+  box.replaceChildren(frag);
+  $('spark-min').textContent = String(firstYear);
+  $('spark-max').textContent = String(lastYear);
+}
+
+function renderActivePills(){
+  const bar = $('active-filters');
+  const dict = t();
+  const pills = [];
+  if(state.room){
+    const r = rooms.find(x => x.key === state.room);
+    pills.push([dict.pillRoom(roomText(r, 'short')), () => { state.room = ''; render(true); }]);
+  }
+  if(state.env){
+    pills.push([dict.pillEnv(state.env), () => { state.env = ''; render(true); }]);
+  }
+  if(state.yearMode === 'exact'){
+    pills.push([dict.pillYearExact(state.year), () => { state.year = firstYear; state.yearMode = 'from'; year.value = firstYear; render(true); }]);
+  }else if(state.year !== firstYear){
+    pills.push([dict.pillYearFrom(state.year), () => { state.year = firstYear; year.value = firstYear; render(true); }]);
+  }
+  if(state.q.trim()){
+    pills.push([dict.pillQuery(state.q.trim()), () => { state.q = ''; search.value = ''; render(true); }]);
+  }
+  if(state.must){
+    pills.push([dict.mustRead, () => { state.must = false; render(true); }]);
+  }
+  if(state.code){
+    pills.push([dict.hasCode, () => { state.code = false; render(true); }]);
+  }
+  if(state.recent){
+    pills.push([dict.recentBtn(recentCount), () => { state.recent = false; render(true); }]);
+  }
+  if(state.adjacent){
+    pills.push([dict.pillAdjacent, () => { state.adjacent = false; include.checked = false; render(true); }]);
+  }
+  if(state.sort !== 'year'){
+    const sortName = state.sort === 'added' ? dict.sortAdded : dict.sortTitle;
+    pills.push([dict.pillSort(sortName), () => { state.sort = 'year'; sortSelect.value = 'year'; render(true); }]);
+  }
+  bar.hidden = pills.length === 0;
+  if(!pills.length){ bar.replaceChildren(); return; }
+  const frag = document.createDocumentFragment();
+  for(const [label, onRemove] of pills){
+    const b = element('button', 'filter-pill');
+    b.type = 'button';
+    b.append(document.createTextNode(label), element('span', 'pill-x', '×'));
+    b.addEventListener('click', onRemove);
+    frag.append(b);
+  }
+  const resetBtn = element('button', 'text-button', dict.resetAll);
+  resetBtn.type = 'button';
+  resetBtn.addEventListener('click', reset);
+  frag.append(resetBtn);
+  bar.replaceChildren(frag);
+}
+
+function syncStaticCopy(){
+  const dict = t();
+  document.documentElement.lang = state.lang === 'zh' ? 'zh-CN' : 'en';
+  document.title = dict.pageTitle;
+  $('skip-link').textContent = dict.skip;
+  $('search-label').textContent = dict.searchLabel;
+  search.placeholder = dict.searchPlaceholder;
+  searchClear.setAttribute('aria-label', dict.clearSearch);
+  $('lang-toggle').setAttribute('aria-label', dict.switchLang);
+  $('hero-title').textContent = dict.heroTitle;
+  $('hero-intro').textContent = dict.heroIntro;
+  $('hero-facts-tail').textContent = dict.heroFactsTail;
+  const startLabel = $('start-tag-label');
+  if(startLabel) startLabel.textContent = dict.startHere;
+  $('all-rooms').textContent = dict.showAllRooms;
+  $('filters-summary-text').textContent = dict.filters;
+  $('room-filter-title').textContent = dict.room;
+  $('year-label').textContent = state.yearMode === 'exact' ? dict.publishedIn : dict.publishedFrom;
+  $('env-label').textContent = dict.environment;
+  $('more-env-summary').textContent = dict.moreEnvs;
+  $('adjacent-text').textContent = dict.adjacentText;
+  $('adjacent-note').textContent = dict.adjacentNote;
+  $('start-title').textContent = dict.startHere;
+  $('start-note').textContent = dict.startNote;
+  $('picks-title').textContent = dict.mustRead;
+  $('picks-note').textContent = dict.picksNote;
+  $('filter-must').textContent = dict.mustRead;
+  $('filter-code').textContent = dict.hasCode;
+  if(recentCount){
+    $('recent').textContent = dict.recentBtn(recentCount);
+    $('recent-note').textContent = dict.recentNote;
+  }
+  $('sort-label').textContent = dict.sortLabel;
+  sortSelect.options[0].textContent = dict.sortYear;
+  sortSelect.options[1].textContent = dict.sortAdded;
+  sortSelect.options[2].textContent = dict.sortTitle;
+  $('back-to-top').textContent = dict.top;
+  $('footer-stats').textContent = dict.footerStats;
+  $('footer-contribute').textContent = dict.contribute;
+  $('footer-readme').textContent = dict.readmeLabel;
+  $('footer-readme').href = dict.readmeHref;
+  const allEnvBtn = document.querySelector('.chip[data-env=""]');
+  if(allEnvBtn) allEnvBtn.textContent = dict.all;
+  applyTheme();
+}
+
+let lastRoomCountsMap = null;
+function render(writeURL = false){
+  const dict = t();
+  const tokens = queryTokens();
+  syncStaticCopy();
+
+  searchWrap.classList.toggle('has-query', Boolean(state.q));
+  searchClear.hidden = !state.q;
+
+  const filtered = entries.filter(e =>
+    (state.adjacent || e.scope === 'thor-native')
+    && (!state.room || e.section === state.room)
+    && (!state.env || e.env.includes(state.env))
+    && matchesYear(e)
+    && matchesQuery(e, tokens)
+    && (!state.recent || e.new)
+    && (!state.must || e.must_read)
+    && (!state.code || e._hasCode)
+  );
+
+  if(state.sort === 'added'){
+    filtered.sort((a, b) => String(b.added).localeCompare(String(a.added)) || b.order - a.order || a.title.localeCompare(b.title));
+  }else if(state.sort === 'title'){
+    filtered.sort((a, b) => a.title.localeCompare(b.title));
+  }else{
+    filtered.sort((a, b) => (Number(b.year) || 0) - (Number(a.year) || 0) || Number(b.must_read) - Number(a.must_read) || b.order - a.order || a.title.localeCompare(b.title));
+  }
+
+  const active = filtering();
+  $('start').hidden = active;
+  $('picks').hidden = active;
+
+  lastRoomCountsMap = computeRoomMatchCounts(tokens);
+  syncPlan(lastRoomCountsMap);
+  renderSparkline(tokens);
+  renderActivePills();
+
+  const badgeCount = sidebarFilterCount();
+  const badge = $('filters-badge');
+  badge.hidden = badgeCount === 0;
+  badge.textContent = badgeCount ? `(${badgeCount})` : '';
+
+  for(const button of document.querySelectorAll('.chip[data-env]')) button.setAttribute('aria-pressed', String(button.dataset.env === state.env));
+  $('filter-must').setAttribute('aria-pressed', String(state.must));
+  $('filter-code').setAttribute('aria-pressed', String(state.code));
+  $('recent').setAttribute('aria-pressed', String(state.recent));
+
+  const yearOut = $('year-value');
+  yearOut.classList.toggle('is-exact', state.yearMode === 'exact');
+  yearOut.textContent = state.yearMode === 'exact'
+    ? dict.yearOnly(state.year)
+    : (state.year === firstYear ? dict.anyYear : state.year + '–' + lastYear);
+
+  const room = rooms.find(r => r.key === state.room);
+  $('results-title').textContent = room ? roomText(room, 'label') : (active ? dict.results : dict.everything);
+  $('result-count').textContent = dict.count(filtered.length);
+  const yearHidesUndated = state.yearMode === 'exact' || state.year > firstYear;
+  $('result-note').textContent = (room ? roomText(room, 'note') : (active ? dict.resultActive : dict.resultAll))
+    + (yearHidesUndated ? dict.undatedHidden : '')
+    + (state.adjacent ? dict.includesAdjacent : '');
+
+  const content = document.createDocumentFragment();
+  const yearGroups = [];
+  if(state.sort === 'title'){
+    if(filtered.length){
+      const ul = element('ul', 'entries');
+      for(const e of filtered) ul.append(makeEntry(e, tokens, true));
+      content.append(ul);
+    }
+  }else if(state.sort === 'added'){
+    let currentAdded = null, list;
+    for(const e of filtered){
+      const g = e.added || dict.undated;
+      if(g !== currentAdded){
+        currentAdded = g;
+        const section = element('section', 'year-group');
+        const heading = element('h3', 'year-title', e.added ? dict.addedGroup(e.added) : dict.undated);
+        heading.id = 'added-' + String(g).replaceAll(' ', '-');
+        section.setAttribute('aria-labelledby', heading.id);
+        list = element('ul', 'entries');
+        section.append(heading, list);
+        content.append(section);
+      }
+      list.append(makeEntry(e, tokens, true));
+    }
+  }else{
+    let currentYear = null, list;
+    for(const e of filtered){
+      const group = e.year || dict.undated;
+      if(group !== currentYear){
+        currentYear = group;
+        const id = 'year-' + (e.year ? String(e.year) : 'undated');
+        if(e.year) yearGroups.push({label: String(e.year), id});
+        const section = element('section', 'year-group');
+        const heading = element('h3', 'year-title', String(group));
+        heading.id = id;
+        section.setAttribute('aria-labelledby', heading.id);
+        list = element('ul', 'entries');
+        section.append(heading, list);
+        content.append(section);
+      }
+      list.append(makeEntry(e, tokens, false));
+    }
+  }
+
+  const jump = $('year-jump');
+  if(state.sort === 'year' && yearGroups.length >= 3){
+    const jf = document.createDocumentFragment();
+    jf.append(element('span', 'year-jump-label', dict.jumpLabel));
+    for(const g of yearGroups){
+      const a = element('a', '', g.label);
+      a.href = '#' + g.id;
+      jf.append(a);
+    }
+    jump.replaceChildren(jf);
+    jump.hidden = false;
+  }else{
+    jump.hidden = true;
+    jump.replaceChildren();
+  }
+
+  if(!filtered.length){
+    const empty = element('p', 'empty', dict.empty);
+    const button = element('button', 'text-button', dict.resetFilters);
+    button.type = 'button';
+    button.addEventListener('click', reset);
+    empty.append(button);
+    content.append(empty);
+  }
   $('entry-list').replaceChildren(content);
-  if(writeURL)saveState();
+  if(writeURL) saveState();
 }
-const media=q=>window.matchMedia?window.matchMedia(q):{matches:false};
+
 function chooseRoom(key){
-  state.room=state.room===key?'':key;render(true);
-  const target=$('results');
-  if(state.room&&target.scrollIntoView&&target.getBoundingClientRect().top>innerHeight*.6)target.scrollIntoView({behavior:media('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+  state.room = state.room === key ? '' : key;
+  render(true);
+  const target = $('results');
+  if(state.room && target.scrollIntoView && target.getBoundingClientRect().top > innerHeight * .6){
+    target.scrollIntoView({behavior: media('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start'});
+  }
 }
-for(const env of ['',...coreEnvs.filter(e=>envs.includes(e)),...envs.filter(e=>!coreEnvs.includes(e))]){
-  const button=element('button','chip',env||'All');button.type='button';button.dataset.env=env;button.setAttribute('aria-pressed','false');
-  button.addEventListener('click',()=>{state.env=state.env===env?'':env;render(true);});
-  (env && !coreEnvs.includes(env)?$('more-environments'):$('environments')).append(button);
+
+for(const env of ['', ...coreEnvs.filter(e => envs.includes(e)), ...envs.filter(e => !coreEnvs.includes(e))]){
+  const button = element('button', 'chip', env || 'All');
+  button.type = 'button';
+  button.dataset.env = env;
+  button.setAttribute('aria-pressed', 'false');
+  button.addEventListener('click', () => { state.env = state.env === env ? '' : env; render(true); });
+  (env && !coreEnvs.includes(env) ? $('more-environments') : $('environments')).append(button);
 }
 for(const room of rooms){
-  const n=native.filter(e=>e.section===room.key).length;
-  const button=element('button','chip room-chip');button.type='button';button.dataset.roomChip=room.key;button.setAttribute('aria-pressed','false');paint(button,room);
-  button.append(element('i'),document.createTextNode(room.short+' '+n));
-  button.addEventListener('click',()=>chooseRoom(room.key));$('room-chips').append(button);
+  const n = nativeRoomTotals[room.key];
+  const button = element('button', 'chip room-chip');
+  button.type = 'button';
+  button.dataset.roomChip = room.key;
+  button.setAttribute('aria-pressed', 'false');
+  paint(button, room);
+  button.append(element('i'), document.createTextNode(room.short + ' ' + n));
+  button.addEventListener('click', () => chooseRoom(room.key));
+  $('room-chips').append(button);
 }
 for(const button of document.querySelectorAll('.room')){
-  button.addEventListener('click',()=>chooseRoom(button.dataset.room));
-  const floors=()=>plan.querySelectorAll('[data-floor="'+button.dataset.room+'"]');
-  for(const [on,off] of [['pointerenter','pointerleave'],['focus','blur']]){
-    button.addEventListener(on,()=>floors().forEach(f=>f.classList.add('is-hover')));
-    button.addEventListener(off,()=>floors().forEach(f=>f.classList.remove('is-hover')));
+  button.addEventListener('click', () => chooseRoom(button.dataset.room));
+  const floors = () => plan.querySelectorAll('[data-floor="' + button.dataset.room + '"]');
+  for(const [on, off] of [['pointerenter','pointerleave'],['focus','blur']]){
+    button.addEventListener(on, () => {
+      floors().forEach(f => f.classList.add('is-hover'));
+      hoveredRoom = button.dataset.room;
+      updatePlanStatus(lastRoomCountsMap);
+    });
+    button.addEventListener(off, () => {
+      floors().forEach(f => f.classList.remove('is-hover'));
+      if(hoveredRoom === button.dataset.room){
+        hoveredRoom = '';
+        updatePlanStatus(lastRoomCountsMap);
+      }
+    });
   }
 }
-$('all-rooms').addEventListener('click',()=>{state.room='';render(true);});
-search.addEventListener('input',()=>{state.q=search.value;render(true);});
-year.addEventListener('input',()=>{state.year=Number(year.value);render(true);});
-include.addEventListener('change',()=>{state.adjacent=include.checked;render(true);});
-if(recentCount){$('recent-wrap').hidden=false;$('recent').textContent='Recently added ('+recentCount+')';$('recent-note').textContent='in the last 30 days';$('recent').addEventListener('click',()=>{state.recent=!state.recent;render(true);});}
-// Route and must-read links point into the full list: clear filters first so the target exists.
-document.addEventListener('click',event=>{
-  const a=event.target.closest('a[href^="#"]');
-  if(!a||a.getAttribute('href')==='#start')return;
-  if(filtering()&&document.getElementById(a.getAttribute('href').slice(1))===null){reset();}
+
+$('all-rooms').addEventListener('click', () => { state.room = ''; render(true); });
+search.addEventListener('input', () => { state.q = search.value; render(true); });
+searchClear.addEventListener('click', () => { state.q = ''; search.value = ''; search.focus(); render(true); });
+year.addEventListener('input', () => { state.year = Number(year.value); state.yearMode = 'from'; render(true); });
+include.addEventListener('change', () => { state.adjacent = include.checked; render(true); });
+$('filter-must').addEventListener('click', () => { state.must = !state.must; render(true); });
+$('filter-code').addEventListener('click', () => { state.code = !state.code; render(true); });
+sortSelect.addEventListener('change', () => { state.sort = sortSelect.value; render(true); });
+$('lang-toggle').addEventListener('click', () => {
+  state.lang = state.lang === 'zh' ? 'en' : 'zh';
+  safeStorageSet('thor-lang', state.lang);
+  renderRoutes();
+  renderPicks();
+  render(true);
 });
-const mobile=media('(max-width:760px)');
-function syncPanel(){ $('filters-panel').open=!mobile.matches; }
-if(mobile.addEventListener)mobile.addEventListener('change',syncPanel);syncPanel();
-window.addEventListener('popstate',()=>{loadState();render();});
-renderRoutes();renderPicks();loadState();render();
+$('theme-toggle').addEventListener('click', cycleTheme);
+if(recentCount){
+  $('recent-wrap').hidden = false;
+  $('recent').addEventListener('click', () => { state.recent = !state.recent; render(true); });
+}
+
+document.addEventListener('keydown', event => {
+  const tag = event.target && event.target.tagName;
+  const editable = tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (event.target && event.target.isContentEditable);
+  if((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k'){
+    event.preventDefault();
+    search.focus();
+    search.select();
+  }else if(event.key === '/' && !editable && !event.metaKey && !event.ctrlKey && !event.altKey){
+    event.preventDefault();
+    search.focus();
+    search.select();
+  }else if(event.key === 'Escape' && document.activeElement === search){
+    if(search.value){
+      state.q = '';
+      search.value = '';
+      render(true);
+    }
+    search.blur();
+  }
+});
+
+// Route and must-read links point into the full list: clear filters first so the target exists.
+document.addEventListener('click', event => {
+  const a = event.target.closest('a[href^="#"]');
+  if(!a || a.getAttribute('href') === '#start' || a.getAttribute('href').startsWith('#year-')) return;
+  if(filtering() && document.getElementById(a.getAttribute('href').slice(1)) === null){ reset(); }
+});
+
+const topBtn = $('back-to-top');
+function syncTopBtn(){ topBtn.hidden = (window.scrollY || 0) <= 520; }
+window.addEventListener('scroll', syncTopBtn, {passive: true});
+topBtn.addEventListener('click', () => {
+  window.scrollTo({top: 0, behavior: media('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+});
+
+const mobile = media('(max-width:760px)');
+function syncPanel(){ $('filters-panel').open = !mobile.matches; }
+if(mobile.addEventListener) mobile.addEventListener('change', syncPanel);
+syncPanel();
+window.addEventListener('popstate', () => { loadState(); renderRoutes(); renderPicks(); render(); });
+initTheme();
+loadState();
+renderRoutes();
+renderPicks();
+render();
+syncTopBtn();
 </script>
 </body>
 </html>
