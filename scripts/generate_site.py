@@ -6,13 +6,26 @@ from datetime import date
 from html import escape
 import json
 from catalog import (
-    BOTTOM_WING, PLAN_BOX, ROOT, ROOMS, SHORT_LABELS, TOP_WING, active_entries, arxiv_id,
-    display_venue, entry_anchor, floorplan_layout, is_new, papers_through, room_counts,
+    BOTTOM_WING, PLAN_BOX, REPO, ROOT, ROOMS, SHORT_LABELS, SITE_URL, TOP_WING,
+    active_entries, arxiv_id, display_venue, entry_anchor, floorplan_layout,
+    is_new, papers_through, room_counts,
 )
 import floorplan as fp
 
 # The website frame crops the banner to the house plus the front step.
 VIEW = (12.0, 12.0, 1176.0, 372.0)  # x, y, width, height in plan units
+ROOM_ZH = {
+    'platforms': '玄关',
+    'benchmarks': '书房',
+    'instructions': '厨房',
+    'navigation': '客厅',
+    'planning': '餐厅',
+    'rl-agents': '卧室',
+    'perception': '浴室',
+    'datasets': '储藏室',
+    'tools': '车库',
+    'tutorials': '衣帽间',
+}
 
 
 def pct(value: float, origin: float, size: float) -> str:
@@ -52,17 +65,27 @@ def plan_svgs(entries: list[dict]) -> str:
 def start_tag(entries: list[dict]) -> str:
     vx, vy, vw, vh = VIEW
     cx, cy = fp.entrance_point(entries)
-    return (f'<a class="start-tag" href="#start" style="left:{pct(cx, vx, vw)};top:{pct(cy, vy, vh)}">'
-            f'<svg viewBox="0 0 10 12" aria-hidden="true"><path d="M5 11V2M1 6l4-4 4 4"/></svg>Start here</a>')
+    return (f'<a class="start-tag" id="start-tag" href="#start" style="left:{pct(cx, vx, vw)};top:{pct(cy, vy, vh)}">'
+            f'<svg viewBox="0 0 10 12" aria-hidden="true"><path d="M5 11V2M1 6l4-4 4 4"/></svg>'
+            f'<span id="start-tag-label">Start here</span></a>')
 
 
 def routes(entries: list[dict]) -> list[dict]:
     from generate_readme import ROUTES, find_entry
     out = []
-    for name, _, steps in ROUTES:
-        out.append({'name': name, 'steps': [
-            {'label': label, 'note': note, 'anchor': entry_anchor(find_entry(entries, prefix))}
-            for prefix, label, _, note, _ in steps]})
+    for name, name_zh, steps in ROUTES:
+        route_steps = []
+        for prefix, label, label_zh, note, note_zh in steps:
+            target = find_entry(entries, prefix)
+            route_steps.append({
+                'label': label,
+                'label_zh': label_zh,
+                'note': note,
+                'note_zh': note_zh,
+                'anchor': entry_anchor(target),
+                'room': target['section'],
+            })
+        out.append({'name': name, 'name_zh': name_zh, 'steps': route_steps})
     return out
 
 
@@ -73,6 +96,10 @@ def generate_site(data: dict, as_of: date) -> None:
     payload = []
     for entry in entries:
         item = {k: entry[k] for k in ['title', 'year', 'section', 'env', 'must_read', 'scope', 'short', 'highlight', 'added', 'links']}
+        item['short_zh'] = entry.get('short_zh', '')
+        item['highlight_zh'] = entry.get('highlight_zh', '')
+        item['tags'] = entry.get('tags') or []
+        item['connection'] = entry.get('ai2thor_connection', '')
         venue = display_venue(entry)
         # 'arXiv' as a venue only repeats the arXiv link beside it.
         item['venue'] = '' if venue.lower() == 'arxiv' and any('arxiv.org' in str(u) for u in entry['links'].values()) else venue
@@ -80,16 +107,30 @@ def generate_site(data: dict, as_of: date) -> None:
         item['order'] = arxiv_id(entry)[0] * 100000 + arxiv_id(entry)[1]
         item['new'] = entry['scope'] == 'thor-native' and is_new(entry, as_of)
         payload.append(item)
-    rooms = [{'key': r[1], 'label': r[2], 'short': SHORT_LABELS[r[1]][0], 'room': r[4], 'color': r[5],
-              'dark': fp.darken(r[5]), 'note': r[6]} for r in ROOMS]
+    rooms = [{
+        'key': r[1],
+        'label': r[2],
+        'label_zh': r[3],
+        'short': SHORT_LABELS[r[1]][0],
+        'short_zh': SHORT_LABELS[r[1]][1],
+        'room': r[4],
+        'room_zh': ROOM_ZH[r[1]],
+        'color': r[5],
+        'dark': fp.darken(r[5]),
+        'note': r[6],
+        'note_zh': r[7],
+    } for r in ROOMS]
     template = (ROOT / 'scripts/templates/index.html').read_text(encoding='utf-8')
     replacements = {
         '__FONT__': base64.b64encode((ROOT / 'assets/fonts/Archivo.woff2').read_bytes()).decode(),
+        '__REPO__': REPO,
+        '__REPO_URL__': f'https://github.com/{REPO}',
+        '__SITE_URL__': SITE_URL,
         '__PLAN_SVGS__': plan_svgs(native),
         '__ROOM_BUTTONS__': room_buttons(native),
         '__START_TAG__': start_tag(native),
         '__DATA__': json.dumps(payload, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c'),
-        '__ROOMS__': json.dumps(rooms, ensure_ascii=False, separators=(',', ':')),
+        '__ROOMS__': json.dumps(rooms, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c'),
         '__ROUTES__': json.dumps(routes(entries), ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c'),
         '__UPDATED__': papers_through(entries) or data['updated'],
         '__NATIVE_COUNT__': str(sum(counts.values())),
