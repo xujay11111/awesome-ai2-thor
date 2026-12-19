@@ -205,9 +205,10 @@ def render_readme(data: dict, zh: bool, as_of: date) -> str:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--as-of', type=date.fromisoformat, default=today(), help='Reference date for NEW badges; defaults to today in Asia/Shanghai.')
+    parser.add_argument('--rebuild-font', action='store_true', help='Re-subset assets/fonts/Archivo.woff2 even if it already exists.')
     args = parser.parse_args()
     data = load_data()
-    generate_assets(data, args.as_of)
+    generate_assets(data, args.as_of, rebuild_font=args.rebuild_font)
     for zh, filename in [(False, 'README.md'), (True, 'README.zh-CN.md')]:
         (ROOT / filename).write_text(render_readme(data, zh, args.as_of), encoding='utf-8')
     from generate_site import generate_site

@@ -11,8 +11,8 @@ from zoneinfo import ZoneInfo
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
-REPO = "XUJay111/awesome-ai2-thor"
-SITE_URL = "https://xujay111.github.io/awesome-ai2-thor/"
+REPO = "xujay11111/awesome-ai2-thor"
+SITE_URL = "https://xujay11111.github.io/awesome-ai2-thor/"
 ACTIVE_STATUSES = {"verified-paper", "verified-project", "tutorial"}
 FORBIDDEN_PHRASES = (
     "it is included as", "is included from the primary arxiv record",

@@ -41,7 +41,15 @@ QUERIES = {
 NS = {'a': 'http://www.w3.org/2005/Atom',
       'o': 'http://a9.com/-/spec/opensearch/1.1/'}
 ID_RE = re.compile(r'(?:arxiv\.org/(?:abs|pdf|html)/|arXiv:\s*)(\d{4}\.\d{4,5})(?:v\d+)?', re.I)
-USER_AGENT = 'awesome-ai2-thor arXiv scanner (https://github.com/XUJay111/awesome-ai2-thor)'
+try:
+    from catalog import REPO
+except ImportError:
+    try:
+        from .catalog import REPO
+    except ImportError:
+        REPO = 'xujay11111/awesome-ai2-thor'
+
+USER_AGENT = f'awesome-ai2-thor arXiv scanner (https://github.com/{REPO})'
 
 
 def arxiv_ids(text: str) -> set[str]:

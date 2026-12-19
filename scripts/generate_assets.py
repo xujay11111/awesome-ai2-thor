@@ -6,6 +6,7 @@ from collections import Counter
 from datetime import date
 from functools import lru_cache
 from html import escape
+from pathlib import Path
 from fontTools import subset
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.ttLib import TTFont
@@ -198,7 +199,38 @@ def timeline_svg(entries: list[dict], as_of: date, dark: bool = False) -> str:
     ]
     return '\n'.join(head + body + ['</svg>', ''])
 
-def generate_assets(data: dict, as_of: date) -> None:
+def build_web_font(output: Path | None = None) -> Path:
+    """Subset Archivo.ttf into a WOFF2 web font (explicitly rebuilt to avoid cross-platform drift)."""
+    target = output or ASSETS / 'fonts' / 'Archivo.woff2'
+    target.parent.mkdir(parents=True, exist_ok=True)
+    font = TTFont(FONT, recalcTimestamp=False)
+    options = subset.Options()
+    options.recalc_timestamp = False
+    subsetter = subset.Subsetter(options=options)
+    subsetter.populate(unicodes=list(range(32, 127)) + [0x2013, 0x2014, 0x2019, 0x201C, 0x201D, 0x00B7])
+    subsetter.subset(font)
+    font.flavor = 'woff2'
+    font.save(target)
+    return target
+
+
+def render_social_preview_png(source: Path | None = None, output: Path | None = None) -> Path:
+    """Convert assets/social-preview.svg to docs/social-preview.png using optional cairosvg."""
+    try:
+        import cairosvg
+    except ImportError as exc:
+        raise RuntimeError(
+            'cairosvg is required to render docs/social-preview.png. '
+            'Install it separately (e.g. pip install cairosvg); CI keeps requirements.txt Cairo-free.'
+        ) from exc
+    svg_path = source or ASSETS / 'social-preview.svg'
+    png_path = output or ROOT / 'docs' / 'social-preview.png'
+    png_path.parent.mkdir(parents=True, exist_ok=True)
+    cairosvg.svg2png(url=str(svg_path), write_to=str(png_path), output_width=1280, output_height=640)
+    return png_path
+
+
+def generate_assets(data: dict, as_of: date, rebuild_font: bool = False) -> None:
     ASSETS.mkdir(exist_ok=True)
     entries = native_entries(data)
     through = papers_through(entries)
@@ -210,16 +242,17 @@ def generate_assets(data: dict, as_of: date) -> None:
     (ASSETS / 'rooms').mkdir(exist_ok=True)
     for _, key, *_ in ROOMS:
         (ASSETS / 'rooms' / f'{key}.svg').write_text(room_icon_svg(entries, key), encoding='utf-8')
-    font = TTFont(FONT, recalcTimestamp=False)
-    options = subset.Options()
-    options.recalc_timestamp = False
-    subsetter = subset.Subsetter(options=options)
-    subsetter.populate(unicodes=list(range(32, 127)) + [0x2013, 0x2014, 0x2019, 0x201C, 0x201D, 0x00B7])
-    subsetter.subset(font)
-    font.flavor = 'woff2'
-    font.save(ASSETS / 'fonts' / 'Archivo.woff2')
+    font_out = ASSETS / 'fonts' / 'Archivo.woff2'
+    if rebuild_font or not font_out.exists():
+        build_web_font(font_out)
+
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--as-of', type=date.fromisoformat, default=today())
-    generate_assets(load_data(), parser.parse_args().as_of)
+    parser.add_argument('--rebuild-font', action='store_true', help='Re-subset assets/fonts/Archivo.woff2 even if it already exists.')
+    parser.add_argument('--social-preview-png', action='store_true', help='Also render docs/social-preview.png using optional cairosvg.')
+    args = parser.parse_args()
+    generate_assets(load_data(), args.as_of, rebuild_font=args.rebuild_font)
+    if args.social_preview_png:
+        render_social_preview_png()

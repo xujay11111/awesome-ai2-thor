@@ -5,17 +5,22 @@ import json
 from pathlib import Path
 import re
 import sys
+import tempfile
 import unittest
+from unittest.mock import patch
 import xml.etree.ElementTree as ET
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import catalog
 from catalog import (
     ROOT, ROOMS, active_entries, entry_anchor, floorplan_layout,
     is_new, load_data, native_entries, room_counts, today,
 )
 from generate_readme import render_readme
 from validate_data import VALID_ENVS, validate_curation, validate_entry
+import generate_assets as ga
 from generate_assets import darken
+import scan_arxiv
 
 
 class CatalogTests(unittest.TestCase):
@@ -147,6 +152,46 @@ class CatalogTests(unittest.TestCase):
             self.assertGreaterEqual(contrast("#E6E9E7", darken(room[5])), 4.5)
         for text, background in [("#536068", "#F6F7F5"), ("#2D5BE3", "#F6F7F5"), ("#B0BBBF", "#172025"), ("#7A9BFF", "#172025")]:
             self.assertGreaterEqual(contrast(text, background), 4.5)
+
+    def test_repo_identity_and_user_agent_stay_in_sync(self):
+        self.assertEqual(catalog.REPO, "xujay11111/awesome-ai2-thor")
+        self.assertEqual(catalog.SITE_URL, "https://xujay11111.github.io/awesome-ai2-thor/")
+        self.assertIn(catalog.REPO, scan_arxiv.USER_AGENT)
+        self.assertNotIn("xujay111/", scan_arxiv.USER_AGENT.lower())
+
+    def test_generate_assets_preserves_existing_woff2_unless_rebuilt(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            assets_dir = Path(tmp) / "assets"
+            font_path = assets_dir / "fonts" / "Archivo.woff2"
+            font_path.parent.mkdir(parents=True)
+            sentinel = b"existing-woff2"
+            font_path.write_bytes(sentinel)
+            with patch.object(ga, "ASSETS", assets_dir), patch.object(ga, "build_web_font") as build_font:
+                ga.generate_assets(self.data, date(2026, 10, 28))
+                build_font.assert_not_called()
+                self.assertEqual(font_path.read_bytes(), sentinel)
+                ga.generate_assets(self.data, date(2026, 10, 28), rebuild_font=True)
+                build_font.assert_called_once_with(font_path)
+            font_path.unlink()
+            with patch.object(ga, "ASSETS", assets_dir), patch.object(ga, "build_web_font") as build_font:
+                ga.generate_assets(self.data, date(2026, 10, 28))
+                build_font.assert_called_once_with(font_path)
+
+    def test_render_social_preview_png_uses_optional_cairosvg(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            svg_path = Path(tmp) / "social-preview.svg"
+            png_path = Path(tmp) / "social-preview.png"
+            svg_path.write_text("<svg/>", encoding="utf-8")
+            fake_cairo = type("FakeCairo", (), {"svg2png": unittest.mock.MagicMock()})()
+            with patch.dict(sys.modules, {"cairosvg": fake_cairo}):
+                result = ga.render_social_preview_png(svg_path, png_path)
+            self.assertEqual(result, png_path)
+            fake_cairo.svg2png.assert_called_once_with(
+                url=str(svg_path), write_to=str(png_path), output_width=1280, output_height=640
+            )
+            with patch.dict(sys.modules, {"cairosvg": None}):
+                with self.assertRaises(RuntimeError):
+                    ga.render_social_preview_png(svg_path, png_path)
 
 
 if __name__ == "__main__":

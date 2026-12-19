@@ -1,4 +1,4 @@
-.PHONY: validate generate test check preview
+.PHONY: validate generate test check preview social-preview
 PYTHON ?= python3
 
 validate:
@@ -15,3 +15,6 @@ check: validate test
 
 preview:
 	$(PYTHON) -m http.server 8000 --bind 127.0.0.1 --directory docs
+
+social-preview:
+	$(PYTHON) -c "import sys; sys.path.insert(0, 'scripts'); from generate_assets import render_social_preview_png; print(render_social_preview_png())"

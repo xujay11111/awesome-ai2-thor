@@ -13,7 +13,7 @@ This is an index of AI2-THOR-family research and tools. Keep the connection to t
 
 ## Source of truth
 
-Edit `data.yml` and the generators. Both READMEs, all three SVGs, the web font, and `docs/index.html` are generated outputs. Never hand-edit them. Website source lives in `scripts/templates/index.html`; shared room metadata and colors live in `scripts/catalog.py`.
+Edit `data.yml` and the generators. Both READMEs, the generated SVGs (light and dark floor plans, light and dark timelines, `assets/social-preview.svg`, and the ten room icons in `assets/rooms/`), the web font (`assets/fonts/Archivo.woff2`), and `docs/index.html` are generated outputs. Never hand-edit them. Website source lives in `scripts/templates/index.html`; shared room metadata and colors live in `scripts/catalog.py`.
 
 The site is a single HTML file with embedded data and a locally bundled Archivo font. It has no framework, external scripts, or runtime package dependencies. Its font is distributed under the [SIL Open Font License](assets/fonts/OFL.txt).
 
@@ -67,7 +67,7 @@ make generate
 make check
 ```
 
-`make generate` updates both languages, both floor plans, the publication-year chart, the web font, and the site. `make check` validates curation, runs Python regression checks, regenerates all outputs, and fails if any were stale. A passing second run confirms byte-for-byte stability.
+`make generate` updates both languages, the floor plans, the publication-year timelines, the social preview SVG, the room icons, and `docs/index.html`. It preserves an existing `assets/fonts/Archivo.woff2` unless `--rebuild-font` is passed to `scripts/generate_assets.py` or `scripts/generate_readme.py` (to avoid cross-platform WOFF2 byte drift). To sync `docs/social-preview.png` locally (optional; requires `cairosvg`, which CI intentionally omits from `requirements.txt`), run `make social-preview`. `make check` validates curation, runs Python regression checks, regenerates all outputs, and fails if any were stale. A passing second run confirms byte-for-byte stability.
 
 For reproducible date-sensitive checks:
 
@@ -92,7 +92,7 @@ make preview
 
 Open `http://127.0.0.1:8000`. Check desktop and narrow layouts, system dark mode, reduced motion, and keyboard focus. Search, room, environment, and year filters are encoded in the URL; the optional text-only filter uses `text=1`.
 
-The Pages workflow uploads only `docs/`. After merging, choose **GitHub Actions** in the repository's **Settings / Pages / Build and deployment / Source**. The workflow runs on pushes to `main`, manual dispatch, and a daily schedule; it rebuilds the site so NEW labels expire. It does not commit scheduled changes back into the source branch. README badges update when the generator is next run and committed.
+The Pages workflow (`pages.yml`) uploads only `docs/` and runs on pull requests (build validation), pushes to `main`, manual dispatch, and a daily schedule (`15 0 * * *`). After merging, choose **GitHub Actions** in the repository's **Settings / Pages / Build and deployment / Source**. Separately, `refresh.yml` runs daily (`30 0 * * *`, `TZ=Asia/Shanghai`) and on manual dispatch: it regenerates both READMEs, assets, and `docs/`, runs `make check`, commits any changed outputs back to `main`, and dispatches `pages.yml` when it pushes (since `GITHUB_TOKEN` pushes do not trigger push workflows).
 
 Preview the README on GitHub to verify the hosted Mermaid renderer. Generated SVG text is outlined, so images do not depend on GitHub loading fonts. GitHub handles Markdown table scrolling on narrow screens.
 
