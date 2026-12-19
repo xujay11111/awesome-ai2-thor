@@ -8,9 +8,9 @@
 
 AI2-THOR 及其家族的论文、基准与工具地图。
 
-[![Awesome](https://img.shields.io/badge/awesome-AI2--THOR-1F2A30?style=flat-square)](https://awesome.re) ![Entries](https://img.shields.io/badge/entries-322-1F2A30?style=flat-square) ![Papers through](https://img.shields.io/badge/papers%20through-2026--10-1F2A30?style=flat-square) [![Stars](https://img.shields.io/github/stars/XUJay111/awesome-ai2-thor?style=flat-square&color=1F2A30)](https://github.com/XUJay111/awesome-ai2-thor) [![Link check](https://img.shields.io/github/actions/workflow/status/XUJay111/awesome-ai2-thor/link-check.yml?branch=main&style=flat-square&label=link%20check&color=1F2A30)](https://github.com/XUJay111/awesome-ai2-thor/actions/workflows/link-check.yml)
+[![Awesome](https://img.shields.io/badge/awesome-AI2--THOR-1F2A30?style=flat-square)](https://awesome.re) ![Entries](https://img.shields.io/badge/entries-346-1F2A30?style=flat-square) ![Papers through](https://img.shields.io/badge/papers%20through-2026--12-1F2A30?style=flat-square) [![Stars](https://img.shields.io/github/stars/xujay11111/awesome-ai2-thor?style=flat-square&color=1F2A30)](https://github.com/xujay11111/awesome-ai2-thor) [![Link check](https://img.shields.io/github/actions/workflow/status/xujay11111/awesome-ai2-thor/link-check.yml?branch=main&style=flat-square&label=link%20check&color=1F2A30)](https://github.com/xujay11111/awesome-ai2-thor/actions/workflows/link-check.yml)
 
-**[打开交互式户型图](https://xujay111.github.io/awesome-ai2-thor/)**：按房间、年份或模拟器筛选，搜索标题，从必读论文读起。
+**[打开交互式户型图](https://xujay11111.github.io/awesome-ai2-thor/)**：按房间、年份或模拟器筛选，搜索标题，从必读论文读起。
 
 [English](README.md) / [参与贡献](CONTRIBUTING.md)
 
@@ -21,17 +21,17 @@ AI2-THOR 及其家族的论文、基准与工具地图。
 | | 房间 | 条目 | 收录内容 |
 | :-- | --- | --: | --- |
 | <img src="assets/rooms/platforms.svg" width="66" height="21" alt=""> | [平台与环境生成](#platforms-and-environment-generation) | 12 | 模拟器与场景生成。 |
-| <img src="assets/rooms/benchmarks.svg" width="66" height="21" alt=""> | [基准与评测](#benchmarks-and-evaluation) | 36 | 任务、安全与评测协议。 |
-| <img src="assets/rooms/instructions.svg" width="66" height="21" alt=""> | [指令跟随与家务任务](#instruction-following-and-household-tasks) | 52 | ALFRED、TEACh 与语言驱动的执行。 |
-| <img src="assets/rooms/navigation.svg" width="66" height="21" alt=""> | [导航](#navigation) | 85 | 目标导航、探索与仿真迁移。 |
-| <img src="assets/rooms/planning.svg" width="66" height="21" alt=""> | [规划、记忆与多智能体](#planning-memory-and-multi-agent-systems) | 53 | 重规划、空间记忆与协作。 |
-| <img src="assets/rooms/rl-agents.svg" width="66" height="21" alt=""> | [强化学习训练的 VLM 智能体](#rl-trained-vlm-agents) | 17 | 策略训练与具身推理。 |
-| <img src="assets/rooms/perception.svg" width="66" height="21" alt=""> | [感知、物理与场景图](#perception-physics-and-scene-graphs) | 28 | 物体、可供性与物理推理。 |
+| <img src="assets/rooms/benchmarks.svg" width="66" height="21" alt=""> | [基准与评测](#benchmarks-and-evaluation) | 39 | 任务、安全与评测协议。 |
+| <img src="assets/rooms/instructions.svg" width="66" height="21" alt=""> | [指令跟随与家务任务](#instruction-following-and-household-tasks) | 55 | ALFRED、TEACh 与语言驱动的执行。 |
+| <img src="assets/rooms/navigation.svg" width="66" height="21" alt=""> | [导航](#navigation) | 88 | 目标导航、探索与仿真迁移。 |
+| <img src="assets/rooms/planning.svg" width="66" height="21" alt=""> | [规划、记忆与多智能体](#planning-memory-and-multi-agent-systems) | 59 | 重规划、空间记忆与协作。 |
+| <img src="assets/rooms/rl-agents.svg" width="66" height="21" alt=""> | [强化学习训练的 VLM 智能体](#rl-trained-vlm-agents) | 23 | 策略训练与具身推理。 |
+| <img src="assets/rooms/perception.svg" width="66" height="21" alt=""> | [感知、物理与场景图](#perception-physics-and-scene-graphs) | 30 | 物体、可供性与物理推理。 |
 | <img src="assets/rooms/datasets.svg" width="66" height="21" alt=""> | [数据集与资产](#datasets-and-assets) | 10 | 场景、物体资产与任务数据。 |
-| <img src="assets/rooms/tools.svg" width="66" height="21" alt=""> | [工具与环境](#tools-and-environments) | 24 | 训练框架、封装与实用工具。 |
+| <img src="assets/rooms/tools.svg" width="66" height="21" alt=""> | [工具与环境](#tools-and-environments) | 25 | 训练框架、封装与实用工具。 |
 | <img src="assets/rooms/tutorials.svg" width="66" height="21" alt=""> | [教程与笔记](#tutorials-and-notes) | 5 | 安装、首个场景与可复现基线。 |
 
-共 322 条模拟器家族资源；另有 13 条 ALFWorld 纯文本工作，收在规划一节末尾。
+共 346 条模拟器家族资源；另有 13 条 ALFWorld 纯文本工作，收在规划一节末尾。
 
 ## 开始阅读
 
@@ -72,24 +72,24 @@ AI2-THOR 及其家族的论文、基准与工具地图。
 
 ## 最近新增
 
-2026-10-28 新增 30 条，覆盖 2026-07 to 2026-10 的 arXiv 论文。
+2026-12-19 新增 16 条，覆盖 2026-10 to 2026-12 的 arXiv 论文。
 
 | 论文 | 房间 | 环境 | 链接 |
 | --- | :--: | :--: | --- |
-| [**F2A-ObjectNav: An Adaptive Agentic Architecture for Object-Goal Navigation**](#f2a-objectnav-an-adaptive-agentic-architecture-for-object-goal-navigation)<br><sub>用规则监督器与任务记忆协调目标导航的各个模块</sub> | 导航 | AI2-THOR<br>RoboTHOR<br>ProcTHOR | [arXiv](https://arxiv.org/abs/2610.19618) |
-| [**From Failures to Learnable Worlds: Policy-Conditioned Environment Generation for Navigation Agents**](#from-failures-to-learnable-worlds-policy-conditioned-environment-generation-for-navigation-agents)<br><sub>针对导航策略诊断出的弱点生成训练环境</sub> | 导航 | ProcTHOR | [arXiv](https://arxiv.org/abs/2610.19420) · [Project](https://zhangyuejoslin.github.io/WEDGE/) |
-| [**MIND: Instruction-Conditioned Incremental Grounding for Robots**](#mind-instruction-conditioned-incremental-grounding-for-robots)<br><sub>在与指令相关的事件发生后，增量更新机器人的目标房间决策</sub> | 规划 | ProcTHOR<br>AI2-THOR | [arXiv](https://arxiv.org/abs/2610.19262) · [Project](https://mind-icra27.github.io/) |
-| [**Towards a Systematic Study of Embodied System 2 over Full Task Execution Cycles**](#towards-a-systematic-study-of-embodied-system-2-over-full-task-execution-cycles)<br><sub>评测具身智能体基于观测的规划、执行与失败恢复全流程</sub> | 基准 | ProcTHOR | [arXiv](https://arxiv.org/abs/2610.17657) |
-| [**Look Before You Move: Agent-Interface-Aligned Supervision for Open-World Mobile Manipulation**](#look-before-you-move-agent-interface-aligned-supervision-for-open-world-mobile-manipulation)<br><sub>收集与智能体接口一致的演示，训练主动视觉与具身导航</sub> | 导航 | AI2-THOR<br>EmbodiedBench | [arXiv](https://arxiv.org/abs/2610.15572) · [Project](https://connerqiu.github.io/look-before-you-move/) |
+| [**Interactive Navigation for Open-Vocabulary Object Goals in Cluttered Environments**](#interactive-navigation-for-open-vocabulary-object-goals-in-cluttered-environments)<br><sub>通过选择性物体交互应对杂乱环境的开放词汇目标导航</sub> | 导航 | RoboTHOR | [arXiv](https://arxiv.org/abs/2612.16268) |
+| [**MARCO: Mission-Aware Runtime Conflict Resolution for Task-Dependent Multi-Robot Systems**](#marco-mission-aware-runtime-conflict-resolution-for-task-dependent-multi-robot-systems)<br><sub>面向任务依赖多机器人系统的任务感知运行时冲突消解</sub> | 规划 | AI2-THOR | [arXiv](https://arxiv.org/abs/2612.12560) |
+| [**From Refined Skills to Better Agents: Rewarding Skill Adherence**](#from-refined-skills-to-better-agents-rewarding-skill-adherence)<br><sub>在智能体强化学习中加入基于细则的技能遵循奖励</sub> | 强化学习 | EmbodiedBench<br>ALFRED<br>ALFWorld | [arXiv](https://arxiv.org/abs/2612.08883) |
+| [**Remember Where It Was: Language-Indexed Spatial Memory for Embodied Instruction Following**](#remember-where-it-was-language-indexed-spatial-memory-for-embodied-instruction-following)<br><sub>面向指令跟随中历史指代的语言索引空间记忆</sub> | 指令 | ALFRED<br>TEACh<br>ReALFRED | [arXiv](https://arxiv.org/abs/2612.08462) |
+| [**When Teachers Follow Student Errors: Restoring Action-Level Self-Distillation**](#when-teachers-follow-student-errors-restoring-action-level-self-distillation)<br><sub>引入重思标记的在线自蒸馏，评测于 ALFWorld 与 EB-Navigation</sub> | 强化学习 | EmbodiedBench<br>AI2-THOR<br>ALFWorld | [arXiv](https://arxiv.org/abs/2612.07712) · [Project](https://leiye302.github.io/ReActOPSD-Project-Page/) |
 
 <details>
-<summary>其余 25 条新增</summary>
+<summary>其余 11 条新增</summary>
 
-[EMHO: EMbodied Agent Harness Optimization via Experience Traces](#emho-embodied-agent-harness-optimization-via-experience-traces) · [SafeVantage: Vantage-Aware Memory for Reliable Embodied Decisions](#safevantage-vantage-aware-memory-for-reliable-embodied-decisions) · [SAGE: Symbolic Action-Gating and Editing for LLM Task Planners](#sage-symbolic-action-gating-and-editing-for-llm-task-planners) · [RoboFoundry: System-as-Policy Evolution for Self-Learning Embodied Agents](#robofoundry-system-as-policy-evolution-for-self-learning-embodied-agents) · [Strategic Transformer for Resource-Constrained Multi-Object Navigation in Ultra-Large-Scale Environments](#strategic-transformer-for-resource-constrained-multi-object-navigation-in-ultra-large-scale-environments) · [EvoNav-Bench: Benchmarking Lifelong Navigation in Evolving Environments](#evonav-bench-benchmarking-lifelong-navigation-in-evolving-environments) · [Seeing Less Is Not Seeing Safely: Privacy Leakage from Task-Scoped Robot Perception Exports](#seeing-less-is-not-seeing-safely-privacy-leakage-from-task-scoped-robot-perception-exports) · [DSG: Dynamic 3D Scene Graph Construction for Embodied Agents in Changing Indoor Environments](#dsg-dynamic-3d-scene-graph-construction-for-embodied-agents-in-changing-indoor-environments) · [PRACTICE: From Experience to Expertise in Self-Evolving Embodied Agents](#practice-from-experience-to-expertise-in-self-evolving-embodied-agents) · [If, Then, Otherwise: Diagnosing Conditional Branching in Vision-Language Navigation](#if-then-otherwise-diagnosing-conditional-branching-in-vision-language-navigation) · [Breaking Planner Integrity Boundary: Enviroment State-Text Injection Attack on LLM-Driven Embodied Agents](#breaking-planner-integrity-boundary-enviroment-state-text-injection-attack-on-llm-driven-embodied-agents) · [Graph-MambaNav: Spatial-Temporal Graph Mamba Leveraging Object-Relation Knowledge for Object-Goal Navigation](#graph-mambanav-spatial-temporal-graph-mamba-leveraging-object-relation-knowledge-for-object-goal-navigation) · [Action- and Language-Conditioned Video Assessment for Embodied Control](#action--and-language-conditioned-video-assessment-for-embodied-control) · [GraphThink: Graph-Enhanced LLM Thinking for Long-Horizon Embodied Task Planning](#graphthink-graph-enhanced-llm-thinking-for-long-horizon-embodied-task-planning) · [TRACE: A Multi-Layer Benchmark for Human AI Controller Coordination Under Drift and Failure](#trace-a-multi-layer-benchmark-for-human-ai-controller-coordination-under-drift-and-failure) · [Mimir: A Neuro-Symbolic Memory System with Dynamic Grounding for Embodied Agents in Interactive Environments](#mimir-a-neuro-symbolic-memory-system-with-dynamic-grounding-for-embodied-agents-in-interactive-environments) · [Long-Horizon Embodied Decision-Making via Multimodal Memory Compression](#long-horizon-embodied-decision-making-via-multimodal-memory-compression) · [Memory for Attention: Language-Conditioned Re-Perception with a Vision--Language--Motion Map](#memory-for-attention-language-conditioned-re-perception-with-a-vision--language--motion-map) · [MEMENTO: Memory-Guided Memetic Code-as-Policy Evolution](#memento-memory-guided-memetic-code-as-policy-evolution) · [UniETP: Unifying Environments for Generalizable Embodied Task Planning](#unietp-unifying-environments-for-generalizable-embodied-task-planning) · [Vision-Language-Motion Maps: An Open-Vocabulary, Uncertainty-Aware, Queryable Motion Attribute for 3D Scene Maps](#vision-language-motion-maps-an-open-vocabulary-uncertainty-aware-queryable-motion-attribute-for-3d-scene-maps) · [Embodied Active Learning under Limited Annotation and Navigation Budget for Object Detection](#embodied-active-learning-under-limited-annotation-and-navigation-budget-for-object-detection) · [Difference-Based Relational Learning for Zero-Shot Object-Goal Visual Navigation With Direct Sim-to-Real Transfer](#difference-based-relational-learning-for-zero-shot-object-goal-visual-navigation-with-direct-sim-to-real-transfer) · [Mosaic: Runtime-Efficient Multi-Agent Embodied Planning](#mosaic-runtime-efficient-multi-agent-embodied-planning) · [Multi-scale Mixture of World Models for Embodied Agents in Evolving Environments](#multi-scale-mixture-of-world-models-for-embodied-agents-in-evolving-environments)
+[From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training](#from-visual-questions-to-execution-learning-embodied-agents-via-evidence-grounded-agentic-post-training) · [InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning](#insync-aligning-system-1-and-system-2-in-agentic-robotics-via-reinforcement-learning) · [From World Dynamics to Task Progress: Task-State World Models for Embodied Decision-Making](#from-world-dynamics-to-task-progress-task-state-world-models-for-embodied-decision-making) · [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](#embodievo-continual-experience-evolution-for-self-improving-embodied-agents) · [LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model](#lightdecision-1-an-open-vocabulary-probabilistic-multimodal-decision-model) · [Vanguard: Knowing When to Trust the Draft in Speculative Vision-Language Agents](#vanguard-knowing-when-to-trust-the-draft-in-speculative-vision-language-agents) · [Toward Planning Representations That Separate Task Structure from Visual Content](#toward-planning-representations-that-separate-task-structure-from-visual-content) · [CAFE: Closed-Loop Autonomous Task Formulation and Execution without Instance-Specific Instructions](#cafe-closed-loop-autonomous-task-formulation-and-execution-without-instance-specific-instructions) · [VagueBench: Benchmarking the Robustness of Embodied Agents on Ambient Context Illusions](#vaguebench-benchmarking-the-robustness-of-embodied-agents-on-ambient-context-illusions) · [EmbodiExp: Compositional Experience Transfer for Embodied Agents](#embodiexp-compositional-experience-transfer-for-embodied-agents) · [AtomTree: A Hierarchical Framework for State-Aware Embodied Instruction Following with LLMs](#atomtree-a-hierarchical-framework-for-state-aware-embodied-instruction-following-with-llms)
 
 </details>
 
-也可以在[网站](https://xujay111.github.io/awesome-ai2-thor/?new=1)上只看最近新增。
+也可以在[网站](https://xujay11111.github.io/awesome-ai2-thor/?new=1)上只看最近新增。
 
 <a id="platforms-and-environment-generation"></a>
 
@@ -146,7 +146,7 @@ Holodeck 结合语言与 Objaverse 资产构建兼容 AI2-THOR 的交互场景�
 
 ## <img src="assets/rooms/benchmarks.svg" width="88" height="28" alt="" align="absmiddle"> 基准与评测
 
-任务、安全与评测协议。 36 条。
+任务、安全与评测协议。 39 条。
 
 #### ALFRED: A Benchmark for Interpreting Grounded Instructions for Everyday Tasks
 
@@ -176,23 +176,26 @@ EmbodiedBench 包含 EB-ALFRED 等任务，区分多模态智能体的高层规�
 
 | 年份 | 论文或资源 | 环境 | 链接 |
 | :--: | --- | :--: | --- |
-| 2026 | <a id="towards-a-systematic-study-of-embodied-system-2-over-full-task-execution-cycles"></a>**Towards a Systematic Study of Embodied System 2 over Full Task Execution Cycles** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>评测具身智能体基于观测的规划、执行与失败恢复全流程</sub> | ProcTHOR | [arXiv](https://arxiv.org/abs/2610.17657) |
-| 2026 | <a id="evonav-bench-benchmarking-lifelong-navigation-in-evolving-environments"></a>**EvoNav-Bench: Benchmarking Lifelong Navigation in Evolving Environments** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>在ProcTHOR中构建环境变化下的终身导航基准</sub> | ProcTHOR | [arXiv](https://arxiv.org/abs/2609.08292) |
-| 2026 | <a id="seeing-less-is-not-seeing-safely-privacy-leakage-from-task-scoped-robot-perception-exports"></a>**Seeing Less Is Not Seeing Safely: Privacy Leakage from Task-Scoped Robot Perception Exports** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>评估机器人任务感知输出的隐私泄露风险，并在AI2-THOR中验证</sub> | AI2-THOR<br>ProcTHOR | [arXiv](https://arxiv.org/abs/2609.03055) |
-| 2026 | <a id="if-then-otherwise-diagnosing-conditional-branching-in-vision-language-navigation"></a>**If, Then, Otherwise: Diagnosing Conditional Branching in Vision-Language Navigation** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>在四个场景数据集上诊断视觉语言导航中的条件分支</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2608.17318) · [Project](https://condvln.github.io/) |
-| 2026 | <a id="breaking-planner-integrity-boundary-enviroment-state-text-injection-attack-on-llm-driven-embodied-agents"></a>**Breaking Planner Integrity Boundary: Enviroment State-Text Injection Attack on LLM-Driven Embodied Agents** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>注入虚假环境状态文本，在闭环中攻击LLM驱动的具身智能体</sub> | AI2-THOR<br>iTHOR | [arXiv](https://arxiv.org/abs/2608.16806) |
+| 2026 | <a id="vaguebench-benchmarking-the-robustness-of-embodied-agents-on-ambient-context-illusions"></a>**VagueBench: Benchmarking the Robustness of Embodied Agents on Ambient Context Illusions** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>评测精简上下文指令下具身鲁棒性的 AI2-THOR 基准</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2611.03765) |
+| 2026 | <a id="towards-a-systematic-study-of-embodied-system-2-over-full-task-execution-cycles"></a>**Towards a Systematic Study of Embodied System 2 over Full Task Execution Cycles**<br><sub>评测具身智能体基于观测的规划、执行与失败恢复全流程</sub> | ProcTHOR | [arXiv](https://arxiv.org/abs/2610.17657) |
+| 2026 | <a id="evonav-bench-benchmarking-lifelong-navigation-in-evolving-environments"></a>**EvoNav-Bench: Benchmarking Lifelong Navigation in Evolving Environments**<br><sub>在ProcTHOR中构建环境变化下的终身导航基准</sub> | ProcTHOR | [arXiv](https://arxiv.org/abs/2609.08292) |
+| 2026 | <a id="seeing-less-is-not-seeing-safely-privacy-leakage-from-task-scoped-robot-perception-exports"></a>**Seeing Less Is Not Seeing Safely: Privacy Leakage from Task-Scoped Robot Perception Exports**<br><sub>评估机器人任务感知输出的隐私泄露风险，并在AI2-THOR中验证</sub> | AI2-THOR<br>ProcTHOR | [arXiv](https://arxiv.org/abs/2609.03055) |
+| 2026 | <a id="if-then-otherwise-diagnosing-conditional-branching-in-vision-language-navigation"></a>**If, Then, Otherwise: Diagnosing Conditional Branching in Vision-Language Navigation**<br><sub>在四个场景数据集上诊断视觉语言导航中的条件分支</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2608.17318) · [Project](https://condvln.github.io/) |
 
 <details>
-<summary>全部 36 条（另 28 条）</summary>
+<summary>全部 39 条（另 31 条）</summary>
 
 | 年份 | 论文或资源 | 环境 | 链接 |
 | :--: | --- | :--: | --- |
-| 2026 | <a id="trace-a-multi-layer-benchmark-for-human-ai-controller-coordination-under-drift-and-failure"></a>**TRACE: A Multi-Layer Benchmark for Human AI Controller Coordination Under Drift and Failure** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>基于ALFRED轨迹注入漂移，构建多层故障诊断基准</sub> | ALFRED | [arXiv](https://arxiv.org/abs/2608.06657) |
-| 2026 | <a id="long-horizon-embodied-decision-making-via-multimodal-memory-compression"></a>**Long-Horizon Embodied Decision-Making via Multimodal Memory Compression** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>压缩与偏好相关的多模态记忆，支持长程房屋选择</sub> | ProcTHOR | [arXiv](https://arxiv.org/abs/2608.01456) |
-| 2026 | <a id="unietp-unifying-environments-for-generalizable-embodied-task-planning"></a>**UniETP: Unifying Environments for Generalizable Embodied Task Planning** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>将AI2-THOR等四个模拟器统一为具身任务规划基准</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2607.18062) · [Code](https://github.com/woyut/UniETP) |
+| 2026 | <a id="breaking-planner-integrity-boundary-enviroment-state-text-injection-attack-on-llm-driven-embodied-agents"></a>**Breaking Planner Integrity Boundary: Enviroment State-Text Injection Attack on LLM-Driven Embodied Agents**<br><sub>注入虚假环境状态文本，在闭环中攻击LLM驱动的具身智能体</sub> | AI2-THOR<br>iTHOR | [arXiv](https://arxiv.org/abs/2608.16806) |
+| 2026 | <a id="trace-a-multi-layer-benchmark-for-human-ai-controller-coordination-under-drift-and-failure"></a>**TRACE: A Multi-Layer Benchmark for Human AI Controller Coordination Under Drift and Failure**<br><sub>基于ALFRED轨迹注入漂移，构建多层故障诊断基准</sub> | ALFRED | [arXiv](https://arxiv.org/abs/2608.06657) |
+| 2026 | <a id="long-horizon-embodied-decision-making-via-multimodal-memory-compression"></a>**Long-Horizon Embodied Decision-Making via Multimodal Memory Compression**<br><sub>压缩与偏好相关的多模态记忆，支持长程房屋选择</sub> | ProcTHOR | [arXiv](https://arxiv.org/abs/2608.01456) |
+| 2026 | <a id="unietp-unifying-environments-for-generalizable-embodied-task-planning"></a>**UniETP: Unifying Environments for Generalizable Embodied Task Planning**<br><sub>将AI2-THOR等四个模拟器统一为具身任务规划基准</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2607.18062) · [Code](https://github.com/woyut/UniETP) |
 | 2026 | <a id="groundcontrol-anticipating-navigation-failures-in-vision-language-agents-via-trajectory-consistent-uncertainty-estimates"></a>**GroundControl: Anticipating Navigation Failures in Vision-Language Agents via Trajectory-Consistent Uncertainty Estimates**<br><sub>利用轨迹一致性不确定度预判导航失败</sub> | EmbodiedBench | [arXiv](https://arxiv.org/abs/2606.20479) |
+| 2026 | <a id="spatialworld"></a>**SpatialWorld**<br><sub>以 AI2-THOR 与 ProcTHOR 为主体的交互空间推理基准</sub> | AI2-THOR<br>ProcTHOR | [arXiv](https://arxiv.org/abs/2606.09669) · [Code](https://github.com/Hongcheng-Gao/SpatialWorld) · [Project](https://spatial-world.github.io/) |
 | 2026 | <a id="where-to-look-can-foundation-models-reach-a-target-viewpoint-through-active-exploration"></a>**Where to Look: Can Foundation Models Reach a Target Viewpoint Through Active Exploration?**<br><sub>移动至当前视角与目标图像匹配</sub> | AI2-THOR<br>ProcTHOR | [arXiv](https://arxiv.org/abs/2606.01247) · [Code](https://github.com/aim-uofa/TVRBench) |
 | 2026 | <a id="do-llms-build-world-models-from-text-a-multilingual-diagnostic-of-spatial-reasoning"></a>**Do LLMs Build World Models From Text? A Multilingual Diagnostic of Spatial Reasoning**<br><sub>根据文字世界描述诊断多语言空间推理</sub> | ProcTHOR | [arXiv](https://arxiv.org/abs/2605.28277) |
+| 2026 | <a id="gsi-bench"></a>**GSI-Bench**<br><sub>含 RoboTHOR 合成数据管线的生成式空间智能基准</sub> | RoboTHOR<br>AI2-THOR | [arXiv](https://arxiv.org/abs/2604.20570) · [Code](https://github.com/aim-uofa/GSI-Bench) · [Project](https://aim-uofa.github.io/GSI-Bench/) |
 | 2026 | <a id="safetyalfred-evaluating-safety-conscious-planning-of-multimodal-large-language-models"></a>**SafetyALFRED: Evaluating Safety-Conscious Planning of Multimodal Large Language Models**<br><sub>评测厨房危险场景中的安全规划</sub> | ALFRED | [arXiv](https://arxiv.org/abs/2604.19638) · [Code](https://github.com/sled-group/SafetyALFRED) |
 | 2026 | <a id="pre-execution-safety-gate-task-safety-contracts-for-llm-controlled-robot-systems"></a>**Pre-Execution Safety Gate &amp; Task Safety Contracts for LLM-Controlled Robot Systems**<br><sub>通过执行前检查与任务安全契约约束动作</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2604.05427) |
 | 2026 | <a id="asgardbench"></a>**AsgardBench**<br><sub>根据视觉观察与执行反馈调整家务计划</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2603.15888) · [Project](https://www.microsoft.com/en-us/research/blog/asgardbench-a-benchmark-for-visually-grounded-interactive-planning/) · [Code](https://github.com/microsoft/AsgardBench) |
@@ -224,7 +227,7 @@ EmbodiedBench 包含 EB-ALFRED 等任务，区分多模态智能体的高层规�
 
 ## <img src="assets/rooms/instructions.svg" width="88" height="28" alt="" align="absmiddle"> 指令跟随与家务任务
 
-ALFRED、TEACh 与语言驱动的执行。 52 条。
+ALFRED、TEACh 与语言驱动的执行。 55 条。
 
 #### MOCA: Factorizing Perception and Policy for Interactive Instruction Following
 
@@ -254,17 +257,19 @@ FILM 在 ALFRED 中结合语言解析、语义地图、搜索与执行，提供�
 
 | 年份 | 论文或资源 | 环境 | 链接 |
 | :--: | --- | :--: | --- |
+| 2026 | <a id="remember-where-it-was-language-indexed-spatial-memory-for-embodied-instruction-following"></a>**Remember Where It Was: Language-Indexed Spatial Memory for Embodied Instruction Following** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>面向指令跟随中历史指代的语言索引空间记忆</sub> | ALFRED<br>TEACh<br>ReALFRED | [arXiv](https://arxiv.org/abs/2612.08462) |
+| 2026 | <a id="atomtree-a-hierarchical-framework-for-state-aware-embodied-instruction-following-with-llms"></a>**AtomTree: A Hierarchical Framework for State-Aware Embodied Instruction Following with LLMs** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>面向零样本 ALFRED 的带回溯重规划分层树状规划器</sub> | ALFRED | [arXiv](https://arxiv.org/abs/2610.38744) · [Project](https://zhaihaotian.github.io/atomtree-website/) |
 | 2026 | <a id="on-device-robotic-planning-eliminating-inference-redundancy-for-efficient-decision-making"></a>**On-Device Robotic Planning: Eliminating Inference Redundancy for Efficient Decision-Making**<br><sub>消除端侧机器人规划中的冗余推理</sub> | ALFRED | [arXiv](https://arxiv.org/abs/2605.31460) |
 | 2026 | <a id="enabling-extensible-embodied-capabilities-with-tools"></a>**Enabling Extensible Embodied Capabilities with Tools**<br><sub>通过工具扩展具身能力</sub> | ALFRED<br>EmbodiedBench | [arXiv](https://arxiv.org/abs/2605.26637) |
 | 2026 | <a id="replan-bot-multi-level-replanning-for-embodied-instruction-following"></a>**RePlan-Bot: Multi-Level Replanning for Embodied Instruction Following**<br><sub>审查高层计划并修正局部执行</sub> | ALFRED | [arXiv](https://arxiv.org/abs/2605.25851) |
-| 2026 | <a id="machine-intelligence-that-understands-visual-and-linguistic-information-and-interacts-with-humans-and-environments"></a>**Machine Intelligence that Understands Visual and Linguistic Information and Interacts with Humans and Environments**<br><sub>研究视觉与语言落地的环境交互</sub> | ALFRED | [arXiv](https://arxiv.org/abs/2605.24020) |
-| 2026 | <a id="recapa-hierarchical-predictive-correction-to-mitigate-cascading-failures"></a>**ReCAPA: Hierarchical Predictive Correction to Mitigate Cascading Failures**<br><sub>通过分层预测修正应对级联执行失败</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2604.21232) |
 
 <details>
-<summary>全部 52 条（另 44 条）</summary>
+<summary>全部 55 条（另 47 条）</summary>
 
 | 年份 | 论文或资源 | 环境 | 链接 |
 | :--: | --- | :--: | --- |
+| 2026 | <a id="machine-intelligence-that-understands-visual-and-linguistic-information-and-interacts-with-humans-and-environments"></a>**Machine Intelligence that Understands Visual and Linguistic Information and Interacts with Humans and Environments**<br><sub>研究视觉与语言落地的环境交互</sub> | ALFRED | [arXiv](https://arxiv.org/abs/2605.24020) |
+| 2026 | <a id="recapa-hierarchical-predictive-correction-to-mitigate-cascading-failures"></a>**ReCAPA: Hierarchical Predictive Correction to Mitigate Cascading Failures**<br><sub>通过分层预测修正应对级联执行失败</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2604.21232) |
 | 2026 | <a id="environmental-understanding-vision-language-model-for-embodied-agent"></a>**Environmental Understanding Vision-Language Model for Embodied Agent**<br><sub>为视觉语言具身智能体建模环境上下文</sub> | ALFRED | [arXiv](https://arxiv.org/abs/2604.19839) |
 | 2026 | <a id="gala-hypergraph-guided-visual-language-models-for-procedural-planning"></a>**GaLa: Hypergraph-Guided Visual Language Models for Procedural Planning**<br><sub>通过超图引导程序化计划</sub> | ALFRED | [arXiv](https://arxiv.org/abs/2604.17241) |
 | 2026 | <a id="brainmem-brain-inspired-evolving-memory-for-embodied-agent-task-planning"></a>**BrainMem: Brain-Inspired Evolving Memory for Embodied Agent Task Planning**<br><sub>为家务任务规划演化记忆</sub> | ALFRED<br>EmbodiedBench | [arXiv](https://arxiv.org/abs/2604.16331) |
@@ -291,6 +296,7 @@ FILM 在 ALFRED 中结合语言解析、语义地图、搜索与执行，提供�
 | 2024 | <a id="wonderful-team-zero-shot-physical-task-planning-with-visual-llms"></a>**Wonderful Team: Zero-Shot Physical Task Planning with Visual LLMs**<br><sub>根据视觉物体状态生成零样本物理计划</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2407.19094) · [Code](https://github.com/wonderful-team-robotics/wonderful_team_robotics) |
 | 2024 | <a id="disco-embodied-navigation-and-interaction-via-differentiable-scene-semantics-and-dual-level-control"></a>**DISCO: Embodied Navigation and Interaction via Differentiable Scene Semantics and Dual-level Control**<br><sub>结合可微场景语义与由粗到细的控制</sub> | ALFRED | [arXiv](https://arxiv.org/abs/2407.14758) · [Code](https://github.com/AllenXuuu/DISCO) |
 | 2024 | <a id="vlm-agents-generate-their-own-memories-distilling-experience-into-embodied-programs-of-thought"></a>**VLM Agents Generate Their Own Memories: Distilling Experience into Embodied Programs of Thought**<br><sub>将经验蒸馏为具身智能体的记忆程序</sub> | TEACh | [arXiv](https://arxiv.org/abs/2406.14596) |
+| 2024 | <a id="eif_unknown"></a>**eif_unknown**<br><sub>面向未知 ProcTHOR 房屋环境的具身指令跟随</sub> | ProcTHOR<br>ALFRED | [arXiv](https://arxiv.org/abs/2406.11818) · [Code](https://github.com/Gary3410/eif_unknown) · [Project](https://gary3410.github.io/eif_unknown/) |
 | 2024 | <a id="cook2ltl-translating-cooking-recipes-to-ltl-formulae-using-large-language-models"></a>**Cook2LTL: Translating Cooking Recipes to LTL Formulae using Large Language Models**<br><sub>将菜谱转化为可执行的时序逻辑规范</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2310.00163) · [Project](https://prg.cs.umd.edu/cook2ltl) · [Code](https://github.com/angmavrogiannis/Cook2LTL) |
 | 2024 | <a id="sprint-scalable-policy-pre-training-via-language-instruction-relabeling"></a>**SPRINT: Scalable Policy Pre-Training via Language Instruction Relabeling**<br><sub>通过轨迹重标注与拼接预训练可复用技能</sub> | ALFRED | [arXiv](https://arxiv.org/abs/2306.11886) · [Project](https://clvrai.github.io/sprint/) · [Code](https://github.com/clvrai/sprint) |
 | 2023 | <a id="lacma-language-aligning-contrastive-learning-with-meta-actions"></a>**LACMA: Language-Aligning Contrastive Learning with Meta-Actions**<br><sub>通过元动作对齐语言与策略状态</sub> | ALFRED | [arXiv](https://arxiv.org/abs/2310.12344) · [Paper](https://aclanthology.org/2023.emnlp-main.77/) · [Code](https://github.com/joeyy5588/LACMA) |
@@ -318,7 +324,7 @@ FILM 在 ALFRED 中结合语言解析、语义地图、搜索与执行，提供�
 
 ## <img src="assets/rooms/navigation.svg" width="88" height="28" alt="" align="absmiddle"> 导航
 
-目标导航、探索与仿真迁移。 85 条。
+目标导航、探索与仿真迁移。 88 条。
 
 #### Target-driven Visual Navigation in Indoor Scenes using Deep Reinforcement Learning
 
@@ -348,18 +354,20 @@ PoliFormer 在 ProcTHOR 中扩展同策略强化学习的 Transformer 策略，�
 
 | 年份 | 论文或资源 | 环境 | 链接 |
 | :--: | --- | :--: | --- |
-| 2026 | <a id="f2a-objectnav-an-adaptive-agentic-architecture-for-object-goal-navigation"></a>**F2A-ObjectNav: An Adaptive Agentic Architecture for Object-Goal Navigation** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>用规则监督器与任务记忆协调目标导航的各个模块</sub> | AI2-THOR<br>RoboTHOR<br>ProcTHOR | [arXiv](https://arxiv.org/abs/2610.19618) |
-| 2026 | <a id="from-failures-to-learnable-worlds-policy-conditioned-environment-generation-for-navigation-agents"></a>**From Failures to Learnable Worlds: Policy-Conditioned Environment Generation for Navigation Agents** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>针对导航策略诊断出的弱点生成训练环境</sub> | ProcTHOR | [arXiv](https://arxiv.org/abs/2610.19420) · [Project](https://zhangyuejoslin.github.io/WEDGE/) |
-| 2026 | <a id="look-before-you-move-agent-interface-aligned-supervision-for-open-world-mobile-manipulation"></a>**Look Before You Move: Agent-Interface-Aligned Supervision for Open-World Mobile Manipulation** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>收集与智能体接口一致的演示，训练主动视觉与具身导航</sub> | AI2-THOR<br>EmbodiedBench | [arXiv](https://arxiv.org/abs/2610.15572) · [Project](https://connerqiu.github.io/look-before-you-move/) |
-| 2026 | <a id="strategic-transformer-for-resource-constrained-multi-object-navigation-in-ultra-large-scale-environments"></a>**Strategic Transformer for Resource-Constrained Multi-Object Navigation in Ultra-Large-Scale Environments** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>用轻量Transformer规划资源受限的多目标导航</sub> | ProcTHOR | [arXiv](https://arxiv.org/abs/2609.20227) |
-| 2026 | <a id="graph-mambanav-spatial-temporal-graph-mamba-leveraging-object-relation-knowledge-for-object-goal-navigation"></a>**Graph-MambaNav: Spatial-Temporal Graph Mamba Leveraging Object-Relation Knowledge for Object-Goal Navigation** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>在图Mamba中按目标相关性排序物体，用于目标导航</sub> | AI2-THOR<br>RoboTHOR | [arXiv](https://arxiv.org/abs/2608.13723) |
+| 2026 | <a id="interactive-navigation-for-open-vocabulary-object-goals-in-cluttered-environments"></a>**Interactive Navigation for Open-Vocabulary Object Goals in Cluttered Environments** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>通过选择性物体交互应对杂乱环境的开放词汇目标导航</sub> | RoboTHOR | [arXiv](https://arxiv.org/abs/2612.16268) |
+| 2026 | <a id="toward-planning-representations-that-separate-task-structure-from-visual-content"></a>**Toward Planning Representations That Separate Task Structure from Visual Content** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>在 ProcTHOR 中分离外观变化与任务结构的受控目标导航研究</sub> | ProcTHOR | [arXiv](https://arxiv.org/abs/2611.19621) |
+| 2026 | <a id="f2a-objectnav-an-adaptive-agentic-architecture-for-object-goal-navigation"></a>**F2A-ObjectNav: An Adaptive Agentic Architecture for Object-Goal Navigation**<br><sub>用规则监督器与任务记忆协调目标导航的各个模块</sub> | AI2-THOR<br>RoboTHOR<br>ProcTHOR | [arXiv](https://arxiv.org/abs/2610.19618) |
+| 2026 | <a id="from-failures-to-learnable-worlds-policy-conditioned-environment-generation-for-navigation-agents"></a>**From Failures to Learnable Worlds: Policy-Conditioned Environment Generation for Navigation Agents**<br><sub>针对导航策略诊断出的弱点生成训练环境</sub> | ProcTHOR | [arXiv](https://arxiv.org/abs/2610.19420) · [Project](https://zhangyuejoslin.github.io/WEDGE/) |
+| 2026 | <a id="look-before-you-move-agent-interface-aligned-supervision-for-open-world-mobile-manipulation"></a>**Look Before You Move: Agent-Interface-Aligned Supervision for Open-World Mobile Manipulation**<br><sub>收集与智能体接口一致的演示，训练主动视觉与具身导航</sub> | AI2-THOR<br>EmbodiedBench | [arXiv](https://arxiv.org/abs/2610.15572) · [Project](https://connerqiu.github.io/look-before-you-move/) |
 
 <details>
-<summary>全部 85 条（另 77 条）</summary>
+<summary>全部 88 条（另 80 条）</summary>
 
 | 年份 | 论文或资源 | 环境 | 链接 |
 | :--: | --- | :--: | --- |
-| 2026 | <a id="difference-based-relational-learning-for-zero-shot-object-goal-visual-navigation-with-direct-sim-to-real-transfer"></a>**Difference-Based Relational Learning for Zero-Shot Object-Goal Visual Navigation With Direct Sim-to-Real Transfer** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>用孪生差分网络实现零样本目标导航，并迁移到真实机器人</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2607.15642) |
+| 2026 | <a id="strategic-transformer-for-resource-constrained-multi-object-navigation-in-ultra-large-scale-environments"></a>**Strategic Transformer for Resource-Constrained Multi-Object Navigation in Ultra-Large-Scale Environments**<br><sub>用轻量Transformer规划资源受限的多目标导航</sub> | ProcTHOR | [arXiv](https://arxiv.org/abs/2609.20227) |
+| 2026 | <a id="graph-mambanav-spatial-temporal-graph-mamba-leveraging-object-relation-knowledge-for-object-goal-navigation"></a>**Graph-MambaNav: Spatial-Temporal Graph Mamba Leveraging Object-Relation Knowledge for Object-Goal Navigation**<br><sub>在图Mamba中按目标相关性排序物体，用于目标导航</sub> | AI2-THOR<br>RoboTHOR | [arXiv](https://arxiv.org/abs/2608.13723) |
+| 2026 | <a id="difference-based-relational-learning-for-zero-shot-object-goal-visual-navigation-with-direct-sim-to-real-transfer"></a>**Difference-Based Relational Learning for Zero-Shot Object-Goal Visual Navigation With Direct Sim-to-Real Transfer**<br><sub>用孪生差分网络实现零样本目标导航，并迁移到真实机器人</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2607.15642) |
 | 2026 | <a id="sage-nav-leveraging-llm-planning-and-alignment-fusion-for-hierarchical-scene-graph-guided-navigation"></a>**SAGE-Nav: Leveraging LLM Planning and Alignment Fusion for Hierarchical Scene Graph-Guided Navigation**<br><sub>结合层次场景图与语言规划引导导航</sub> | RoboTHOR | [arXiv](https://arxiv.org/abs/2606.25497) |
 | 2026 | <a id="embodiskill-skill-aware-reflection-for-self-evolving-embodied-agents"></a>**EmbodiSkill: Skill-Aware Reflection for Self-Evolving Embodied Agents**<br><sub>通过技能反思改进具身智能体</sub> | EmbodiedBench | [arXiv](https://arxiv.org/abs/2605.10332) |
 | 2026 | <a id="from-reactive-to-map-based-ai-tuned-local-llms-for-semantic-zone-inference-in-object-goal-navigation"></a>**From Reactive to Map-Based AI: Tuned Local LLMs for Semantic Zone Inference in Object-Goal Navigation**<br><sub>通过本地语言模型与地图推断语义区域</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2603.08086) |
@@ -406,6 +414,7 @@ PoliFormer 在 ProcTHOR 中扩展同策略强化学习的 Transformer 策略，�
 | 2023 | <a id="multiple-thinking-achieving-meta-ability-decoupling-for-object-navigation"></a>**Multiple Thinking Achieving Meta-Ability Decoupling for Object Navigation**<br><sub>通过多重推理解耦导航能力</sub> | AI2-THOR<br>RoboTHOR | [arXiv](https://arxiv.org/abs/2302.01520) |
 | 2023 | <a id="esc-exploration-with-soft-commonsense-constraints-for-zero-shot-object-navigation"></a>**ESC: Exploration with Soft Commonsense Constraints for Zero-shot Object Navigation**<br><sub>为零样本探索引入软常识约束</sub> | RoboTHOR | [arXiv](https://arxiv.org/abs/2301.13166) |
 | 2023 | <a id="generalized-object-search"></a>**Generalized Object Search**<br><sub>跨目标查询泛化物体搜索</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2301.10121) |
+| 2023 | <a id="good-time-to-ask"></a>**Good Time to Ask**<br><sub>基于 AllenAct iTHOR 与 RoboTHOR 的主动求助目标导航框架</sub> | iTHOR<br>RoboTHOR<br>AI2-THOR | [arXiv](https://arxiv.org/abs/2206.10606) · [Code](https://github.com/jennyzzt/good_time_to_ask) |
 | 2023 | <a id="lgx-language-guided-exploration"></a>**LGX: Language-Guided Exploration**<br><sub>已发布的语言引导零样本探索代码</sub> | RoboTHOR | [Code](https://github.com/vdorbala/LGX) |
 | 2023 | <a id="search-for-or-navigate-to-dual-adaptive-thinking-for-object-navigation"></a>**Search for or Navigate to? Dual Adaptive Thinking for Object Navigation**<br><sub>在物体搜索与目标到达策略间切换</sub> | AI2-THOR | [Paper](https://openaccess.thecvf.com/content/ICCV2023/html/Dang_Search_for_or_Navigate_to_Dual_Adaptive_Thinking_for_Object_ICCV_2023_paper.html) |
 | 2022 | <a id="role-of-reward-shaping-in-object-goal-navigation"></a>**Role of reward shaping in object-goal navigation**<br><sub>分析目标导航中的奖励塑形</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2207.08021) |
@@ -445,7 +454,7 @@ PoliFormer 在 ProcTHOR 中扩展同策略强化学习的 Transformer 策略，�
 
 ## <img src="assets/rooms/planning.svg" width="88" height="28" alt="" align="absmiddle"> 规划、记忆与多智能体
 
-重规划、空间记忆与协作。 53 条。
+重规划、空间记忆与协作。 59 条。
 
 #### TIDEE: Tidying Up Novel Rooms using Visuo-Semantic Commonsense Priors
 
@@ -475,22 +484,28 @@ LLaMAR 在 MAP-THOR 中通过规划、行动、修正与验证协调机器人，
 
 | 年份 | 论文或资源 | 环境 | 链接 |
 | :--: | --- | :--: | --- |
-| 2026 | <a id="mind-instruction-conditioned-incremental-grounding-for-robots"></a>**MIND: Instruction-Conditioned Incremental Grounding for Robots** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>在与指令相关的事件发生后，增量更新机器人的目标房间决策</sub> | ProcTHOR<br>AI2-THOR | [arXiv](https://arxiv.org/abs/2610.19262) · [Project](https://mind-icra27.github.io/) |
-| 2026 | <a id="emho-embodied-agent-harness-optimization-via-experience-traces"></a>**EMHO: EMbodied Agent Harness Optimization via Experience Traces** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>根据执行轨迹和稀疏反馈修订冻结模型的智能体框架</sub> | EmbodiedBench<br>AI2-THOR | [arXiv](https://arxiv.org/abs/2610.08432) · [Project](https://hyunjung00.github.io/emho/) |
-| 2026 | <a id="sage-symbolic-action-gating-and-editing-for-llm-task-planners"></a>**SAGE: Symbolic Action-Gating and Editing for LLM Task Planners** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>用符号前置条件检查在执行前拦截LLM家务规划中的错误动作</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2609.34268) · [Code](https://github.com/mtbui2010/sage_release) |
-| 2026 | <a id="robofoundry-system-as-policy-evolution-for-self-learning-embodied-agents"></a>**RoboFoundry: System-as-Policy Evolution for Self-Learning Embodied Agents** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>根据验证后的具身执行轨迹进化持久上下文与技能系统</sub> | EmbodiedBench<br>ALFRED<br>AI2-THOR | [arXiv](https://arxiv.org/abs/2609.32862) · [Project](https://jingsongliang.com/robofoundry) · [Code](https://github.com/robofoundry2026/RoboFoundry) |
-| 2026 | <a id="practice-from-experience-to-expertise-in-self-evolving-embodied-agents"></a>**PRACTICE: From Experience to Expertise in Self-Evolving Embodied Agents** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>训练技能学习器，从历史轨迹维护持久技能库</sub> | EmbodiedBench<br>ALFRED | [arXiv](https://arxiv.org/abs/2608.30760) · [Project](https://baai-agents.github.io/PRACTICE) |
+| 2026 | <a id="marco-mission-aware-runtime-conflict-resolution-for-task-dependent-multi-robot-systems"></a>**MARCO: Mission-Aware Runtime Conflict Resolution for Task-Dependent Multi-Robot Systems** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>面向任务依赖多机器人系统的任务感知运行时冲突消解</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2612.12560) |
+| 2026 | <a id="from-world-dynamics-to-task-progress-task-state-world-models-for-embodied-decision-making"></a>**From World Dynamics to Task Progress: Task-State World Models for Embodied Decision-Making** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>融合任务进度动力学与多模态大模型决策的任务状态世界模型</sub> | EmbodiedBench<br>ALFRED | [arXiv](https://arxiv.org/abs/2612.03548) |
+| 2026 | <a id="embodievo-continual-experience-evolution-for-self-improving-embodied-agents"></a>**EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>面向自我改进具身智能体的持续经验图演化框架</sub> | EmbodiedBench<br>ALFRED | [arXiv](https://arxiv.org/abs/2612.03276) |
+| 2026 | <a id="vanguard-knowing-when-to-trust-the-draft-in-speculative-vision-language-agents"></a>**Vanguard: Knowing When to Trust the Draft in Speculative Vision-Language Agents** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>结合视觉截图判断的投机式多模态智能体步级校验器</sub> | EmbodiedBench<br>ALFRED | [arXiv](https://arxiv.org/abs/2611.23917) |
+| 2026 | <a id="cafe-closed-loop-autonomous-task-formulation-and-execution-without-instance-specific-instructions"></a>**CAFE: Closed-Loop Autonomous Task Formulation and Execution without Instance-Specific Instructions** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>在 AI2-THOR 中无需具体指令的场景驱动自主任务生成与执行</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2611.12983) |
 
 <details>
-<summary>全部 53 条（另 45 条）</summary>
+<summary>全部 59 条（另 51 条）</summary>
 
 | 年份 | 论文或资源 | 环境 | 链接 |
 | :--: | --- | :--: | --- |
-| 2026 | <a id="graphthink-graph-enhanced-llm-thinking-for-long-horizon-embodied-task-planning"></a>**GraphThink: Graph-Enhanced LLM Thinking for Long-Horizon Embodied Task Planning** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>用任务图和场景图重规划完成长程家务任务</sub> | ALFRED | [arXiv](https://arxiv.org/abs/2608.07905) |
-| 2026 | <a id="mimir-a-neuro-symbolic-memory-system-with-dynamic-grounding-for-embodied-agents-in-interactive-environments"></a>**Mimir: A Neuro-Symbolic Memory System with Dynamic Grounding for Embodied Agents in Interactive Environments** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>加入神经符号记忆，在每步动作前把目标绑定到世界状态</sub> | EmbodiedBench<br>ALFRED | [arXiv](https://arxiv.org/abs/2608.04933) |
-| 2026 | <a id="memento-memory-guided-memetic-code-as-policy-evolution"></a>**MEMENTO: Memory-Guided Memetic Code-as-Policy Evolution** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>用记忆引导的爬山与宏变异进化代码策略程序</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2607.22832) · [Code](https://github.com/sygkounas/MEMENTO) |
-| 2026 | <a id="mosaic-runtime-efficient-multi-agent-embodied-planning"></a>**Mosaic: Runtime-Efficient Multi-Agent Embodied Planning** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>用智能体中心记忆和整数线性规划分配动作，加速多智能体规划</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2607.09603) |
-| 2026 | <a id="multi-scale-mixture-of-world-models-for-embodied-agents-in-evolving-environments"></a>**Multi-scale Mixture of World Models for Embodied Agents in Evolving Environments** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>在环境变化时，按尺度路由并更新具身世界模型</sub> | EmbodiedBench<br>AI2-THOR | [arXiv](https://arxiv.org/abs/2607.00457) |
+| 2026 | <a id="embodiexp-compositional-experience-transfer-for-embodied-agents"></a>**EmbodiExp: Compositional Experience Transfer for Embodied Agents** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>在 EmbodiedBench 上验证的可组合子目标经验迁移方法</sub> | EmbodiedBench<br>ALFRED | [arXiv](https://arxiv.org/abs/2610.39180) |
+| 2026 | <a id="mind-instruction-conditioned-incremental-grounding-for-robots"></a>**MIND: Instruction-Conditioned Incremental Grounding for Robots**<br><sub>在与指令相关的事件发生后，增量更新机器人的目标房间决策</sub> | ProcTHOR<br>AI2-THOR | [arXiv](https://arxiv.org/abs/2610.19262) · [Project](https://mind-icra27.github.io/) |
+| 2026 | <a id="emho-embodied-agent-harness-optimization-via-experience-traces"></a>**EMHO: EMbodied Agent Harness Optimization via Experience Traces**<br><sub>根据执行轨迹和稀疏反馈修订冻结模型的智能体框架</sub> | EmbodiedBench<br>AI2-THOR | [arXiv](https://arxiv.org/abs/2610.08432) · [Project](https://hyunjung00.github.io/emho/) |
+| 2026 | <a id="sage-symbolic-action-gating-and-editing-for-llm-task-planners"></a>**SAGE: Symbolic Action-Gating and Editing for LLM Task Planners**<br><sub>用符号前置条件检查在执行前拦截LLM家务规划中的错误动作</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2609.34268) · [Code](https://github.com/mtbui2010/sage_release) |
+| 2026 | <a id="robofoundry-system-as-policy-evolution-for-self-learning-embodied-agents"></a>**RoboFoundry: System-as-Policy Evolution for Self-Learning Embodied Agents**<br><sub>根据验证后的具身执行轨迹进化持久上下文与技能系统</sub> | EmbodiedBench<br>ALFRED<br>AI2-THOR | [arXiv](https://arxiv.org/abs/2609.32862) · [Project](https://jingsongliang.com/robofoundry) · [Code](https://github.com/robofoundry2026/RoboFoundry) |
+| 2026 | <a id="practice-from-experience-to-expertise-in-self-evolving-embodied-agents"></a>**PRACTICE: From Experience to Expertise in Self-Evolving Embodied Agents**<br><sub>训练技能学习器，从历史轨迹维护持久技能库</sub> | EmbodiedBench<br>ALFRED | [arXiv](https://arxiv.org/abs/2608.30760) · [Project](https://baai-agents.github.io/PRACTICE) |
+| 2026 | <a id="graphthink-graph-enhanced-llm-thinking-for-long-horizon-embodied-task-planning"></a>**GraphThink: Graph-Enhanced LLM Thinking for Long-Horizon Embodied Task Planning**<br><sub>用任务图和场景图重规划完成长程家务任务</sub> | ALFRED | [arXiv](https://arxiv.org/abs/2608.07905) |
+| 2026 | <a id="mimir-a-neuro-symbolic-memory-system-with-dynamic-grounding-for-embodied-agents-in-interactive-environments"></a>**Mimir: A Neuro-Symbolic Memory System with Dynamic Grounding for Embodied Agents in Interactive Environments**<br><sub>加入神经符号记忆，在每步动作前把目标绑定到世界状态</sub> | EmbodiedBench<br>ALFRED | [arXiv](https://arxiv.org/abs/2608.04933) |
+| 2026 | <a id="memento-memory-guided-memetic-code-as-policy-evolution"></a>**MEMENTO: Memory-Guided Memetic Code-as-Policy Evolution**<br><sub>用记忆引导的爬山与宏变异进化代码策略程序</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2607.22832) · [Code](https://github.com/sygkounas/MEMENTO) |
+| 2026 | <a id="mosaic-runtime-efficient-multi-agent-embodied-planning"></a>**Mosaic: Runtime-Efficient Multi-Agent Embodied Planning**<br><sub>用智能体中心记忆和整数线性规划分配动作，加速多智能体规划</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2607.09603) |
+| 2026 | <a id="multi-scale-mixture-of-world-models-for-embodied-agents-in-evolving-environments"></a>**Multi-scale Mixture of World Models for Embodied Agents in Evolving Environments**<br><sub>在环境变化时，按尺度路由并更新具身世界模型</sub> | EmbodiedBench<br>AI2-THOR | [arXiv](https://arxiv.org/abs/2607.00457) |
 | 2026 | <a id="agentspec-understanding-embodied-agent-scaffolds-through-controlled-composition"></a>**AgentSpec: Understanding Embodied Agent Scaffolds Through Controlled Composition**<br><sub>控制架构组件组合以研究推理与记忆模块</sub> | ALFRED<br>RoboTHOR | [arXiv](https://arxiv.org/abs/2606.14674) · [Project](https://agentspec-embodied.github.io/) |
 | 2026 | <a id="emem-a-hybrid-spatio-temporal-memory-system-for-embodied-agents"></a>**eMEM: A Hybrid Spatio-Temporal Memory System For Embodied Agents**<br><sub>结合空间与时间记忆进行具身决策</sub> | ProcTHOR | [arXiv](https://arxiv.org/abs/2606.03374) |
 | 2026 | <a id="escape-episodic-spatial-memory-and-adaptive-execution-policy-for-long-horizon-mobile-manipulation"></a>**ESCAPE: Episodic Spatial Memory and Adaptive Execution Policy for Long-Horizon Mobile Manipulation**<br><sub>结合情景空间记忆与自适应操作策略</sub> | ALFRED | [arXiv](https://arxiv.org/abs/2604.13633) |
@@ -563,7 +578,7 @@ LLaMAR 在 MAP-THOR 中通过规划、行动、修正与验证协调机器人，
 
 ## <img src="assets/rooms/rl-agents.svg" width="88" height="28" alt="" align="absmiddle"> 强化学习训练的 VLM 智能体
 
-策略训练与具身推理。 17 条。
+策略训练与具身推理。 23 条。
 
 #### ERA: Transforming VLMs into Embodied Agents via Embodied Prior Learning and Online Reinforcement Learning
 
@@ -585,21 +600,27 @@ ESearch-R1 训练 AI2-THOR 搜索智能体权衡导航、记忆检索与提问�
 
 | 年份 | 论文或资源 | 环境 | 链接 |
 | :--: | --- | :--: | --- |
+| 2026 | <a id="from-refined-skills-to-better-agents-rewarding-skill-adherence"></a>**From Refined Skills to Better Agents: Rewarding Skill Adherence** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>在智能体强化学习中加入基于细则的技能遵循奖励</sub> | EmbodiedBench<br>ALFRED<br>ALFWorld | [arXiv](https://arxiv.org/abs/2612.08883) |
+| 2026 | <a id="when-teachers-follow-student-errors-restoring-action-level-self-distillation"></a>**When Teachers Follow Student Errors: Restoring Action-Level Self-Distillation** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>引入重思标记的在线自蒸馏，评测于 ALFWorld 与 EB-Navigation</sub> | EmbodiedBench<br>AI2-THOR<br>ALFWorld | [arXiv](https://arxiv.org/abs/2612.07712) · [Project](https://leiye302.github.io/ReActOPSD-Project-Page/) |
+| 2026 | <a id="from-visual-questions-to-execution-learning-embodied-agents-via-evidence-grounded-agentic-post-training"></a>**From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>在静态问答上后训练工具调用 VLM 并迁移至 EB-ALFRED</sub> | EmbodiedBench<br>ALFRED | [arXiv](https://arxiv.org/abs/2612.05163) |
+| 2026 | <a id="insync-aligning-system-1-and-system-2-in-agentic-robotics-via-reinforcement-learning"></a>**InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>通过轮次级强化学习对齐 VLM 规划器与底层执行器</sub> | EmbodiedBench<br>ALFRED | [arXiv](https://arxiv.org/abs/2612.04415) |
+| 2026 | <a id="lightdecision-1-an-open-vocabulary-probabilistic-multimodal-decision-model"></a>**LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>评测于 EmbodiedBench 的置换等变多模态决策模型</sub> | EmbodiedBench<br>ALFRED | [arXiv](https://arxiv.org/abs/2611.37375) |
+
+<details>
+<summary>全部 23 条（另 16 条）</summary>
+
+| 年份 | 论文或资源 | 环境 | 链接 |
+| :--: | --- | :--: | --- |
 | 2026 | <a id="think-twice-act-once-verifier-guided-action-selection-for-embodied-agents"></a>**Think Twice, Act Once: Verifier-Guided Action Selection for Embodied Agents**<br><sub>利用基于失败案例训练的生成式验证器选择动作</sub> | ALFRED | [arXiv](https://arxiv.org/abs/2605.12620) |
 | 2026 | <a id="memcompiler-compile-dont-inject----state-conditioned-memory-for-embodied-agents"></a>**MemCompiler: Compile, Don&#x27;t Inject -- State-Conditioned Memory for Embodied Agents**<br><sub>为具身决策编译状态条件记忆</sub> | EmbodiedBench | [arXiv](https://arxiv.org/abs/2605.07594) |
 | 2026 | <a id="when-should-a-robot-think-resource-aware-reasoning-via-reinforcement-learning-for-embodied-robotic-decision-making"></a>**When Should a Robot Think? Resource-Aware Reasoning via Reinforcement Learning for Embodied Robotic Decision-Making**<br><sub>通过资源感知强化学习分配推理资源</sub> | ALFRED | [arXiv](https://arxiv.org/abs/2603.16673) |
 | 2026 | <a id="rendermem-rendering-as-spatial-memory-retrieval"></a>**RenderMem: Rendering as Spatial Memory Retrieval**<br><sub>通过渲染检索空间记忆</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2603.14669) |
 | 2026 | <a id="memctrl-using-mllms-as-active-memory-controllers-on-embodied-agents"></a>**MemCtrl: Using MLLMs as Active Memory Controllers on Embodied Agents**<br><sub>让多模态模型控制记忆操作</sub> | EmbodiedBench | [arXiv](https://arxiv.org/abs/2601.20831) |
-
-<details>
-<summary>全部 17 条（另 10 条）</summary>
-
-| 年份 | 论文或资源 | 环境 | 链接 |
-| :--: | --- | :--: | --- |
 | 2026 | <a id="toward-agentic-ai-task-oriented-communication-for-hierarchical-planning-of-long-horizon-tasks"></a>**Toward Agentic AI: Task-Oriented Communication for Hierarchical Planning of Long-Horizon Tasks**<br><sub>在分层规划层级间传递任务信息</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2601.13685) |
 | 2026 | <a id="robogpt-r1-enhancing-robot-task-planning-with-reinforcement-learning"></a>**RoboGPT-R1: Enhancing Robot Task Planning with Reinforcement Learning**<br><sub>结合专家序列与强化学习微调视觉任务规划器</sub> | EmbodiedBench | [arXiv](https://arxiv.org/abs/2510.14828) |
 | 2025 | <a id="robomemory-a-brain-inspired-multi-memory-agentic-framework-for-interactive-environmental-learning-in-physical-embodied-systems"></a>**RoboMemory: A Brain-inspired Multi-memory Agentic Framework for Interactive Environmental Learning in Physical Embodied Systems**<br><sub>协调多种记忆以支持交互式环境学习</sub> | EmbodiedBench | [arXiv](https://arxiv.org/abs/2508.01415) |
 | 2025 | <a id="reinforced-reasoning-for-embodied-planning"></a>**Reinforced Reasoning for Embodied Planning**<br><sub>先蒸馏决策，再强化微调具身规划器</sub> | EmbodiedBench | [arXiv](https://arxiv.org/abs/2505.22050) |
+| 2025 | <a id="flare"></a>**FLaRe**<br><sub>在 SPOC CHORES 上进行的大规模强化学习机器人策略微调</sub> | AI2-THOR<br>ProcTHOR | [arXiv](https://arxiv.org/abs/2409.16578) · [Code](https://github.com/JiahengHu/FLaRe) · [Project](https://robot-flare.github.io/) |
 | 2024 | <a id="splatr-experience-goal-visual-rearrangement-with-3d-gaussian-splatting-and-dense-feature-matching"></a>**SplatR : Experience Goal Visual Rearrangement with 3D Gaussian Splatting and Dense Feature Matching**<br><sub>结合高斯泼溅与稠密特征匹配进行视觉重排</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2411.14322) |
 | 2024 | <a id="selu-self-learning-embodied-mllms-in-unknown-environments"></a>**SELU: Self-Learning Embodied MLLMs in Unknown Environments**<br><sub>在未知环境中自学习具身多模态策略</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2410.03303) |
 | 2024 | <a id="automating-transfer-of-robot-task-plans-using-functorial-data-migrations"></a>**Automating Transfer of Robot Task Plans using Functorial Data Migrations**<br><sub>通过函子式数据迁移转移机器人任务计划</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2406.15961) |
@@ -615,7 +636,7 @@ ESearch-R1 训练 AI2-THOR 搜索智能体权衡导航、记忆检索与提问�
 
 ## <img src="assets/rooms/perception.svg" width="88" height="28" alt="" align="absmiddle"> 感知、物理与场景图
 
-物体、可供性与物理推理。 28 条。
+物体、可供性与物理推理。 30 条。
 
 #### Learning About Objects by Learning to Interact with Them
 
@@ -637,21 +658,22 @@ ESCA 为具身智能体构建时空场景图，描述物体关系与状态变化
 
 | 年份 | 论文或资源 | 环境 | 链接 |
 | :--: | --- | :--: | --- |
-| 2026 | <a id="safevantage-vantage-aware-memory-for-reliable-embodied-decisions"></a>**SafeVantage: Vantage-Aware Memory for Reliable Embodied Decisions** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>保留每个主张的视角证据，输出是、否或弃权的具身决策</sub> | ProcTHOR | [arXiv](https://arxiv.org/abs/2609.36906) · [Code](https://github.com/seanhlewis/safevantage) · [Project](https://safevantage.github.io) |
-| 2026 | <a id="dsg-dynamic-3d-scene-graph-construction-for-embodied-agents-in-changing-indoor-environments"></a>**DSG: Dynamic 3D Scene Graph Construction for Embodied Agents in Changing Indoor Environments** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>在物体移动后更新三维场景图，并发布基于AI2-THOR的DynTHOR</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2609.00619) |
-| 2026 | <a id="action--and-language-conditioned-video-assessment-for-embodied-control"></a>**Action- and Language-Conditioned Video Assessment for Embodied Control** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>为动作条件视频评分，为家务策略优化提供反馈</sub> | ALFRED<br>AI2-THOR | [arXiv](https://arxiv.org/abs/2608.08273) |
-| 2026 | <a id="memory-for-attention-language-conditioned-re-perception-with-a-vision--language--motion-map"></a>**Memory for Attention: Language-Conditioned Re-Perception with a Vision--Language--Motion Map** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>将机器人的重新感知视为在持久视觉-语言-运动地图上的注意力分配</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2607.23797) |
-| 2026 | <a id="vision-language-motion-maps-an-open-vocabulary-uncertainty-aware-queryable-motion-attribute-for-3d-scene-maps"></a>**Vision-Language-Motion Maps: An Open-Vocabulary, Uncertainty-Aware, Queryable Motion Attribute for 3D Scene Maps** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>构建带有逐物体运动属性和不确定性的开放词汇三维地图</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2607.16173) |
+| 2026 | <a id="safevantage-vantage-aware-memory-for-reliable-embodied-decisions"></a>**SafeVantage: Vantage-Aware Memory for Reliable Embodied Decisions**<br><sub>保留每个主张的视角证据，输出是、否或弃权的具身决策</sub> | ProcTHOR | [arXiv](https://arxiv.org/abs/2609.36906) · [Code](https://github.com/seanhlewis/safevantage) · [Project](https://safevantage.github.io) |
+| 2026 | <a id="dsg-dynamic-3d-scene-graph-construction-for-embodied-agents-in-changing-indoor-environments"></a>**DSG: Dynamic 3D Scene Graph Construction for Embodied Agents in Changing Indoor Environments**<br><sub>在物体移动后更新三维场景图，并发布基于AI2-THOR的DynTHOR</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2609.00619) |
+| 2026 | <a id="action--and-language-conditioned-video-assessment-for-embodied-control"></a>**Action- and Language-Conditioned Video Assessment for Embodied Control**<br><sub>为动作条件视频评分，为家务策略优化提供反馈</sub> | ALFRED<br>AI2-THOR | [arXiv](https://arxiv.org/abs/2608.08273) |
+| 2026 | <a id="memory-for-attention-language-conditioned-re-perception-with-a-vision--language--motion-map"></a>**Memory for Attention: Language-Conditioned Re-Perception with a Vision--Language--Motion Map**<br><sub>将机器人的重新感知视为在持久视觉-语言-运动地图上的注意力分配</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2607.23797) |
+| 2026 | <a id="vision-language-motion-maps-an-open-vocabulary-uncertainty-aware-queryable-motion-attribute-for-3d-scene-maps"></a>**Vision-Language-Motion Maps: An Open-Vocabulary, Uncertainty-Aware, Queryable Motion Attribute for 3D Scene Maps**<br><sub>构建带有逐物体运动属性和不确定性的开放词汇三维地图</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2607.16173) |
 
 <details>
-<summary>全部 28 条（另 21 条）</summary>
+<summary>全部 30 条（另 23 条）</summary>
 
 | 年份 | 论文或资源 | 环境 | 链接 |
 | :--: | --- | :--: | --- |
-| 2026 | <a id="embodied-active-learning-under-limited-annotation-and-navigation-budget-for-object-detection"></a>**Embodied Active Learning under Limited Annotation and Navigation Budget for Object Detection** ![NEW](https://img.shields.io/badge/new-2D5BE3?style=flat-square)<br><sub>在导航和标注预算约束下选择轨迹与图像，用于微调检测器</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2607.15974) |
+| 2026 | <a id="embodied-active-learning-under-limited-annotation-and-navigation-budget-for-object-detection"></a>**Embodied Active Learning under Limited Annotation and Navigation Budget for Object Detection**<br><sub>在导航和标注预算约束下选择轨迹与图像，用于微调检测器</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2607.15974) |
 | 2026 | <a id="funfact-building-probabilistic-functional-3d-scene-graphs-via-factor-graph-reasoning"></a>**FunFact: Building Probabilistic Functional 3D Scene Graphs via Factor-Graph Reasoning**<br><sub>利用因子图推断概率功能场景图</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2604.03696) |
 | 2026 | <a id="see-symbolize-act-grounding-vlms-with-spatial-representations-for-better-gameplay"></a>**See, Symbolize, Act: Grounding VLMs with Spatial Representations for Better Gameplay**<br><sub>将视觉决策落地到符号空间表征</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2603.11601) |
 | 2026 | <a id="corelin-constraint-based-reasoning-for-zero-shot-lifelong-interactive-navigation"></a>**CoReLIN: Constraint-based Reasoning for Zero-shot Lifelong Interactive Navigation**<br><sub>对零样本终身交互导航施加约束</sub> | ProcTHOR | [arXiv](https://arxiv.org/abs/2602.20055) |
+| 2025 | <a id="vg-avs"></a>**VG-AVS**<br><sub>基于视觉的主动视角选择框架及 AVS-ProcTHOR 数据集</sub> | ProcTHOR<br>AI2-THOR | [arXiv](https://arxiv.org/abs/2512.13250) · [Code](https://github.com/KAIST-Visual-AI-Group/VG-AVS) · [Project](https://active-view-selection.github.io/) |
 | 2025 | <a id="grip-a-unified-framework-for-grid-based-relay-and-co-occurrence-aware-planning-in-dynamic-environments"></a>**GRIP: A Unified Framework for Grid-Based Relay and Co-Occurrence-Aware Planning in Dynamic Environments**<br><sub>结合网格中继与共现感知动态规划</sub> | AI2-THOR<br>RoboTHOR | [arXiv](https://arxiv.org/abs/2510.10865) |
 | 2025 | <a id="investigating-domain-gaps-for-indoor-3d-object-detection"></a>**Investigating Domain Gaps for Indoor 3D Object Detection**<br><sub>分析室内三维检测中的仿真到真实差距</sub> | ProcTHOR | [arXiv](https://arxiv.org/abs/2508.17439) |
 | 2025 | <a id="integrating-vision-foundation-models-with-reinforcement-learning-for-enhanced-object-interaction"></a>**Integrating Vision Foundation Models with Reinforcement Learning for Enhanced Object Interaction**<br><sub>结合基础模型感知与强化学习交互</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2508.05838) |
@@ -661,6 +683,7 @@ ESCA 为具身智能体构建时空场景图，描述物体关系与状态变化
 | 2024 | <a id="behind-the-veil-enhanced-indoor-3d-scene-reconstruction-with-occluded-surfaces-completion"></a>**Behind the Veil: Enhanced Indoor 3D Scene Reconstruction with Occluded Surfaces Completion**<br><sub>补全室内三维重建中的遮挡表面</sub> | iTHOR | [arXiv](https://arxiv.org/abs/2404.03070) |
 | 2024 | <a id="segment-any-object-model-saom-real-to-simulation-fine-tuning-strategy-for-multi-class-multi-instance-segmentation"></a>**Segment Any Object Model (SAOM): Real-to-Simulation Fine-Tuning Strategy for Multi-Class Multi-Instance Segmentation**<br><sub>通过真实到仿真微调实现多实例分割</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2403.10780) |
 | 2024 | <a id="odin-a-single-model-for-2d-and-3d-segmentation"></a>**ODIN: A Single Model for 2D and 3D Segmentation**<br><sub>统一二维图像与三维场景分割</sub> | TEACh | [arXiv](https://arxiv.org/abs/2401.02416) |
+| 2024 | <a id="conceptgraphs"></a>**ConceptGraphs**<br><sub>附带 AI2-THOR/ProcTHOR 建图脚本的开放词汇三维场景图</sub> | AI2-THOR<br>ProcTHOR | [arXiv](https://arxiv.org/abs/2309.16650) · [Code](https://github.com/concept-graphs/concept-graphs) · [Project](https://concept-graphs.github.io/) |
 | 2023 | <a id="segmatron-embodied-adaptive-semantic-segmentation-for-indoor-environment"></a>**SegmATRon: Embodied Adaptive Semantic Segmentation for Indoor Environment**<br><sub>通过具身观察适配语义分割</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2310.12031) |
 | 2023 | <a id="learning-concept-based-causal-transition-and-symbolic-reasoning-for-visual-planning"></a>**Learning Concept-Based Causal Transition and Symbolic Reasoning for Visual Planning**<br><sub>学习因果转移以支持符号视觉规划</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2310.03325) |
 | 2022 | <a id="moment-based-adversarial-training-for-embodied-language-comprehension"></a>**Moment-based Adversarial Training for Embodied Language Comprehension**<br><sub>通过矩约束对抗目标训练具身语言理解</sub> | ALFRED | [arXiv](https://arxiv.org/abs/2204.00889) |
@@ -701,9 +724,9 @@ ProcTHOR-10K 发布一万套可交互房屋，供导航、重排与具身智能�
 | 2025 | <a id="video2layout-recall-and-reconstruct-metric-grounded-cognitive-map-for-spatial-reasoning"></a>**Video2Layout: Recall and Reconstruct Metric-Grounded Cognitive Map for Spatial Reasoning**<br><sub>根据视频重建具有度量依据的认知地图</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2511.16160) |
 | 2024 | <a id="mm-conv-a-multi-modal-conversational-dataset-for-virtual-humans"></a>**MM-Conv: A Multi-modal Conversational Dataset for Virtual Humans**<br><sub>面向虚拟人的多模态对话</sub> | AI2-THOR | [arXiv](https://arxiv.org/abs/2410.00253) |
 | 2024 | <a id="dstruct2design-data-and-benchmarks-for-data-structure-driven-generative-floor-plan-design"></a>**DStruct2Design: Data and Benchmarks for Data Structure Driven Generative Floor Plan Design**<br><sub>根据结构化数据生成户型图</sub> | ProcTHOR | [arXiv](https://arxiv.org/abs/2407.15723) |
+| 2024 | <a id="map-thor"></a>**MAP-THOR**<br><sub>部分可观测条件下的多智能体家务规划</sub> | MAP-THOR<br>AI2-THOR | [arXiv](https://arxiv.org/abs/2407.10031) · [Code](https://github.com/nsidn98/LLaMAR) |
 | 2023 | <a id="habitat-synthetic-scenes-dataset-hssd-200-an-analysis-of-3d-scene-scale-and-realism-tradeoffs-for-objectgoal-navigation"></a>**Habitat Synthetic Scenes Dataset (HSSD-200): An Analysis of 3D Scene Scale and Realism Tradeoffs for ObjectGoal Navigation**<br><sub>比较目标导航中场景规模与真实感的影响</sub> | ProcTHOR | [arXiv](https://arxiv.org/abs/2306.11290) |
 | 2022 | <a id="procthor-10k-repository"></a>**ProcTHOR-10K Repository**<br><sub>程序化房屋的数据文件与工具</sub> | ProcTHOR | [Code](https://github.com/allenai/procthor-10k) |
-| — | <a id="map-thor"></a>**MAP-THOR**<br><sub>部分可观测条件下的多智能体家务规划</sub> | MAP-THOR | [arXiv](https://arxiv.org/abs/2407.10031) · [Code](https://github.com/nsidn98/LLaMAR) |
 | — | <a id="ai2-thor-objectnav-evaluation-datasets"></a>**AI2-THOR ObjectNav Evaluation Datasets**<br><sub>标准目标导航任务实例与评测划分</sub> | RoboTHOR | [Data](https://github.com/allenai/robothor-challenge#dataset) · [Code](https://github.com/allenai/robothor-challenge) |
 | — | <a id="semantic2thor-dataset"></a>**Semantic2Thor Dataset**<br><sub>模拟器物体的语义嵌入与可供性</sub> | AI2-THOR | [Code](https://github.com/maxzuo/semantic-ai2thor-dataset) |
 
@@ -713,7 +736,7 @@ ProcTHOR-10K 发布一万套可交互房屋，供导航、重排与具身智能�
 
 ## <img src="assets/rooms/tools.svg" width="88" height="28" alt="" align="absmiddle"> 工具与环境
 
-训练框架、封装与实用工具。 24 条。
+训练框架、封装与实用工具。 25 条。
 
 #### AllenAct
 
@@ -736,16 +759,17 @@ AI2-THOR Docker 将渲染封装到容器，支持服务器上的无头与 GPU �
 | 年份 | 论文或资源 | 环境 | 链接 |
 | :--: | --- | :--: | --- |
 | 2022 | <a id="prior-data-package"></a>**PRIOR Data Package**<br><sub>分发场景数据集与具身资产</sub> | ProcTHOR | [Code](https://github.com/allenai/prior) |
+| 2021 | <a id="ai2-thor-tools-of-navigation"></a>**AI2-THOR Tools of Navigation**<br><sub>面向 AI2-THOR 与 RoboTHOR 的轨迹可视化与离散化工具</sub> | AI2-THOR<br>RoboTHOR | [Code](https://github.com/sx-zhang/some-tools-of-navigation) |
 | — | <a id="advisor"></a>**ADVISOR**<br><sub>具身智能体训练基础设施与策略</sub> | AI2-THOR<br>RoboTHOR | [Code](https://github.com/allenai/advisor) |
 | — | <a id="ai2-objectnav-evaluation"></a>**AI2 ObjectNav Evaluation**<br><sub>在标准任务上评测目标导航模型</sub> | AI2-THOR<br>RoboTHOR | [Code](https://github.com/allenai/object-nav-eval) |
 | — | <a id="ai2-thor-colab"></a>**AI2-THOR Colab**<br><sub>面向笔记本演示的显示与 X 服务工具</sub> | AI2-THOR | [Code](https://github.com/allenai/ai2thor-colab) |
-| — | <a id="ai2-thor-examples"></a>**AI2-THOR Examples**<br><sub>控制器初始化与物体交互的可运行示例</sub> | AI2-THOR | [Project](https://ai2thor.allenai.org/ithor/documentation/) · [Code](https://github.com/allenai/ai2thor) |
 
 <details>
-<summary>全部 24 条（另 17 条）</summary>
+<summary>全部 25 条（另 18 条）</summary>
 
 | 年份 | 论文或资源 | 环境 | 链接 |
 | :--: | --- | :--: | --- |
+| — | <a id="ai2-thor-examples"></a>**AI2-THOR Examples**<br><sub>控制器初始化与物体交互的可运行示例</sub> | AI2-THOR | [Project](https://ai2thor.allenai.org/ithor/documentation/) · [Code](https://github.com/allenai/ai2thor) |
 | — | <a id="ai2-thor-publications-index"></a>**AI2-THOR Publications Index**<br><sub>模拟器研究的官方论文索引</sub> | AI2-THOR | [Project](https://ai2thor.allenai.org/publications/) |
 | — | <a id="ai2thor-keyboard-player"></a>**AI2Thor Keyboard Player**<br><sub>通过键盘控制检查场景并采集交互</sub> | AI2-THOR | [Code](https://github.com/ByZ0e/AI2Thor_keyboard_player) |
 | — | <a id="ai2thor-gym"></a>**ai2thor-gym**<br><sub>带物体搜索与烹饪奖励的 Gymnasium 封装</sub> | AI2-THOR | [Code](https://github.com/m-barker/ai2thor-gym) |
@@ -834,9 +858,9 @@ flowchart LR
   <img src="assets/timeline-light.svg" alt="按发表年份统计的资源" width="1200">
 </picture>
 
-AI2-THOR 169 / ALFRED 67 / ProcTHOR 38 / RoboTHOR 34 / EmbodiedBench 22 / TEACh 13 / iTHOR 9 / ManipulaTHOR 3 / MAP-THOR 2 / infinity-THOR 1 / ReALFRED 1 / ArchitecTHOR 1 / MAT2-THOR 1
+AI2-THOR 181 / ALFRED 78 / ProcTHOR 44 / RoboTHOR 38 / EmbodiedBench 31 / TEACh 14 / iTHOR 10 / ManipulaTHOR 3 / ReALFRED 2 / MAP-THOR 2 / infinity-THOR 1 / ArchitecTHOR 1 / MAT2-THOR 1
 
-共跟踪 348 条：322 条模拟器家族资源，13 条文本环境工作，13 条待核实。
+共跟踪 364 条：346 条模拟器家族资源，13 条文本环境工作，5 条待核实。
 
 年份未知的资源不计入柱状图；生态标签可重叠。展示更新日期与论文核验日期分别记录。
 
