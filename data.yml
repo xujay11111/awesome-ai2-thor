@@ -2799,11 +2799,13 @@ entries:
   highlight_zh: 模拟器物体的语义嵌入与可供性。
   added: '2026-06-22'
 - title: MAP-THOR
-  year: null
+  year: '2024'
   status: verified-paper
-  venue: null
+  venue: NeurIPS
   category: Datasets and Assets
   tags:
+  - '2024'
+  - NeurIPS
   - benchmark
   - multi-agent
   - planning
@@ -2811,14 +2813,15 @@ entries:
     paper: https://arxiv.org/abs/2407.10031
     code: https://github.com/nsidn98/LLaMAR
   ai2thor_connection: AI2-THOR
-  summary: MAP-THOR is the multi-agent household planning test suite introduced with LLaMAR. It extends the AI2-THOR
-    task setting toward partial observability, multi-agent coordination, information asymmetry, and long-horizon
-    household collaboration.
-  last_verified: '2026-06-23'
+  summary: MAP-THOR is the multi-agent household planning test suite introduced with LLaMAR (NeurIPS 2024). It extends
+    the AI2-THOR task setting toward partial observability, multi-agent coordination, information asymmetry, and
+    long-horizon household collaboration.
+  last_verified: '2026-12-19'
   scope: thor-native
   section: datasets
   env:
   - MAP-THOR
+  - AI2-THOR
   must_read: false
   short: Multi-agent household planning under partial observability
   short_zh: 部分可观测条件下的多智能体家务规划
@@ -2881,30 +2884,30 @@ entries:
   highlight_zh: 标准目标导航任务实例与评测划分。
   added: '2026-06-25'
 - title: infinity-THOR
-  year: null
-  status: needs-verification
-  venue: null
+  year: '2025'
+  status: out-of-scope
+  venue: arXiv
   category: Datasets and Assets
   tags:
-  - benchmark
-  - long-context
+  - duplicate
+  - out-of-scope
   - long-horizon
   links:
     paper: https://arxiv.org/abs/2505.16928
   ai2thor_connection: infinity-THOR
-  summary: Verify whether infinity-THOR should remain separate from the already listed Beyond Needle(s) paper entry.
-    The framework appears to provide long-horizon task generation for testing long-context embodied reasoning over
-    extended trajectories.
-  last_verified: '2026-06-23'
+  summary: 'Out of scope as a separate entry: exact duplicate of the active verified paper Beyond Needle(s) in the
+    Embodied Haystack (arXiv:2505.16928), which already documents infinity-THOR under Platforms and Environment
+    Generation.'
+  last_verified: '2026-12-19'
   scope: thor-native
   section: datasets
   env:
-  - Unconfirmed
+  - infinity-THOR
   must_read: false
-  short: Candidate long-horizon framework; verify overlap with its paper
-  short_zh: 候选长程任务框架，需核实与论文条目是否重叠
-  highlight: Candidate long-horizon framework; verify overlap with its paper.
-  highlight_zh: 候选长程任务框架，需核实与论文条目是否重叠。
+  short: Duplicate record of Beyond Needle(s) in the Embodied Haystack
+  short_zh: 与 Beyond Needle(s) 论文条目重复的记录
+  highlight: Duplicate record of Beyond Needle(s) in the Embodied Haystack (arXiv:2505.16928).
+  highlight_zh: 与 Beyond Needle(s) 论文条目重复的记录。
   added: '2026-06-22'
 - title: AllenAct
   year: '2020'
@@ -7857,284 +7860,360 @@ entries:
   highlight_zh: 通过贡献感知双向蒸馏演化文本智能体技能。
   added: '2026-07-01'
 - title: ConceptGraphs
-  year: null
-  status: needs-verification
-  venue: null
-  category: Tools and Environments
+  year: '2024'
+  status: verified-project
+  venue: ICRA
+  category: Perception, Physics, and Scene Graphs
   tags:
-  - candidate
-  - needs verification
+  - '2024'
+  - ICRA
+  - 3D scene graph
+  - open-vocabulary
   links:
+    paper: https://arxiv.org/abs/2309.16650
     code: https://github.com/concept-graphs/concept-graphs
-  ai2thor_connection: AI2-THOR-family candidate
-  summary: Potential ProcTHOR/AI2-THOR adjacent 3D scene-graph code; verify direct simulator use before promoting.
-  last_verified: '2026-07-01'
+    project: https://concept-graphs.github.io/
+  ai2thor_connection: AI2-THOR, ProcTHOR
+  summary: ConceptGraphs builds open-vocabulary 3D scene graphs by fusing 2D foundation model outputs across posed
+    RGB-D frames. The official repository includes AI2-THOR and ProcTHOR localization, mapping, and trajectory-recording
+    scripts via a custom ai2thor fork; quantitative paper benchmarks focus on Replica and real scenes.
+  last_verified: '2026-12-19'
   scope: thor-native
-  section: tools
+  section: perception
   env:
-  - Unconfirmed
+  - AI2-THOR
+  - ProcTHOR
   must_read: false
-  short: Candidate 3D scene graphs; verify direct simulator usage
-  short_zh: 候选三维场景图，需核实模拟器直接使用情况
-  highlight: Candidate 3D scene graphs; verify direct simulator usage.
-  highlight_zh: 候选三维场景图，需核实模拟器直接使用情况。
+  short: Open-vocabulary 3D scene graphs with AI2-THOR and ProcTHOR mapping scripts
+  short_zh: 附带 AI2-THOR/ProcTHOR 建图脚本的开放词汇三维场景图
+  highlight: Fuses 2D foundation models into open-vocabulary 3D scene graphs with released AI2-THOR and ProcTHOR
+    mapping and dataset-generation utilities.
+  highlight_zh: 融合二维基础模型构建开放词汇三维场景图，并开源 AI2-THOR 与 ProcTHOR 建图及数据生成工具。
   added: '2026-07-01'
 - title: SpatialWorld
-  year: null
-  status: needs-verification
-  venue: null
-  category: Tools and Environments
+  year: '2026'
+  status: verified-paper
+  venue: arXiv
+  category: Benchmarks and Evaluation
   tags:
-  - candidate
-  - needs verification
+  - '2026'
+  - arXiv
+  - spatial reasoning
+  - benchmark
+  - multi-agent
   links:
+    paper: https://arxiv.org/abs/2606.09669
     code: https://github.com/Hongcheng-Gao/SpatialWorld
-  ai2thor_connection: AI2-THOR-family candidate
-  summary: Benchmarking interactive spatial reasoning; verify whether AI2-THOR-family assets are used directly.
-  last_verified: '2026-07-01'
+    project: https://spatial-world.github.io/
+  ai2thor_connection: AI2-THOR, ProcTHOR
+  summary: SpatialWorld benchmarks interactive spatial reasoning of multimodal agents across 760 human-annotated
+    tasks spanning eight backends, including 311 AI2-THOR, 127 ProcTHOR, 29 multi-agent AI2-THOR, and 17 multi-agent
+    ProcTHOR tasks under a unified egocentric protocol.
+  last_verified: '2026-12-19'
   scope: thor-native
-  section: tools
+  section: benchmarks
   env:
-  - Unconfirmed
+  - AI2-THOR
+  - ProcTHOR
   must_read: false
-  short: Candidate spatial reasoning benchmark; verify asset provenance
-  short_zh: 候选空间推理基准，需核实资产来源
-  highlight: Candidate spatial reasoning benchmark; verify asset provenance.
-  highlight_zh: 候选空间推理基准，需核实资产来源。
+  short: Interactive spatial reasoning benchmark anchored by AI2-THOR and ProcTHOR tasks
+  short_zh: 以 AI2-THOR 与 ProcTHOR 为主体的交互空间推理基准
+  highlight: Evaluates interactive spatial reasoning across 760 annotated tasks, with 484 single- and multi-agent
+    tasks built on AI2-THOR and ProcTHOR.
+  highlight_zh: 通过 760 个标注任务评测交互空间推理，其中 484 个单/多智能体任务构建于 AI2-THOR 和 ProcTHOR。
   added: '2026-07-01'
 - title: GSI-Bench
-  year: null
-  status: needs-verification
-  venue: null
-  category: Tools and Environments
+  year: '2026'
+  status: verified-paper
+  venue: CVPR
+  category: Benchmarks and Evaluation
   tags:
-  - candidate
-  - needs verification
+  - '2026'
+  - CVPR
+  - spatial intelligence
+  - benchmark
   links:
+    paper: https://arxiv.org/abs/2604.20570
     code: https://github.com/aim-uofa/GSI-Bench
-  ai2thor_connection: AI2-THOR-family candidate
-  summary: Spatial intelligence benchmark candidate from RoboTHOR search results; verify direct RoboTHOR or AI2-THOR
-    connection.
-  last_verified: '2026-07-01'
+    project: https://aim-uofa.github.io/GSI-Bench/
+  ai2thor_connection: RoboTHOR, AI2-THOR
+  summary: GSI-Bench (CVPR 2026, Exploring Spatial Intelligence from a Generative Perspective) measures generative
+    spatial intelligence using real and synthetic image-editing splits. Its synthetic indoor pipeline uses RoboTHOR
+    via ai2thor>=5.0.0 to render controlled spatial edits.
+  last_verified: '2026-12-19'
   scope: thor-native
-  section: tools
+  section: benchmarks
   env:
-  - Unconfirmed
+  - RoboTHOR
+  - AI2-THOR
   must_read: false
-  short: Candidate spatial benchmark; verify simulator connection
-  short_zh: 候选空间基准，需核实模拟器关联
-  highlight: Candidate spatial benchmark; verify simulator connection.
-  highlight_zh: 候选空间基准，需核实模拟器关联。
+  short: Generative spatial intelligence benchmark with a RoboTHOR synthetic pipeline
+  short_zh: 含 RoboTHOR 合成数据管线的生成式空间智能基准
+  highlight: Quantifies generative spatial intelligence in multimodal models with a synthetic indoor editing benchmark
+    rendered in RoboTHOR.
+  highlight_zh: 评测多模态模型的生成式空间智能，其中室内合成编辑数据由 RoboTHOR 渲染构建。
   added: '2026-07-01'
 - title: OctoNav-R1
-  year: null
-  status: needs-verification
-  venue: null
+  year: '2025'
+  status: out-of-scope
+  venue: arXiv
   category: Tools and Environments
   tags:
-  - candidate
-  - needs verification
+  - out-of-scope
+  - habitat
+  - navigation
   links:
+    paper: https://arxiv.org/abs/2506.09839
     code: https://github.com/buaa-colalab/OctoNav-R1
-  ai2thor_connection: AI2-THOR-family candidate
-  summary: Navigation benchmark/code candidate from AI2-THOR search results; verify simulator coverage before promotion.
-  last_verified: '2026-07-01'
+  ai2thor_connection: Habitat backend (optional ai2thor-hab scene assets)
+  summary: 'Out of scope: OctoNav-Bench (arXiv:2506.09839) runs on the Habitat simulator backend (habitat-sim 0.3.2
+    and habitat-lab) rather than AI2-THOR, only listing exported ai2thor-hab (ProcTHOR) scene assets alongside HM3D,
+    MP3D, and Gibson.'
+  last_verified: '2026-12-19'
   scope: thor-native
   section: tools
   env:
   - Unconfirmed
   must_read: false
-  short: Candidate navigation code; verify evaluated simulators
-  short_zh: 候选导航代码，需核实评测模拟器
-  highlight: Candidate navigation code; verify evaluated simulators.
-  highlight_zh: 候选导航代码，需核实评测模拟器。
+  short: Habitat-based navigation benchmark using exported ai2thor-hab assets only
+  short_zh: 基于 Habitat 的导航基准，仅可选加载导出的 ai2thor-hab 资产
+  highlight: Runs on Habitat rather than AI2-THOR; excluded from the native simulator index.
+  highlight_zh: 运行于 Habitat 而非 AI2-THOR 模拟器，暂不纳入原生索引。
   added: '2026-07-01'
 - title: FLaRe
-  year: null
-  status: needs-verification
-  venue: null
-  category: Tools and Environments
+  year: '2025'
+  status: verified-paper
+  venue: ICRA
+  category: RL-Trained VLM Agents
   tags:
-  - candidate
-  - needs verification
+  - '2025'
+  - ICRA
+  - reinforcement learning
+  - fine-tuning
+  - SPOC
   links:
+    paper: https://arxiv.org/abs/2409.16578
     code: https://github.com/JiahengHu/FLaRe
-  ai2thor_connection: AI2-THOR-family candidate
-  summary: Large-scale RL fine-tuning for robot policies; verify AI2-THOR-family evaluation details before adding
-    to README.
-  last_verified: '2026-07-01'
+    project: https://robot-flare.github.io/
+  ai2thor_connection: AI2-THOR, ProcTHOR (SPOC CHORES)
+  summary: FLaRe (ICRA 2025) introduces large-scale reinforcement learning fine-tuning for multi-task behavior-cloned
+    robot policies. Its released implementation trains on the SPOC CHORES benchmark using AI2-THOR and ProcTHOR-Objaverse
+    houses.
+  last_verified: '2026-12-19'
   scope: thor-native
-  section: tools
+  section: rl-agents
   env:
-  - Unconfirmed
+  - AI2-THOR
+  - ProcTHOR
   must_read: false
-  short: Candidate policy fine-tuning; verify simulator evaluation
-  short_zh: 候选策略微调，需核实模拟器评测
-  highlight: Candidate policy fine-tuning; verify simulator evaluation.
-  highlight_zh: 候选策略微调，需核实模拟器评测。
+  short: Large-scale RL fine-tuning for robot policies trained on SPOC CHORES
+  short_zh: 在 SPOC CHORES 上进行的大规模强化学习机器人策略微调
+  highlight: Applies large-scale RL fine-tuning to behavior-cloned robot policies using AI2-THOR and ProcTHOR-Objaverse
+    houses via the SPOC CHORES benchmark.
+  highlight_zh: 借助 SPOC CHORES 中的 AI2-THOR 与 ProcTHOR-Objaverse 房屋，对行为克隆机器人策略进行大规模强化学习微调。
   added: '2026-07-01'
 - title: SceneFoundry
-  year: null
-  status: needs-verification
-  venue: null
+  year: '2026'
+  status: out-of-scope
+  venue: arXiv
   category: Tools and Environments
   tags:
-  - candidate
-  - needs verification
+  - out-of-scope
+  - 3D-FRONT
+  - scene generation
   links:
+    paper: https://arxiv.org/abs/2601.05810
     code: https://github.com/anc891203/SceneFoundry
-  ai2thor_connection: AI2-THOR-family candidate
-  summary: Scene generation candidate from ProcTHOR search results; verify whether ProcTHOR assets or evaluation
-    are direct.
-  last_verified: '2026-07-01'
+  ai2thor_connection: 3D-FRONT/3D-FUTURE/GAPartNet (unrelated helper script only)
+  summary: 'Out of scope: SceneFoundry (arXiv:2601.05810) trains and evaluates on 3D-FRONT, 3D-FUTURE, and GAPartNet
+    rather than AI2-THOR or ProcTHOR; its paper only cites AI2-THOR and its repo contains an auxiliary ATISS-derived
+    ProcTHOR floorplan script.'
+  last_verified: '2026-12-19'
   scope: thor-native
   section: tools
   env:
   - Unconfirmed
   must_read: false
-  short: Candidate scene generation; verify procedural asset usage
-  short_zh: 候选场景生成，需核实程序化资产使用情况
-  highlight: Candidate scene generation; verify procedural asset usage.
-  highlight_zh: 候选场景生成，需核实程序化资产使用情况。
+  short: 3D-FRONT and GAPartNet scene generator; not an AI2-THOR evaluation
+  short_zh: 基于 3D-FRONT 与 GAPartNet 的场景生成器，非 AI2-THOR 评测
+  highlight: Trains and evaluates on 3D-FRONT, 3D-FUTURE, and GAPartNet rather than AI2-THOR-family simulators.
+  highlight_zh: 基于 3D-FRONT、3D-FUTURE 与 GAPartNet 训练和评测，而非 AI2-THOR 系列模拟器。
   added: '2026-07-01'
 - title: VG-AVS
-  year: null
-  status: needs-verification
-  venue: null
-  category: Tools and Environments
+  year: '2025'
+  status: verified-paper
+  venue: arXiv
+  category: Perception, Physics, and Scene Graphs
   tags:
-  - candidate
-  - needs verification
+  - '2025'
+  - arXiv
+  - active vision
+  - VQA
+  - view selection
   links:
+    paper: https://arxiv.org/abs/2512.13250
     code: https://github.com/KAIST-Visual-AI-Group/VG-AVS
-  ai2thor_connection: AI2-THOR-family candidate
-  summary: Active view selection candidate from ProcTHOR search results; verify direct AI2-THOR-family usage.
-  last_verified: '2026-07-01'
+    project: https://active-view-selection.github.io/
+  ai2thor_connection: ProcTHOR, AI2-THOR
+  summary: 'VG-AVS (Toward Ambulatory Vision: Learning Visually-Grounded Active View Selection) trains agents to
+    pick more informative viewpoints from a single image for embodied VQA. Its official repository releases the
+    AVS-ProcTHOR training and evaluation datasets alongside AVS-HM3D.'
+  last_verified: '2026-12-19'
   scope: thor-native
-  section: tools
+  section: perception
   env:
-  - Unconfirmed
+  - ProcTHOR
+  - AI2-THOR
   must_read: false
-  short: Candidate view selection; verify direct simulator usage
-  short_zh: 候选视角选择，需核实模拟器直接使用情况
-  highlight: Candidate view selection; verify direct simulator usage.
-  highlight_zh: 候选视角选择，需核实模拟器直接使用情况。
+  short: Visually grounded active view selection with AVS-ProcTHOR datasets
+  short_zh: 基于视觉的主动视角选择框架及 AVS-ProcTHOR 数据集
+  highlight: Learns single-frame active view selection for embodied VQA, releasing AVS-ProcTHOR training and evaluation
+    splits built in AI2-THOR.
+  highlight_zh: 面向具身问答学习单帧主动视角选择，并发布基于 AI2-THOR 构建的 AVS-ProcTHOR 训练与评测数据。
   added: '2026-07-01'
 - title: PSL-InstanceNav
-  year: null
-  status: needs-verification
-  venue: null
+  year: '2024'
+  status: out-of-scope
+  venue: ECCV
   category: Tools and Environments
   tags:
-  - candidate
-  - needs verification
+  - out-of-scope
+  - habitat
+  - HM3D
   links:
+    paper: https://arxiv.org/abs/2403.11650
     code: https://github.com/XinyuSun/PSL-InstanceNav
-  ai2thor_connection: AI2-THOR-family candidate
-  summary: Instance navigation candidate from ProcTHOR search results; verify ProcTHOR/RoboTHOR evaluation before
-    promotion.
-  last_verified: '2026-07-01'
+  ai2thor_connection: Habitat/HM3D only (ProcTHOR listed as baseline row)
+  summary: 'Out of scope: Prioritized Semantic Learning for Zero-shot Instance Navigation (ECCV 2024, arXiv:2403.11650)
+    runs on Habitat with HM3D and MP3D; ProcTHOR only appears as a comparison baseline row in the README results
+    table.'
+  last_verified: '2026-12-19'
   scope: thor-native
   section: tools
   env:
   - Unconfirmed
   must_read: false
-  short: Candidate instance navigation; verify evaluation environments
-  short_zh: 候选实例导航，需核实评测环境
-  highlight: Candidate instance navigation; verify evaluation environments.
-  highlight_zh: 候选实例导航，需核实评测环境。
+  short: Habitat HM3D instance navigation; ProcTHOR appears only as a baseline
+  short_zh: 基于 Habitat HM3D 的实例导航，ProcTHOR 仅作为对比基线出现
+  highlight: Evaluates in Habitat on HM3D and MP3D; ProcTHOR appears only as a baseline table row.
+  highlight_zh: 在 Habitat 的 HM3D 与 MP3D 上评测，ProcTHOR 仅作为基线对比行出现。
   added: '2026-07-01'
 - title: eif_unknown
-  year: null
-  status: needs-verification
-  venue: null
-  category: Tools and Environments
+  year: '2024'
+  status: verified-paper
+  venue: arXiv
+  category: Instruction Following and Household Tasks
   tags:
-  - candidate
-  - needs verification
+  - '2024'
+  - arXiv
+  - instruction following
+  - unknown environments
   links:
+    paper: https://arxiv.org/abs/2406.11818
     code: https://github.com/Gary3410/eif_unknown
-  ai2thor_connection: AI2-THOR-family candidate
-  summary: Embodied instruction following in unknown environments; verify ALFRED/AI2-THOR-family task usage.
-  last_verified: '2026-07-01'
+    project: https://gary3410.github.io/eif_unknown/
+  ai2thor_connection: ProcTHOR, ALFRED
+  summary: Official code for Embodied Instruction Following in Unknown Environments (arXiv:2406.11818). The system
+    executes natural-language household instructions in ProcTHOR room layouts without oracle object lists and includes
+    ALFRED-trained object segmentation weights.
+  last_verified: '2026-12-19'
   scope: thor-native
-  section: tools
+  section: instructions
   env:
-  - Unconfirmed
+  - ProcTHOR
+  - ALFRED
   must_read: false
-  short: Candidate instruction following; verify household-task environment
-  short_zh: 候选指令跟随，需核实家务任务环境
-  highlight: Candidate instruction following; verify household-task environment.
-  highlight_zh: 候选指令跟随，需核实家务任务环境。
+  short: Embodied instruction following in unknown ProcTHOR houses
+  short_zh: 面向未知 ProcTHOR 房屋环境的具身指令跟随
+  highlight: Executes household instructions in unknown ProcTHOR layouts without oracle object lists, using ALFRED-trained
+    perception weights.
+  highlight_zh: 在无真值物体列表的未知 ProcTHOR 布局中执行家务指令，并配合 ALFRED 训练的感知权重。
   added: '2026-07-01'
 - title: Good Time to Ask
-  year: null
-  status: needs-verification
-  venue: null
-  category: Tools and Environments
+  year: '2023'
+  status: verified-paper
+  venue: UR
+  category: Navigation
   tags:
-  - candidate
-  - needs verification
+  - '2023'
+  - UR
+  - object navigation
+  - help-seeking
+  - AllenAct
   links:
+    paper: https://arxiv.org/abs/2206.10606
     code: https://github.com/jennyzzt/good_time_to_ask
-  ai2thor_connection: AI2-THOR-family candidate
-  summary: Help-seeking navigation code from RoboTHOR search results; verify paper/source details before promotion.
-  last_verified: '2026-07-01'
+  ai2thor_connection: iTHOR, RoboTHOR, AI2-THOR
+  summary: Good Time to Ask (UR 2023 Best Paper, arXiv:2206.10606) trains embodied visual navigation agents to decide
+    when to request human help using a semi-present teacher curriculum. The AllenAct codebase implements iTHOR and
+    RoboTHOR ObjectNav plugins and experiment configs.
+  last_verified: '2026-12-19'
   scope: thor-native
-  section: tools
+  section: navigation
   env:
-  - Unconfirmed
+  - iTHOR
+  - RoboTHOR
+  - AI2-THOR
   must_read: false
-  short: Candidate help-seeking code; verify primary paper and sources
-  short_zh: 候选求助代码，需核实原始论文与来源
-  highlight: Candidate help-seeking code; verify primary paper and sources.
-  highlight_zh: 候选求助代码，需核实原始论文与来源。
+  short: Help-seeking visual ObjectNav framework built on AllenAct iTHOR and RoboTHOR
+  short_zh: 基于 AllenAct iTHOR 与 RoboTHOR 的主动求助目标导航框架
+  highlight: Trains embodied ObjectNav agents in iTHOR and RoboTHOR to ask for help selectively using a semi-present
+    teacher curriculum.
+  highlight_zh: 在 iTHOR 与 RoboTHOR 中通过半在场教师课程训练目标导航智能体按需向人类求助。
   added: '2026-07-01'
 - title: Genus OS
   year: null
-  status: needs-verification
-  venue: null
+  status: out-of-scope
+  venue: GitHub
   category: Tools and Environments
   tags:
-  - candidate
-  - needs verification
+  - out-of-scope
+  - name collision
   links:
     code: https://github.com/Ironsail-llc/genus-os
-  ai2thor_connection: AI2-THOR-family candidate
-  summary: AI operating system candidate appearing in RoboTHOR search; likely tangential, verify before inclusion.
-  last_verified: '2026-07-01'
+  ai2thor_connection: None (unrelated name collision with 'robothor')
+  summary: 'Out of scope: Genus OS is an enterprise self-hosted AI agent operating system whose legacy package name
+    was also ''robothor''. It has no connection to AllenAI''s RoboTHOR or AI2-THOR simulators.'
+  last_verified: '2026-12-19'
   scope: thor-native
   section: tools
   env:
   - Unconfirmed
   must_read: false
-  short: Candidate agent operating system; verify catalog relevance
-  short_zh: 候选智能体操作系统，需核实目录相关性
-  highlight: Candidate agent operating system; verify catalog relevance.
-  highlight_zh: 候选智能体操作系统，需核实目录相关性。
+  short: Unrelated enterprise agent OS sharing the legacy name robothor
+  short_zh: 与 AllenAI RoboTHOR 同名但无关的企业智能体操作系统
+  highlight: Enterprise agent OS unrelated to AllenAI RoboTHOR or AI2-THOR simulators.
+  highlight_zh: 企业智能体操作系统，与 AllenAI RoboTHOR 或 AI2-THOR 模拟器无关。
   added: '2026-07-01'
 - title: AI2-THOR Tools of Navigation
-  year: null
-  status: needs-verification
-  venue: null
+  year: '2021'
+  status: verified-project
+  venue: GitHub
   category: Tools and Environments
   tags:
-  - candidate
-  - needs verification
+  - '2021'
+  - GitHub
+  - utilities
+  - visualization
+  - object navigation
   links:
     code: https://github.com/sx-zhang/some-tools-of-navigation
-  ai2thor_connection: AI2-THOR-family candidate
-  summary: Navigation utility candidate from RoboTHOR search; verify scope and maintenance status before promotion.
-  last_verified: '2026-07-01'
+  ai2thor_connection: AI2-THOR, RoboTHOR
+  summary: Community utility repository (sx-zhang/some-tools-of-navigation, last updated December 2021) providing
+    trajectory visualization and simulator discretization scripts for visual object navigation in AI2-THOR, RoboTHOR,
+    and Matterport3D.
+  last_verified: '2026-12-19'
   scope: thor-native
   section: tools
   env:
-  - Unconfirmed
+  - AI2-THOR
+  - RoboTHOR
   must_read: false
-  short: Candidate navigation utility; verify scope and maintenance
-  short_zh: 候选导航工具，需核实范围与维护状态
-  highlight: Candidate navigation utility; verify scope and maintenance.
-  highlight_zh: 候选导航工具，需核实范围与维护状态。
+  short: Trajectory visualization and discretization utilities for AI2-THOR and RoboTHOR
+  short_zh: 面向 AI2-THOR 与 RoboTHOR 的轨迹可视化与离散化工具
+  highlight: Provides trajectory visualization and discretization helper scripts for visual object navigation across
+    AI2-THOR and RoboTHOR.
+  highlight_zh: 为 AI2-THOR 与 RoboTHOR 视觉目标导航提供轨迹可视化与环境离散化辅助脚本。
   added: '2026-07-01'
 - title: CSDN AI2-THOR tutorial
   year: null
@@ -9105,5 +9184,483 @@ entries:
     subset within EB-Habitat and EB-Navigation environments.
   evidence_url: https://arxiv.org/html/2607.00457
   environment_source: https://github.com/EmbodiedBench/EmbodiedBench/tree/master/embodiedbench/envs/eb_navigation
-updated: '2026-10-28'
+- title: Interactive Navigation for Open-Vocabulary Object Goals in Cluttered Environments
+  year: '2026'
+  status: verified-paper
+  venue: arXiv
+  category: Navigation
+  tags:
+  - '2026'
+  - arXiv
+  - open-vocabulary
+  - object navigation
+  - clutter
+  links:
+    paper: https://arxiv.org/abs/2612.16268
+  ai2thor_connection: RoboTHOR
+  summary: INOVG maps open-vocabulary object goals to functional landmarks for global exploration and selectively
+    interacts with obstructing objects to restore path reachability in cluttered rooms. Experiments evaluate RoboTHOR,
+    HM3D-OVON, and a physical mobile manipulator.
+  last_verified: '2026-12-19'
+  scope: thor-native
+  section: navigation
+  env:
+  - RoboTHOR
+  must_read: false
+  short: Interactive open-vocabulary ObjectNav handling clutter via selective object interaction
+  short_zh: 通过选择性物体交互应对杂乱环境的开放词汇目标导航
+  highlight: Maps open-vocabulary goals to functional landmarks and clears blocking objects in cluttered scenes,
+    evaluated on RoboTHOR, HM3D-OVON, and a real mobile robot.
+  highlight_zh: 将开放词汇目标映射到功能地标并在杂乱场景中清除障碍物体，于 RoboTHOR、HM3D-OVON 及真机完成评测。
+  added: '2026-12-19'
+- title: 'MARCO: Mission-Aware Runtime Conflict Resolution for Task-Dependent Multi-Robot Systems'
+  year: '2026'
+  status: verified-paper
+  venue: arXiv
+  category: Planning, Memory, and Multi-Agent Systems
+  tags:
+  - '2026'
+  - arXiv
+  - multi-robot
+  - conflict resolution
+  - planning
+  links:
+    paper: https://arxiv.org/abs/2612.12560
+  ai2thor_connection: AI2-THOR
+  summary: MARCO pairs offline chain-based branch-and-bound assignment with online Multi-branch Disjunctive Graph
+    Search to resolve motion conflicts according to remaining mission makespan across task dependencies. Validation
+    includes AI2-THOR simulations and physical robots.
+  last_verified: '2026-12-19'
+  scope: thor-native
+  section: planning
+  env:
+  - AI2-THOR
+  must_read: false
+  short: Mission-aware runtime conflict resolution for dependent multi-robot tasks
+  short_zh: 面向任务依赖多机器人系统的任务感知运行时冲突消解
+  highlight: Resolves multi-robot motion conflicts by minimizing predicted mission makespan over task dependencies,
+    validated in AI2-THOR and on physical robots.
+  highlight_zh: 结合任务依赖预测剩余工期以消解多机器人运动冲突，并在 AI2-THOR 与真实机器人上验证。
+  added: '2026-12-19'
+- title: 'From Refined Skills to Better Agents: Rewarding Skill Adherence'
+  year: '2026'
+  status: verified-paper
+  venue: arXiv
+  category: RL-Trained VLM Agents
+  tags:
+  - '2026'
+  - arXiv
+  - reinforcement learning
+  - EB-ALFRED
+  - skills
+  links:
+    paper: https://arxiv.org/abs/2612.08883
+  ai2thor_connection: EB-ALFRED
+  summary: Introduces Skill Adherence, a rubric-based trajectory score derived from refined agent skills and added
+    directly to RL rewards alongside task success. Improves GRPO on ALFWorld and EB-ALFRED with fewer training steps.
+  last_verified: '2026-12-19'
+  scope: thor-native
+  section: rl-agents
+  env:
+  - EmbodiedBench
+  - ALFRED
+  - ALFWorld
+  must_read: false
+  short: Adds rubric-based skill adherence rewards to agentic RL training
+  short_zh: 在智能体强化学习中加入基于细则的技能遵循奖励
+  highlight: Scores trajectories against refined skill rubrics and adds the signal to RL rewards, lifting GRPO accuracy
+    on EB-ALFRED and ALFWorld.
+  highlight_zh: 依据细化技能细则对轨迹评分并作为强化学习奖励，提升 GRPO 在 EB-ALFRED 与 ALFWorld 上的表现。
+  added: '2026-12-19'
+- title: 'Remember Where It Was: Language-Indexed Spatial Memory for Embodied Instruction Following'
+  year: '2026'
+  status: verified-paper
+  venue: arXiv
+  category: Instruction Following and Household Tasks
+  tags:
+  - '2026'
+  - arXiv
+  - spatial memory
+  - instruction following
+  - ReALFRED
+  links:
+    paper: https://arxiv.org/abs/2612.08462
+  ai2thor_connection: ALFRED, TEACh, ReALFRED
+  summary: Language-Indexed Spatial Memory (LISM) links object identities, spatial relations, temporal traces, and
+    linguistic mentions so agents resolve historical references for referent and goal grounding. Improves task success
+    across ALFRED, TEACh, and ReALFRED.
+  last_verified: '2026-12-19'
+  scope: thor-native
+  section: instructions
+  env:
+  - ALFRED
+  - TEACh
+  - ReALFRED
+  must_read: false
+  short: Language-indexed spatial memory for historical references in instruction following
+  short_zh: 面向指令跟随中历史指代的语言索引空间记忆
+  highlight: Indexes object identities, spatial relations, and temporal traces by language to resolve past references
+    across ALFRED, TEACh, and ReALFRED.
+  highlight_zh: 以语言索引物体身份、空间关系与时间轨迹，在 ALFRED、TEACh 与 ReALFRED 中解析历史指代。
+  added: '2026-12-19'
+- title: 'When Teachers Follow Student Errors: Restoring Action-Level Self-Distillation'
+  year: '2026'
+  status: verified-paper
+  venue: arXiv
+  category: RL-Trained VLM Agents
+  tags:
+  - '2026'
+  - arXiv
+  - self-distillation
+  - EB-Navigation
+  - RL
+  links:
+    paper: https://arxiv.org/abs/2612.07712
+    project: https://leiye302.github.io/ReActOPSD-Project-Page/
+  ai2thor_connection: EB-Navigation (AI2-THOR)
+  summary: ReActOPSD diagnoses reasoning-induced action lock-in in on-policy self-distillation and trains agents
+    to emit reconsideration markers with local hindsight teacher guidance. Evaluates on ALFWorld, WebShop, Search-QA,
+    and EmbodiedBench Navigation (AI2-THOR).
+  last_verified: '2026-12-19'
+  scope: thor-native
+  section: rl-agents
+  env:
+  - EmbodiedBench
+  - AI2-THOR
+  - ALFWorld
+  must_read: false
+  short: Reconsideration-guided self-distillation evaluated on ALFWorld and EB-Navigation
+  short_zh: 引入重思标记的在线自蒸馏，评测于 ALFWorld 与 EB-Navigation
+  highlight: Trains agents to insert reconsideration markers under erroneous reasoning for targeted teacher hints,
+    reaching 83.33% on EmbodiedBench Navigation.
+  highlight_zh: 在错误推理后插入重思标记以触发局部教师提示，在 EmbodiedBench Navigation 上达到 83.33% 成功率。
+  added: '2026-12-19'
+- title: 'From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training'
+  year: '2026'
+  status: verified-paper
+  venue: arXiv
+  category: RL-Trained VLM Agents
+  tags:
+  - '2026'
+  - arXiv
+  - agentic RL
+  - tool use
+  - EB-ALFRED
+  links:
+    paper: https://arxiv.org/abs/2612.05163
+  ai2thor_connection: EB-ALFRED
+  summary: EviPilot post-trains a VLM inside a persistent Python tool-use harness using cold-start SFT and RL on
+    static visual questions without simulator rollouts. The resulting policy transfers zero-shot to VIGIL and EmbodiedBench,
+    including EB-ALFRED.
+  last_verified: '2026-12-19'
+  scope: thor-native
+  section: rl-agents
+  env:
+  - EmbodiedBench
+  - ALFRED
+  must_read: false
+  short: Post-trains tool-using VLMs on static VQA, transferring to EB-ALFRED
+  short_zh: 在静态问答上后训练工具调用 VLM 并迁移至 EB-ALFRED
+  highlight: Post-trains a code-harness VLM on static visual questions without simulator rollouts, transferring
+    to EmbodiedBench EB-ALFRED and EB-Habitat.
+  highlight_zh: 无需模拟器采样即可在静态视觉问答上后训练代码工具 VLM，并迁移至 EB-ALFRED 与 EB-Habitat。
+  added: '2026-12-19'
+- title: 'From World Dynamics to Task Progress: Task-State World Models for Embodied Decision-Making'
+  year: '2026'
+  status: verified-paper
+  venue: arXiv
+  category: Planning, Memory, and Multi-Agent Systems
+  tags:
+  - '2026'
+  - arXiv
+  - world model
+  - task progress
+  - EmbodiedBench
+  links:
+    paper: https://arxiv.org/abs/2612.03548
+  ai2thor_connection: EB-ALFRED, EB-Navigation
+  summary: W2P models task progress as an instruction-conditioned latent dynamical process and fuses predicted task-state
+    evidence with MLLM representations for action selection and stopping. Reports generalization gains on EmbodiedBench
+    (including EB-ALFRED and EB-Navigation) and VSI-Bench.
+  last_verified: '2026-12-19'
+  scope: thor-native
+  section: planning
+  env:
+  - EmbodiedBench
+  - ALFRED
+  must_read: false
+  short: Task-state world model fusing progress dynamics with MLLM decisions
+  short_zh: 融合任务进度动力学与多模态大模型决策的任务状态世界模型
+  highlight: Predicts instruction-conditioned task-progress states to guide stopping and action choice, improving
+    generalization on EmbodiedBench suites including EB-ALFRED and EB-Navigation.
+  highlight_zh: 预测指令条件下的任务进度状态以辅助终止与动作选择，提升 EB-ALFRED 与 EB-Navigation 泛化表现。
+  added: '2026-12-19'
+- title: 'EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents'
+  year: '2026'
+  status: verified-paper
+  venue: arXiv
+  category: Planning, Memory, and Multi-Agent Systems
+  tags:
+  - '2026'
+  - arXiv
+  - experience graph
+  - self-improving
+  - EB-ALFRED
+  links:
+    paper: https://arxiv.org/abs/2612.03276
+  ai2thor_connection: EB-ALFRED
+  summary: EmbodiEvo maintains a Compositional Experience Graph that links interdependent experiences and jointly
+    updates nodes and relations from execution feedback. Outperforms baselines on EB-Habitat, EB-ALFRED (+5.7%),
+    and EmbodiedCLBench.
+  last_verified: '2026-12-19'
+  scope: thor-native
+  section: planning
+  env:
+  - EmbodiedBench
+  - ALFRED
+  must_read: false
+  short: Continual experience graph evolution for self-improving embodied agents
+  short_zh: 面向自我改进具身智能体的持续经验图演化框架
+  highlight: Evolves interdependent experiences and their graph relations from execution feedback, boosting held-out
+    success on EB-ALFRED, EB-Habitat, and EmbodiedCLBench.
+  highlight_zh: 依据执行反馈协同演化相互依赖的经验节点与关系边，提升 EB-ALFRED 等基准成功率。
+  added: '2026-12-19'
+- title: 'InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning'
+  year: '2026'
+  status: verified-paper
+  venue: arXiv
+  category: RL-Trained VLM Agents
+  tags:
+  - '2026'
+  - arXiv
+  - GRPO
+  - system 1/2
+  - EB-ALFRED
+  links:
+    paper: https://arxiv.org/abs/2612.04415
+  ai2thor_connection: EB-ALFRED
+  summary: InSync extends GRPO with a training-only world-state verifier that gives turn-level pre- and post-execution
+    feedback to align System 2 VLM planners with System 1 executors. Evaluated on EB-ALFRED, RoboLab-120, and unseen
+    EB-Habitat tasks.
+  last_verified: '2026-12-19'
+  scope: thor-native
+  section: rl-agents
+  env:
+  - EmbodiedBench
+  - ALFRED
+  must_read: false
+  short: Turn-level RL alignment between VLM planners and low-level executors
+  short_zh: 通过轮次级强化学习对齐 VLM 规划器与底层执行器
+  highlight: Extends GRPO with a training-only world-state verifier to align System 2 plans with System 1 execution
+    across EB-ALFRED and RoboLab-120.
+  highlight_zh: 在 GRPO 中引入仅训练期使用的世界状态验证器，在 EB-ALFRED 与 RoboLab-120 上对齐高层规划与底层执行。
+  added: '2026-12-19'
+- title: 'LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model'
+  year: '2026'
+  status: verified-paper
+  venue: arXiv
+  category: RL-Trained VLM Agents
+  tags:
+  - '2026'
+  - arXiv
+  - decision model
+  - calibration
+  - EmbodiedBench
+  links:
+    paper: https://arxiv.org/abs/2611.37375
+  ai2thor_connection: EmbodiedBench (EB-ALFRED)
+  summary: LightDecision-1 introduces 4B and 27B permutation-equivariant System-1 multimodal decision models outputting
+    calibrated probabilities over open-vocabulary options in one forward pass. Evaluates on GameWorld and EmbodiedBench
+    (ALFRED and Habitat subsets).
+  last_verified: '2026-12-19'
+  scope: thor-native
+  section: rl-agents
+  env:
+  - EmbodiedBench
+  - ALFRED
+  must_read: false
+  short: Permutation-equivariant multimodal decision models evaluated on EmbodiedBench
+  short_zh: 评测于 EmbodiedBench 的置换等变多模态决策模型
+  highlight: Outputs calibrated probabilities over variable natural-language actions in one forward pass, evaluated
+    on GameWorld and EmbodiedBench ALFRED and Habitat splits.
+  highlight_zh: 单次前向即可对可变自然语言动作输出校准概率，并在 EmbodiedBench 的 ALFRED 与 Habitat 子集评测。
+  added: '2026-12-19'
+- title: 'Vanguard: Knowing When to Trust the Draft in Speculative Vision-Language Agents'
+  year: '2026'
+  status: verified-paper
+  venue: arXiv
+  category: Planning, Memory, and Multi-Agent Systems
+  tags:
+  - '2026'
+  - arXiv
+  - speculative decoding
+  - VLM agents
+  - EB-ALFRED
+  links:
+    paper: https://arxiv.org/abs/2611.23917
+  ai2thor_connection: EB-ALFRED
+  summary: Vanguard is a training-free visual decision judge that scores candidate steps from a small draft VLM
+    against the current screenshot before invoking a larger target model. On EB-ALFRED, Mind2Web, and mobile tasks,
+    a 2B draft judged by Vanguard matches or exceeds an 8B target.
+  last_verified: '2026-12-19'
+  scope: thor-native
+  section: planning
+  env:
+  - EmbodiedBench
+  - ALFRED
+  must_read: false
+  short: Visual speculative step judge pairing 2B draft VLMs with larger targets
+  short_zh: 结合视觉截图判断的投机式多模态智能体步级校验器
+  highlight: Scores small-model candidate steps against the live image before calling a large VLM, improving speed
+    and accuracy on EB-ALFRED.
+  highlight_zh: 依据实时画面评估小模型候选动作并按需调用大模型，在 EB-ALFRED 上兼顾速度与准确率。
+  added: '2026-12-19'
+- title: Toward Planning Representations That Separate Task Structure from Visual Content
+  year: '2026'
+  status: verified-paper
+  venue: arXiv
+  category: Navigation
+  tags:
+  - '2026'
+  - arXiv
+  - visual generalization
+  - ObjectNav
+  - DINOv2
+  links:
+    paper: https://arxiv.org/abs/2611.19621
+  ai2thor_connection: ProcTHOR
+  summary: Constructs a controlled ProcTHOR ObjectNav evaluation that holds floor plans, object positions, goals,
+    and start states fixed while varying individual visual factors. Finds surface material changes dominate performance
+    drops across RL and pretrained-feature planners.
+  last_verified: '2026-12-19'
+  scope: thor-native
+  section: navigation
+  env:
+  - ProcTHOR
+  must_read: false
+  short: Controlled ProcTHOR ObjectNav study isolating appearance shifts from structure
+  short_zh: 在 ProcTHOR 中分离外观变化与任务结构的受控目标导航研究
+  highlight: Isolates surface, clutter, and lighting shifts in ProcTHOR ObjectNav, finding material appearance changes
+    dominate navigation drops even for DINOv2-based planners.
+  highlight_zh: 在 ProcTHOR 目标导航中逐项拆解材质、杂物与光照变化，发现表面材质变化主导性能下降。
+  added: '2026-12-19'
+- title: 'CAFE: Closed-Loop Autonomous Task Formulation and Execution without Instance-Specific Instructions'
+  year: '2026'
+  status: verified-paper
+  venue: arXiv
+  category: Planning, Memory, and Multi-Agent Systems
+  tags:
+  - '2026'
+  - arXiv
+  - task formulation
+  - autonomous planning
+  - memory
+  links:
+    paper: https://arxiv.org/abs/2611.12983
+  ai2thor_connection: AI2-THOR
+  summary: CAFE formulates and executes household tasks under cleaning, safety, and storage categories without instance-specific
+    instructions, combining online object/zone memory with Trigger, Draft, Complete, and Audit LLM stages. Evaluated
+    across 12 AI2-THOR scenes and LimoCobot traces.
+  last_verified: '2026-12-19'
+  scope: thor-native
+  section: planning
+  env:
+  - AI2-THOR
+  must_read: false
+  short: Scene-driven autonomous task formulation and execution in AI2-THOR
+  short_zh: 在 AI2-THOR 中无需具体指令的场景驱动自主任务生成与执行
+  highlight: Maintains online object-zone memory and multi-stage LLM auditing to discover and execute household
+    tasks across 12 AI2-THOR scenes.
+  highlight_zh: 维护在线物体与功能区记忆并通过多阶段 LLM 审查，在 12 个 AI2-THOR 场景中自主发现并执行任务。
+  added: '2026-12-19'
+- title: 'VagueBench: Benchmarking the Robustness of Embodied Agents on Ambient Context Illusions'
+  year: '2026'
+  status: verified-paper
+  venue: arXiv
+  category: Benchmarks and Evaluation
+  tags:
+  - '2026'
+  - arXiv
+  - robustness
+  - benchmark
+  - instructions
+  links:
+    paper: https://arxiv.org/abs/2611.03765
+  ai2thor_connection: AI2-THOR
+  summary: VagueBench builds 1,303 paired instructions in AI2-THOR to test Ambient Context Illusion—when embodied
+    agents fail on semantically sufficient commands stripped of auxiliary cues. Across six evaluated agents, success
+    drops 19.65% relatively and empty plan rate rises 54.10%.
+  last_verified: '2026-12-19'
+  scope: thor-native
+  section: benchmarks
+  env:
+  - AI2-THOR
+  must_read: false
+  short: AI2-THOR robustness benchmark for contextually minimal instructions
+  short_zh: 评测精简上下文指令下具身鲁棒性的 AI2-THOR 基准
+  highlight: Tests 1,303 paired instructions in AI2-THOR to quantify agent failures when non-essential contextual
+    cues are omitted from valid commands.
+  highlight_zh: 在 AI2-THOR 中通过 1,303 对语义等价指令量化省略冗余上下文后的智能体退化。
+  added: '2026-12-19'
+- title: 'EmbodiExp: Compositional Experience Transfer for Embodied Agents'
+  year: '2026'
+  status: verified-paper
+  venue: arXiv
+  category: Planning, Memory, and Multi-Agent Systems
+  tags:
+  - '2026'
+  - arXiv
+  - experience transfer
+  - subgoals
+  - EB-ALFRED
+  links:
+    paper: https://arxiv.org/abs/2610.39180
+  ai2thor_connection: EB-ALFRED
+  summary: EmbodiExp stores outcome-grounded subgoal experiences with applicability conditions, completion checks,
+    and failure-derived avoidance rules, composing them online across new tasks. Reaches 68.3% on EB-ALFRED and
+    68.0% on EB-Habitat compared with 54.7% and 50.0% without stored experience.
+  last_verified: '2026-12-19'
+  scope: thor-native
+  section: planning
+  env:
+  - EmbodiedBench
+  - ALFRED
+  must_read: false
+  short: Compositional subgoal experience transfer evaluated on EmbodiedBench
+  short_zh: 在 EmbodiedBench 上验证的可组合子目标经验迁移方法
+  highlight: Composes verified subgoal experiences and failure-derived avoidance rules online, lifting EB-ALFRED
+    success from 54.7% to 68.3%.
+  highlight_zh: 在线组合经过验证的子目标经验与失败规避规则，将 EB-ALFRED 成功率从 54.7% 提升至 68.3%。
+  added: '2026-12-19'
+- title: 'AtomTree: A Hierarchical Framework for State-Aware Embodied Instruction Following with LLMs'
+  year: '2026'
+  status: verified-paper
+  venue: arXiv
+  category: Instruction Following and Household Tasks
+  tags:
+  - '2026'
+  - arXiv
+  - hierarchical planning
+  - backtracking
+  - ALFRED
+  links:
+    paper: https://arxiv.org/abs/2610.38744
+    project: https://zhaihaotian.github.io/atomtree-website/
+  ai2thor_connection: ALFRED
+  summary: AtomTree incrementally expands a symbolic subgoal-and-action tree from current state observations and
+    performs hierarchical backtracking when low-level actions stall. Zero-shot evaluations on ALFRED outperform
+    prior LLM-based planners.
+  last_verified: '2026-12-19'
+  scope: thor-native
+  section: instructions
+  env:
+  - ALFRED
+  must_read: false
+  short: Hierarchical tree planner with backtracking replanning for zero-shot ALFRED
+  short_zh: 面向零样本 ALFRED 的带回溯重规划分层树状规划器
+  highlight: Incrementally decomposes instructions into a state-aware subgoal tree with parent-node backtracking,
+    improving zero-shot ALFRED execution.
+  highlight_zh: 依据当前状态增量展开子目标树并在动作受阻时回溯重规划，提升零样本 ALFRED 执行表现。
+  added: '2026-12-19'
+updated: '2026-12-19'
 added_date_source: First committed occurrence of each title in the repository history.
